@@ -2,20 +2,22 @@
 import * as State from './state.js';
 import { NPCS, RIVAL_CREW } from './content.js';
 
-export const content = { missions: [], story: [], arcade: { lines: {}, reasons: {} }, sparks: [] };
+export const content = { missions: [], story: [], arcade: { lines: {}, reasons: {} }, sparks: [], studio: { templates: [] } };
 
 export async function loadContent() {
   const get = (url, fallback) => fetch(url).then(r => r.json()).catch(() => fallback);
-  const [m, s, a, sp] = await Promise.all([
+  const [m, s, a, sp, st] = await Promise.all([
     get('data/missions.json', { missions: [] }),
     get('data/story.json', { chapters: [] }),
     get('data/arcade.json', { lines: {}, reasons: {} }),
     get('data/sparks.json', { scenes: [] }),
+    get('data/studio.json', { templates: [] }),
   ]);
   content.missions = m.missions || [];
   content.story = s.chapters || [];
   content.arcade = a;
   content.sparks = sp.scenes || [];
+  content.studio = { templates: st.templates || [] };
 }
 
 /**

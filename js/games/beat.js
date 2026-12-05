@@ -5,6 +5,7 @@
 import * as R from '../rules.js';
 import { avatarSVG } from '../avatar.js';
 import { icon } from '../ui.js';
+import { MOVES } from '../content.js';
 import {
   createCanvas, startLoop, pointerInput, guardSurface, createParticles, createPops, createShake,
   roundRect, inkFill, outlinedText, starPath, COLORS, INK, clamp, ease,
@@ -13,6 +14,7 @@ import { startRhythm } from './rhythm.js';
 import * as M from './beat-model.js';
 
 const TAU = Math.PI * 2;
+const MOVE_IDS = new Set(MOVES.map(m => m.id)); // real dance moves (fillers don't level up)
 const LANES = ['sky', 'pink', 'mint', 'yellow'];
 const TINT = { sky: '#D4F0FF', pink: '#FFD9EA', mint: '#D2F7E8', yellow: '#FFF0B3', orange: '#FFE4C9', grape: '#E8DEFF' };
 const SOFT = '#D9D1E3'; // a note that slid by: it just fades, no red, no X
@@ -33,9 +35,14 @@ const GHOST_HAND = 56; // the ghost hand reaches this far right of / below its f
 const PAD_NOTES = [72, 75, 79, 82]; // pentatonic pops for the freestyle pads
 const KEYS = { d: 0, f: 1, j: 2, k: 3, 1: 0, 2: 1, 3: 2, 4: 3 };
 
-/** The moves this player has unlocked (newest four) + Clap/Stomp fillers. Lane i = pad i. */
-function moveSet(State, player) {
-  const moves = State.unlockedMoves(player).slice(-4).map(m => ({ id: m.id, name: m.name, cls: m.id, color: m.color }));
+/**
+ * The four moves this player dances: the ones they picked on the Moves screen (v3, so every
+ * unlocked move can be practised), else their newest four — plus Clap/Stomp fillers. Lane i = pad i.
+ */
+export function moveSet(State, player) {
+  const unlocked = State.unlockedMoves(player);
+  const picked = (player.beatMoves || []).map(id => unlocked.find(m => m.id === id)).filter(Boolean);
+  const moves = (picked.length ? picked.slice(0, 4) : unlocked.slice(-4)).map(m => ({ id: m.id, name: m.name, cls: m.id, color: m.color }));
   const pads = moves.length ? [...moves] : [];
   for (const f of FILLERS) if (pads.length < 4) pads.push(f);
   return { pads, lanes: LANES.map((_, i) => pads[i % pads.length]) };
@@ -200,14 +207,18 @@ function createBeatBattle(host, ctx) {
     curExpr = expr;
     dancer.innerHTML = svgFor(expr);
   }
-  function setMove(cls) {
+  function setMove(cls, id = null) {
     const c = 'mv-' + cls;
     if (c === curMove) return;
     curMove = c;
-    dancer.className = `bb-dancer ${c}${rm ? ' once' : ''}`;
+    const level = id ? State.masteryClass(p, id) : ''; // v3: a practised move looks bigger and cleaner
+    dancer.className = `bb-dancer ${c}${level ? ' ' + level : ''}${rm ? ' once' : ''}`;
   }
-  function dance(move, hold = 0.9) {
-    setMove(move.cls);
+  // v3 move mastery: how often each real move was danced this round (hits only).
+  const moveHits = {};
+  function dance(move, hold = 0.9, counted = true) {
+    if (counted && MOVE_IDS.has(move.id)) moveHits[move.id] = (moveHits[move.id] || 0) + 1;
+    setMove(move.cls, move.id);
     moveUntil = tNow + hold;
     if (!rm && dancer.animate) dancer.animate([{ transform: 'scale(1.1, .9)' }, { transform: 'scale(.95, 1.06)' }, { transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.3, 1.6, .5, 1)' });
   }
@@ -368,7 +379,7 @@ function createBeatBattle(host, ctx) {
     if (!r || r.type !== 'free') {
       particles.burst(x, y, { n: 4, colors: [COLORS.white], speed: 140, size: 6 });
       Sound.tap();
-      dance(m, 0.5);
+      dance(m, 0.5, false);
       return;
     }
     const perfect = r.grade === 'perfect';
@@ -453,7 +464,7 @@ function createBeatBattle(host, ctx) {
     if (r.early) { pops.add(`Early chill +${r.early}`, L.w / 2, L.h * 0.52, { color: COLORS.yellow, size: clamp(L.w * 0.06, 20, 32), life: 1.5 }); Sound.star(); }
     shake.add(4);
     proudUntil = tNow + 1.4;
-    dance(FILLERS[0], 1.2);
+    dance(FILLERS[0], 1.2, false);
     endChill(true);
   }
 
@@ -955,6 +966,7 @@ function createBeatBattle(host, ctx) {
     const chips = run.endTags().map(c => `<span class="tag${c.cls ? ' ' + c.cls : ''}">${icon(c.icon, c.color)} ${c.text}</span>`);
     ctx.end({
       ...res,
+      moveUses: { ...moveHits },
       title: ctx.kind === 'practice' ? 'Practice session complete!' : undefined,
       extra: chips.length ? `<div class="bb-end">${chips.join('')}</div>` : '',
     });

@@ -5,7 +5,7 @@
 // Cache Storage is shared with the other apps on this origin: only names with this app's prefix
 // (or its pre-prefix `crew-v<n>` names) are ever deleted.
 const PREFIX = 'dancecrew-';
-const VERSION = PREFIX + 'v3';
+const VERSION = PREFIX + 'v4';
 const ours = k => k.startsWith(PREFIX) || /^crew-v\d+$/.test(k);
 const FILES = [
   './',
@@ -22,9 +22,14 @@ const FILES = [
   './css/screens/home.css',
   './css/screens/mission.css',
   './css/screens/practice.css',
+  './css/screens/studio.css',
+  './css/screens/thennow.css',
+  './css/screens/train.css',
   './css/screens/wall.css',
   './js/app.js',
   './js/avatar.js',
+  './js/capture.js',
+  './js/card-editor.js',
   './js/comic.js',
   './js/content.js',
   './js/data.js',
@@ -52,6 +57,7 @@ const FILES = [
   './js/games/spark-logic.js',
   './js/games/spark.js',
   './js/i18n.js',
+  './js/media.js',
   './js/rules.js',
   './js/scenes.js',
   './js/screens/arcade.js',
@@ -71,15 +77,24 @@ const FILES = [
   './js/screens/rest.js',
   './js/screens/rewards.js',
   './js/screens/story.js',
+  './js/screens/studio.js',
+  './js/screens/thennow.js',
+  './js/screens/track.js',
+  './js/screens/train.js',
   './js/screens/wall.js',
   './js/sound.js',
   './js/state.js',
   './js/storage-keys.js',
+  './js/thennow-view.js',
+  './js/track-art.js',
+  './js/train-ui.js',
   './js/ui.js',
+  './js/v3-config.js',
   './data/arcade.json',
   './data/missions.json',
   './data/sparks.json',
   './data/story.json',
+  './data/studio.json',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',
   './icons/icon-512.png',

@@ -167,6 +167,7 @@ export function runRound(root, opts) {
       <span class="intro-ic ${esc(game.color || 'yellow')}">${icon(game.icon || 'star')}</span>
       <h2>${esc(game.title)}</h2>
       <p class="intro-line">${esc(introLine || game.blurb)}</p>
+      ${player.focus?.[game.id] ? `<p class="focus-line">${icon('sprout')} Practising: <b>${esc(player.focus[game.id])}</b></p>` : ''}
       ${game.tiers ? `<div class="chips tiers" role="radiogroup" aria-label="Level">${game.tiers.map(t => `<button class="chip ${t.id === tier ? 'on' : ''}" data-act="tier" data-tier="${esc(t.id)}" role="radio" aria-checked="${t.id === tier}">${esc(t.label)}</button>`).join('')}</div>` : ''}
       <p class="cost-line">${icon(g.pay === 'ticket' ? 'star' : 'gift')} ${esc(cost)}</p>
       ${hasAdult && g.pay !== 'adult' ? `<button class="btn small mint" data-act="adult">${icon('lock')} Grown-up playing? Free with PIN</button>` : ''}
@@ -256,6 +257,8 @@ export function runRound(root, opts) {
       if (partner) State.recordRound(partner.id, key, finalScore);
     }
     onDone?.(result, rec);
+    // v3 move mastery: the moves danced this round (Beat Battle) gain a use, capped per day.
+    const grew = result.moveUses ? State.recordMoveUses(player.id, result.moveUses).filter(m => m.level > m.before) : [];
     const stats = State.gameStats(State.player(player.id), key);
     const captain = pickCaptain(player, partner);
     const line = result.crewLine || pickLine(result, player, partner, rec, captain);
@@ -263,13 +266,24 @@ export function runRound(root, opts) {
     if (!rm) FX.confetti(rec?.newBest ? 120 : 60);
     const td = State.today(State.player(player.id));
     const again = kind !== 'practice' && preview().ok;
+    // v3: connect practice to change — this player's own rounds only.
+    const pl = R.practiceLines(rec, game.title, { crew: !!partner }); // co-op: the pair's shared numbers only
+    const parts = content.arcade?.parts?.[game.id] || [];
+    const practice = pl.journey || pl.why || (pl.tricky && parts.length) || grew.length ? `<div class="practice-lines">
+        ${grew.map(m => `<p class="pl-mastery">${icon('sparkle')} Your ${esc(m.name)} looks cleaner: Level ${m.level}! Practice changed it.</p>`).join('')}
+        ${pl.journey ? `<p class="pl-journey">${icon('sprout')} ${esc(pl.journey)}</p>` : ''}
+        ${pl.why ? `<p class="pl-why">${esc(pl.why)}</p>` : ''}
+        ${pl.tricky && parts.length ? `<div class="pl-tricky"><p>Tricky one. Which part do you want to practise?</p>
+          <div class="chips">${parts.map(x => `<button class="chip" data-act="focus" data-part="${esc(x)}">${esc(x)}</button>`).join('')}</div></div>` : ''}
+      </div>` : '';
     const title = result.title || (partner ? `${player.name} + ${partner.name}: crew's got you!` : 'Round complete!');
     show(`<div class="end-card panel yellow pop-in" role="dialog" aria-label="Round complete">
       <h2 class="end-title">${esc(title)}</h2>
       <div class="end-score"><span class="big">${finalScore.toLocaleString()}</span>${rec ? `<span class="pb ${rec.newBest ? 'new' : ''}">${esc(bestText(rec, finalScore))}</span>` : ''}</div>
       ${result.best ? `<p class="best-moment">${icon('sparkle')} <b>Best moment:</b> ${esc(result.best)}</p>` : ''}
       ${result.extra || ''}
-      ${rec ? `<div class="end-progress">${sparkline(stats.scores, { best: stats.best })}${rec.improved ? improvedBadge(1) : ''}</div>` : ''}
+      ${rec ? `<div class="end-progress">${sparkline(stats.scores, { best: stats.best, marks: stats.marks })}${rec.improved ? improvedBadge(1) : ''}</div>` : ''}
+      ${practice}
       <div class="crew-say"><span class="cl-av">${avatarSVG(captain.avatar, { crop: 'head', expr: 'grin' })}</span><p><b>${esc(captain.name)}:</b> “${esc(line)}”</p></div>
       <div class="row center-row">
         <button class="btn white" data-act="quit">${icon('back')} ${kind === 'practice' ? (td.resting ? 'Done for today' : 'Done') : 'Arcade'}</button>
@@ -304,6 +318,12 @@ export function runRound(root, opts) {
       if (ok) { confirmed.set(pairKey(player.id, partner.id), Date.now() + 30 * 60_000); intro(); }
     },
     again: () => { cleanup(); next = runRound(root, { ...opts, tier }); },
+    focus: b => {
+      State.setGameFocus(player.id, game.id, b.dataset.part);
+      const box = b.closest('.pl-tricky');
+      if (box) box.innerHTML = `<p>${icon('sprout')} Good pick. Next round, watch your <b>${esc(b.dataset.part.toLowerCase())}</b>.</p>`;
+      Sound.chime();
+    },
   });
 
   function cleanup() {

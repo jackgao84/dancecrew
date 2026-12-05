@@ -102,7 +102,7 @@ export function soft() { if (!ctx) return; const t = now(); tone({ f: 392, t, du
 export function point(type = 'firstAsk') {
   if (!ctx) return;
   const t = now() + 0.01;
-  const root = { firstAsk: 72, words: 74, kind: 76 }[type] || 72;
+  const root = { firstAsk: 72, words: 74, kind: 76, tryFirst: 77 }[type] || 72;
   [0, 4, 7, 12, 16].forEach((s, i) => {
     tone({ f: mtof(root + s), t: t + i * 0.065, dur: 0.22, vol: 0.2, type: 'square' });
     tone({ f: mtof(root + s + 12), t: t + i * 0.065, dur: 0.18, vol: 0.08, type: 'triangle' });
@@ -219,7 +219,7 @@ export const GROOVES = [
     bass: [[0, 0, 3], [7, 0, 1], [10, 3, 2], [12, 5, 2]], stab: [2, 11] },
   { name: 'Bounce', kick: [0, 3, 8, 11], snare: [4, 12], clap: [12], hat: [0, 2, 3, 4, 6, 8, 10, 11, 12, 14], open: [6], swing: 0.08,
     bass: [[0, 0, 2], [3, 0, 1], [8, 7, 2], [11, 5, 2], [14, 3, 1]], stab: [6, 14] },
-  { name: 'Lazy Sunday', kick: [0, 6, 10], snare: [8], clap: [8], hat: [0, 2, 4, 6, 8, 10, 12, 14], open: [], swing: 0.18,
+  { name: 'Easy Sunday', kick: [0, 6, 10], snare: [8], clap: [8], hat: [0, 2, 4, 6, 8, 10, 12, 14], open: [], swing: 0.18,
     bass: [[0, 0, 4], [6, 5, 2], [10, 3, 4]], stab: [4, 12] },
 ];
 const SCALE = [0, 3, 5, 7, 10, 12]; // minor pentatonic

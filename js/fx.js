@@ -3,6 +3,7 @@ import { avatarSVG } from './avatar.js';
 import { el, esc, icon, reducedMotion, TYPE_SHOUT, TYPE_COLOR, TYPE_ICON } from './ui.js';
 import * as Sound from './sound.js';
 import { MOVES } from './content.js';
+import { trackConfirmed } from './rules.js';
 
 let queue = Promise.resolve();
 const enqueue = fn => (queue = queue.then(fn, fn));
@@ -65,7 +66,7 @@ export function celebratePoint(player, entry, unlockedMoves, info = null) {
   const rm = reducedMotion();
   const moves = unlockedMoves.map(m => m.id);
   const move = rm ? '' : rewind ? 'mv-backspin' : 'mv-' + (moves[Math.floor(Math.random() * moves.length)] || 'bounce');
-  const bg = { firstAsk: 'var(--sky)', words: 'var(--mint)', kind: 'var(--pink)', rewind: 'var(--grape)' }[entry.type];
+  const bg = { firstAsk: 'var(--sky)', words: 'var(--mint)', kind: 'var(--pink)', tryFirst: 'var(--orange)', rewind: 'var(--grape)' }[entry.type];
   const node = el(`<div class="celebrate ${rewind ? 'rewind' : ''}" style="--bgc:${bg}" role="alert">
     <div class="rays"></div>
     <div class="cel-who outline-text">${esc(player.name)}</div>
@@ -76,6 +77,7 @@ export function celebratePoint(player, entry, unlockedMoves, info = null) {
     <div class="label big-title">${icon(TYPE_ICON[entry.type], null, 'shout-ic')} ${TYPE_SHOUT[entry.type]}</div>
     <div class="gain"><span class="tag">${icon('bolt')} +${entry.xp} XP</span><span class="tag">${icon('star')} +${entry.stars}</span></div>
     ${entry.note ? `<div class="note">“${esc(entry.note)}”</div>` : ''}
+    ${entry.practice ? `<div class="note practice-note">${icon('sprout', null, 'inline-ic')} Practised: ${esc(entry.practice)}</div>` : ''}
     ${rewind ? '<div class="cel-who">Owned it. Replayed it. Double points!</div>' : ''}
     ${info ? `<div class="ticket-line">${icon('star', '#FFD23F')} ${esc(ticketLine(entry, info))}</div>` : ''}
     <div class="tap-hint">Tap to keep going</div>
@@ -114,7 +116,31 @@ export function celebrateLevelUp(player, level, unlocks) {
   });
 }
 
-export function celebrateChapter(n, title) {
+/** v3: a Training Track is finished. Practice gets the credit: the count of sessions, never a result. */
+export function celebrateTrack(player, track, res) {
+  return enqueue(() => {
+    Sound.levelUp();
+    confetti(120);
+    const rm = reducedMotion();
+    const n = trackConfirmed(track);
+    const prize = res.item ? unlockCard({ kind: 'item', item: res.item }, player)
+      : `<div class="card-reveal"><div class="flip"><div class="back">?</div><div class="front"><div class="big-ic">${icon('sprout')}</div>
+        <h3>Training badge${res.trophy > 1 ? ' #' + res.trophy : ''}</h3><p class="small">You have every Training item. Badges from here!</p></div></div></div>`;
+    const node = el(`<div class="celebrate levelup track-done" style="--bgc:var(--mint)" role="alert">
+      <div class="rays"></div>
+      <div class="label big-title">TRAINING COMPLETE!</div>
+      <div class="cel-who">${esc(player.name)}: ${esc(track.goal)}</div>
+      <div class="gain"><span class="tag">${icon('sprout')} ${n} practice session${n === 1 ? '' : 's'}</span></div>
+      <div class="reveal-row"><div class="td-dancer">${avatarSVG(player.avatar, { expr: 'proud', cls: rm ? '' : 'mv-cheer' })}</div>${prize}</div>
+      <p class="cel-who small-who">Practice changed what you can do.</p>
+      <button class="btn huge pink" data-close>See Then vs Now</button>
+    </div>`);
+    setTimeout(() => Sound.unlockSfx(), 1300);
+    return show(node, { buttonOnly: true });
+  });
+}
+
+export function celebrateChapter(n, title, why = 'The whole crew\'s XP unlocked it together.') {
   return enqueue(() => {
     Sound.chime();
     confetti(50);
@@ -123,7 +149,7 @@ export function celebrateChapter(n, title) {
       <div class="big-ic pop-in">${icon('book')}</div>
       <div class="label big-title">NEW CHAPTER!</div>
       <div class="cel-who">Chapter ${n}: ${esc(title)}</div>
-      <p class="cel-who small-who">The whole crew's XP unlocked it together.</p>
+      <p class="cel-who small-who">${esc(why)}</p>
       <div class="tap-hint">Find it in Story</div>
     </div>`);
     return show(node, { auto: 3800 });

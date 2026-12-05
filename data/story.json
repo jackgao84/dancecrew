@@ -1,5 +1,5 @@
 {
-  "_help": "Season 1. Chapters unlock from the Crew Pot (see CHAPTER_POT in js/rules.js). Cast: hero, sib, p1, p2, gp (the crew, in setup order) and kiko, dash, pip, sunny. bg: studio, street, park, rain, stage, backstage, home, rooftop. expr: happy, grin, wow, focus, heated, calm, proud, sleepy, wink, worried. move: bounce, wave, pop, kick, robot, spin, glide, freeze, cheer. prop: flyer, boombox, lace, trophy, mic. x is 0-100 across the panel. Text can use {hero} {sib} {p1} {p2} {gp} {crew} {rival}.",
+  "_help": "Season 1 (chapters 1–6) unlocks from the Crew Pot (see CHAPTER_POT in js/rules.js). A chapter with \"unlock\": \"track\" (Season 2, chapter 7) opens when the crew finishes its first Training Track. Cast: hero, sib, p1, p2, gp (the crew, in setup order) and kiko, dash, pip, sunny. bg: studio, street, park, rain, stage, backstage, home, rooftop. expr: happy, grin, wow, focus, heated, calm, proud, sleepy, wink, worried. move: bounce, wave, pop, kick, robot, spin, glide, freeze, cheer. prop: flyer, boombox, lace, trophy, mic. x is 0-100 across the panel. Text can use {hero} {sib} {p1} {p2} {gp} {crew} {rival}.",
   "chapters": [
     {
       "title": "The Flyer",
@@ -139,6 +139,38 @@
         { "bg": "stage",
           "cast": [{ "who": "sunny", "x": 16, "expr": "proud" }, { "who": "kiko", "x": 38, "expr": "grin", "move": "cheer" }, { "who": "hero", "x": 62, "expr": "proud", "move": "cheer" }, { "who": "pip", "x": 84, "expr": "grin" }], "props": [{ "type": "trophy", "x": 50, "y": 74 }],
           "say": [{ "who": "sunny", "text": "The Heart of the Showcase award goes to… {crew}!" }, { "who": "kiko", "text": "You were AMAZING. Dance-off next season?" }] }
+      ]
+    },
+    {
+      "title": "Training Season",
+      "blurb": "A new competition, a tricky move, and a lot of practice.",
+      "unlock": "track",
+      "season": 2,
+      "panels": [
+        { "bg": "studio", "caption": "A new flyer goes up: the Spring Jam. Three rounds. Judges pick each one.",
+          "cast": [{ "who": "hero", "x": 30, "expr": "grin", "move": "bounce" }, { "who": "sib", "x": 55, "expr": "wow" }, { "who": "p1", "x": 80, "expr": "happy" }],
+          "say": [{ "who": "hero", "text": "New season, new moves. Let's train!" }] },
+        { "bg": "studio", "caption": "Day 1. The new move: a Spin Freeze with a DOUBLE spin.",
+          "cast": [{ "who": "hero", "x": 34, "expr": "worried" }, { "who": "gp", "x": 68, "expr": "calm" }],
+          "say": [{ "who": "hero", "text": "I can't do it." }, { "who": "gp", "text": "Not yet. That's what practice is for." }] },
+        { "bg": "studio", "caption": "Training montage! The same tricky bit, again and again.",
+          "cast": [{ "who": "sib", "x": 20, "expr": "focus", "move": "kick" }, { "who": "hero", "x": 50, "expr": "focus", "move": "spin" }, { "who": "p2", "x": 80, "expr": "grin", "move": "bounce" }],
+          "say": [{ "who": "p2", "text": "Again! A little slower." }, { "who": "hero", "text": "Wobble… wobble… better!" }] },
+        { "bg": "stage", "caption": "The Spring Jam. Round 1.",
+          "cast": [{ "who": "sunny", "x": 20, "expr": "grin" }, { "who": "kiko", "x": 52, "expr": "grin", "move": "cheer" }, { "who": "hero", "x": 82, "expr": "wow" }],
+          "props": [{ "type": "mic", "x": 30, "y": 52 }],
+          "say": [{ "who": "sunny", "text": "The judges say… Round 1 goes to {rival}!" }] },
+        { "bg": "backstage", "caption": "Backstage. Everyone is quiet.",
+          "cast": [{ "who": "hero", "x": 34, "expr": "worried" }, { "who": "p1", "x": 68, "expr": "calm" }],
+          "say": [{ "who": "hero", "text": "We practised SO much." }, { "who": "p1", "text": "And it showed. The judges pick the round. What we practise is up to us." }] },
+        { "bg": "backstage", "caption": "{hero} is captain today.",
+          "cast": [{ "who": "hero", "x": 26, "expr": "focus" }, { "who": "sib", "x": 56, "expr": "grin" }, { "who": "gp", "x": 84, "expr": "happy" }],
+          "say": [{ "who": "hero", "text": "Okay, crew. What do we want to practise before the final round?" }, { "who": "sib", "text": "The double spin landing!" }] },
+        { "bg": "stage", "caption": "Final round. The double spin lands. Clean.",
+          "cast": [{ "who": "sib", "x": 16, "expr": "grin", "move": "spin" }, { "who": "p1", "x": 33, "expr": "grin", "move": "freeze" }, { "who": "hero", "x": 50, "expr": "proud", "move": "freeze" }, { "who": "p2", "x": 67, "expr": "grin", "move": "freeze" }, { "who": "gp", "x": 84, "expr": "grin", "move": "spin" }] },
+        { "bg": "stage", "caption": "The judges put {crew} third. The clean double spin? That came from practice.",
+          "cast": [{ "who": "sunny", "x": 16, "expr": "proud" }, { "who": "kiko", "x": 40, "expr": "grin", "move": "cheer" }, { "who": "hero", "x": 66, "expr": "proud", "move": "cheer" }, { "who": "pip", "x": 88, "expr": "grin" }],
+          "say": [{ "who": "kiko", "text": "Your double spin got SO much better since Round 1!" }, { "who": "hero", "text": "Practice made it better. Same time tomorrow, crew?" }] }
       ]
     }
   ]

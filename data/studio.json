@@ -1,0 +1,10 @@
+{
+  "_help": "Story Studio starter templates. Each is seeded once into the Studio as a draft: only its title and opening are filled in; everything after the opening is left for the writer. Never add choices, outcomes or an ending here.",
+  "templates": [
+    {
+      "id": "wizard",
+      "title": "The boy and the wizard who couldn't do magic",
+      "opening": "A boy wished he didn't get mad and could do things himself. A wizard appeared and said: 'I can't do magic. But I can teach you.'"
+    }
+  ]
+}

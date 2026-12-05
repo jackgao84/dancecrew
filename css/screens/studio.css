@@ -1,0 +1,49 @@
+/* v3 Story Studio: list, editor, player. Loaded after app.css. */
+.new-story { align-self: flex-start; }
+.st-section { display: flex; flex-direction: column; gap: 12px; }
+.st-section h2 { display: flex; align-items: center; gap: 8px; }
+.st-section h2 svg.ic { width: 32px; height: 32px; }
+.st-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; padding: 10px 14px; }
+.st-art { position: relative; width: 96px; height: 64px; flex: none; border: 3px solid var(--ink); border-radius: 14px; overflow: hidden; display: block; }
+.st-art svg { width: 100%; height: 100%; display: block; }
+.st-text { flex: 1; min-width: 160px; display: flex; flex-direction: column; overflow-wrap: anywhere; }
+.st-text b { font-size: 21px; }
+.st-text small { color: var(--ink-soft); font-weight: 700; }
+.st-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.st-form { display: flex; flex-direction: column; gap: 14px; max-width: 860px; width: 100%; margin: 0 auto; }
+.st-form .lbl { display: flex; flex-direction: column; gap: 6px; font-weight: 800; }
+.st-form .lbl small { font-weight: 700; color: var(--ink-soft); }
+.st-scene { min-height: 150px; font-size: 20px; line-height: 1.45; }
+.who-chip { display: inline-flex; align-items: center; gap: 6px; padding-left: 4px; }
+.who-av.xs { width: 32px; height: 32px; border-width: 2px; }
+.st-choices { display: flex; flex-direction: column; gap: 12px; }
+.st-choice { display: flex; flex-direction: column; gap: 8px; background: var(--cream); border: 3px solid var(--ink); border-radius: 20px; padding: 10px 12px; }
+.st-choice .icon-btn.sm { width: 44px; height: 44px; box-shadow: 0 3px 0 var(--ink); }
+.st-choice .icon-btn.sm svg.ic { width: 22px; height: 22px; }
+.add-choice { align-self: flex-start; }
+.st-save { justify-content: flex-end; }
+.st-form .linkish { align-self: flex-start; }
+
+.st-stage { display: flex; flex-direction: column; gap: 14px; max-width: 900px; width: 100%; margin: 0 auto; }
+.st-words { background: var(--white); border: var(--line) solid var(--ink); border-radius: 24px; box-shadow: 0 6px 0 var(--ink); padding: 16px 20px; font-size: 22px; line-height: 1.5; font-weight: 700; overflow-wrap: anywhere; user-select: text; -webkit-user-select: text; }
+.st-what { text-align: center; }
+.st-picks { display: flex; flex-direction: column; gap: 12px; align-items: stretch; }
+.st-pick { white-space: normal; min-height: 64px; text-align: center; }
+.st-chose { align-self: center; display: inline-flex; align-items: center; gap: 8px; font-weight: 900; background: var(--yellow-l); border: 3px solid var(--ink); border-radius: 999px; padding: 4px 16px 4px 8px; }
+.st-chose svg.ic { width: 26px; height: 26px; }
+.st-end { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.st-by { font-size: 22px; }
+.st-crew { display: flex; justify-content: center; gap: 4px; flex-wrap: wrap; }
+.st-crew .av { width: 90px; height: 135px; }
+
+@media (max-width: 640px) {
+  .st-art { width: 72px; height: 48px; }
+  .st-words { font-size: 19px; padding: 12px 14px; }
+  .st-crew .av { width: 60px; height: 90px; }
+  .st-save .btn { flex: 1 1 100%; }
+}
+
+/* v3: chapters can have more than six panels (Chapter 7 has eight): the dots shrink and wrap on phones. */
+.pdots { flex-wrap: wrap; justify-content: center; min-width: 0; flex: 1 1 auto; }
+@media (max-width: 640px) { .pdots { gap: 5px; } .pdots i { width: 13px; height: 13px; border-width: 2.5px; } }

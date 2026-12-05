@@ -110,7 +110,8 @@ export default function home(root) {
   const unlocked = R.chaptersUnlocked(pot);
   const next = R.nextChapterTarget(pot);
   const prev = R.CHAPTER_POT[unlocked - 1] || 0;
-  const unseen = content.story.slice(0, unlocked).some((c, i) => !s.storySeen.includes(i + 1));
+  const openCount = R.chaptersOpen(s, content.story);
+  const unseen = content.story.some((c, i) => R.chapterOpen(s, i + 1, content.story) && !s.storySeen.includes(i + 1));
   const ch = R.challengeProgress(s);
   const chDone = s.challenge?.doneWeek === R.weekKey();
   const rm = reducedMotion();
@@ -144,7 +145,7 @@ export default function home(root) {
         <div class="meter" style="--p:${Math.min(1, ch.count / Math.max(1, ch.target))};--fill:var(--sky)"><i></i></div>
         <p class="small">${chDone ? '<b>Done this week! Showcase unlocked.</b>' : `<b>${ch.count} of ${ch.target}</b> · resets Monday`}</p>
       </div>
-      <button class="big-link panel sky" data-act="story">${icon('book')}<span><b>Story</b><small>Chapter ${unlocked} of 6 unlocked</small></span>${unseen ? '<span class="tag new">NEW</span>' : ''}</button>
+      <button class="big-link panel sky" data-act="story">${icon('book')}<span><b>Story</b><small>${openCount} of ${content.story.length} chapters unlocked</small></span>${unseen ? '<span class="tag new">NEW</span>' : ''}</button>
       <button class="big-link panel mint" data-act="wall">${icon('wall')}<span><b>Crew Wall</b><small>Good moments from everyone</small></span></button>
     </section>
   </main>`);

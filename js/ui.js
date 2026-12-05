@@ -86,6 +86,22 @@ const ICONS = {
   pause: c => merged('<rect x="10" y="8" width="10" height="32" rx="3"/><rect x="28" y="8" width="10" height="32" rx="3"/>', c || '#fff'),
   skip: c => merged('<path d="M6,10 L22,24 L6,38 Z M22,10 L38,24 L22,38 Z"/><rect x="38" y="10" width="5" height="28" rx="2"/>', c || '#fff'),
   calm: c => merged('<circle cx="24" cy="24" r="20"/>', c || '#5EE0B0') + `<path d="M13,24 Q18,18 24,24 Q30,30 35,24" fill="none" ${S} stroke-width="4"/>`,
+  // v3
+  sprout: c => merged('<path d="M24,27 C13,27 6,20 5,9 C17,9 24,16 24,27 Z"/><path d="M24,23 C26,12 33,6 43,6 C43,17 36,23 24,23 Z"/><rect x="21" y="20" width="6" height="21" rx="3"/><rect x="11" y="37" width="26" height="8" rx="4"/>', c || '#5EE0B0')
+    + `<path d="M10,13 Q16,15 20,21 M38,10 Q32,13 28,19" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>`,
+  thennow: c => merged('<rect x="3" y="13" width="17" height="22" rx="4"/><rect x="27" y="7" width="18" height="32" rx="4"/>', c || '#FFD23F')
+    + `<path d="M15,24 H31 M26,18 L32,24 L26,30" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M15,24 H31 M26,18 L32,24 L26,30" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`,
+  camera: c => merged('<rect x="4" y="14" width="40" height="28" rx="8"/><path d="M15,15 L19,7 H29 L33,15 Z"/>', c || '#5CC8FF')
+    + `<circle cx="24" cy="28" r="9" fill="#fff" ${S}/><circle cx="24" cy="28" r="3.5" fill="${INK}"/><circle cx="37" cy="21" r="2.5" fill="#fff"/>`,
+  ball: c => merged('<circle cx="24" cy="24" r="19"/>', c || '#FF9F43')
+    + `<path d="M5,24 H43 M24,5 V43 M11,11 Q21,24 11,37 M37,11 Q27,24 37,37" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+  rocket: c => `<g transform="translate(24 24) rotate(40) scale(1.05)">`
+    + merged('<path d="M0,-19 C9,-10 10,1 8,11 L-8,11 C-10,1 -9,-10 0,-19 Z"/><path d="M-8,1 L-15,13 L-8,11 Z"/><path d="M8,1 L15,13 L8,11 Z"/>', c || '#FF9F43')
+    + `<path d="M-5,11 Q0,22 5,11 Z" fill="#FFD23F" ${S} stroke-width="2.5"/><circle cx="0" cy="-3" r="4.5" fill="#fff" ${S} stroke-width="2.5"/></g>`,
+  mic: c => merged('<rect x="16" y="4" width="16" height="26" rx="8"/>', c || '#FF7AB6')
+    + `<path d="M10,22 Q10,36 24,36 Q38,36 38,22 M24,36 V44 M16,44 H32" fill="none" ${S} stroke-width="4"/>`,
+  photo: c => merged('<rect x="4" y="8" width="40" height="32" rx="7"/>', c || '#fff')
+    + `<path d="M8,36 L19,23 L27,31 L32,26 L40,36 Z" fill="#5EE0B0" ${S} stroke-width="2.5"/><circle cx="34" cy="17" r="4" fill="#FFD23F" ${S} stroke-width="2.5"/>`,
 };
 
 export function icon(name, color, cls = '') {
@@ -94,10 +110,11 @@ export function icon(name, color, cls = '') {
   return `<svg class="ic ${cls}" viewBox="0 0 48 48" aria-hidden="true">${f(color)}</svg>`;
 }
 
-export const TYPE_ICON = { firstAsk: 'hand', words: 'words', kind: 'heart', rewind: 'rewind' };
-export const TYPE_COLOR = { firstAsk: 'sky', words: 'mint', kind: 'pink', rewind: 'grape' };
-export const TYPE_NAME = { firstAsk: 'First Ask', words: 'Used My Words', kind: 'Kind Move', rewind: 'Rewind' };
-export const TYPE_SHOUT = { firstAsk: 'FIRST ASK!', words: 'USED MY WORDS!', kind: 'KIND MOVE!', rewind: 'REWIND!' };
+export const TYPE_ICON = { firstAsk: 'hand', words: 'words', kind: 'heart', tryFirst: 'rocket', rewind: 'rewind' };
+export const TYPE_COLOR = { firstAsk: 'sky', words: 'mint', kind: 'pink', tryFirst: 'orange', rewind: 'grape' };
+export const TYPE_NAME = { firstAsk: 'First Ask', words: 'Used My Words', kind: 'Kind Move', tryFirst: 'Had a Go First', rewind: 'Rewind' };
+export const TYPE_PLURAL = { firstAsk: 'First Asks', words: 'Used My Words', kind: 'Kind Moves', tryFirst: 'Had a Go Firsts', rewind: 'Rewinds' };
+export const TYPE_SHOUT = { firstAsk: 'FIRST ASK!', words: 'USED MY WORDS!', kind: 'KIND MOVE!', tryFirst: 'HAD A GO FIRST!', rewind: 'REWIND!' };
 
 // ------------------------------------------------------------------ toast / modal
 let toastEl = null;

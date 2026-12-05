@@ -7,15 +7,15 @@ import * as Sound from '../sound.js';
 import * as R from '../rules.js';
 import { avatarSVG } from '../avatar.js';
 import { content } from '../data.js';
-import { RARE_ITEMS, RIVAL_CREW } from '../content.js';
+import { RARE_ITEMS, RIVAL_CREW, itemById } from '../content.js';
 import { gameById } from '../games/registry.js';
-import { el, esc, icon, actions, go, modal, timeAgo, reducedMotion, INK, TYPE_ICON, TYPE_COLOR, TYPE_SHOUT, TYPE_NAME } from '../ui.js';
+import { el, esc, icon, actions, go, modal, timeAgo, reducedMotion, INK, TYPE_ICON, TYPE_COLOR, TYPE_SHOUT, TYPE_NAME, TYPE_PLURAL } from '../ui.js';
 
 const SCORE_WORDS = ['', 'Nice groove', 'Smooth moves', 'Rewind Legend'];
 
 export function challengeText(c) {
   if (!c) return '';
-  const what = c.type === 'any' ? 'points' : (TYPE_NAME[c.type] + (c.target === 1 ? '' : 's'));
+  const what = c.type === 'any' ? 'points' : c.target === 1 ? TYPE_NAME[c.type] : (TYPE_PLURAL[c.type] || TYPE_NAME[c.type] + 's');
   return `${c.target} ${what} as a crew`;
 }
 
@@ -91,6 +91,7 @@ export function describe(item, lookup = State.player) {
           ? `<b>${name}</b> did a <b>REWIND</b>! Owned it and replayed it the right way.`
           : `<b>${name}</b> — ${TYPE_SHOUT[item.type].replace('!', '')}!`,
         note: item.note,
+        practice: item.practice || '',
       };
     case 'level': return { p, color: 'yellow', ic: 'bolt', html: `<b>${name}</b> reached <b>Level ${item.level}</b>!` };
     case 'challenge': return { p: null, color: 'pink', ic: 'flag', html: `<b>Crew challenge complete!</b> ${esc(challengeText({ type: item.type, target: item.target }))} · +${item.bonus} to the Crew Pot` };
@@ -110,9 +111,22 @@ export function describe(item, lookup = State.player) {
     }
     case 'improved':
       return { p, color: 'mint', ic: 'sparkle', milestone: true, html: `<b>${name}</b> is Most Improved at <b>${esc(gameTitle(item.game))}</b>!` };
+    // v3: a finished Training Track — the practice gets the credit; no numbers (milestones never show scores).
+    case 'track':
+      return {
+        p, color: 'mint', ic: 'sprout', milestone: true,
+        html: `<b>${name}</b> finished a Training Track: <b>${esc(item.goal || '')}</b>`,
+        note: item.item ? `Practised their way to the ${itemById(item.item)?.name || 'Training item'}` : 'Another Training badge',
+      };
+    case 'story':
+      return { p, color: 'sky', ic: 'book', html: `<b>${name}</b> wrote a story for the crew: <b>${esc(item.title || 'Untitled')}</b>`, note: 'Play it in Story → Crew stories' };
     default: return null;
   }
 }
+
+/** Shorten typed text (a goal or story title) so a moment line stays under 60 characters. */
+const fit = (text, room) => (text.length <= room ? text : text.slice(0, Math.max(1, room - 1)).trimEnd() + '…');
+const MOMENT_MAX = 59;
 
 /** One short line for the home-stage moments banner (plain text — escape when rendering). */
 export function momentText(item, lookup = State.player) {
@@ -127,6 +141,8 @@ export function momentText(item, lookup = State.player) {
     case 'mission': return { p, ic: 'flame', text: `${n} finished a mission!` };
     case 'showdown': return { p, ic: 'trophy', text: `${n} beat the Neon Owls!` };
     case 'improved': return { p, ic: 'sparkle', text: `${n} is Most Improved at ${gameTitle(item.game)}!` };
+    case 'track': { const pre = `${n} finished training: `; return { p, ic: 'sprout', text: `${pre}${fit(item.goal || '', MOMENT_MAX - pre.length - 1)}!` }; }
+    case 'story': { const pre = `${n} wrote a story: `; return { p, ic: 'book', text: pre + fit(item.title || 'Untitled', MOMENT_MAX - pre.length) }; }
     default: return null;
   }
 }
@@ -170,6 +186,7 @@ export default function wall(root) {
         <span class="post-ic">${icon(d.ic)}</span>
         <p>${d.html}</p>
         ${d.note ? `<p class="post-note">${d.milestone ? `${icon('star')} ${esc(d.note)}` : `“${esc(d.note)}”`}</p>` : ''}
+        ${d.practice ? `<p class="post-practice">${icon('sprout')} Practised: ${esc(d.practice)}</p>` : ''}
         <div class="post-foot">
           <small>${esc(timeAgo(it.ts))}</small>
           <span class="reactions">${reactionsHTML(it.id)}</span>

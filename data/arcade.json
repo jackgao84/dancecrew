@@ -77,5 +77,30 @@
       "title": "Showdown beaten this week!",
       "text": "The Neon Owls want a rematch — finish another Crew Challenge together!"
     }
+  },
+  "parts": {
+    "_help": "v3: after a weaker round the end card asks 'Which part do you want to practise?' with these chips (2–3 short parts per game). The pick shows on that game's next intro card.",
+    "beat": [
+      "Holds",
+      "Flicks",
+      "Chilling early"
+    ],
+    "dash": [
+      "Jumps",
+      "Slides",
+      "Running it back"
+    ],
+    "spark": [
+      "Spotting early",
+      "Picking a cool-down"
+    ],
+    "showdown": [
+      "Watching the Owls",
+      "Copying the order"
+    ],
+    "combo": [
+      "Hitting together",
+      "Two-hand CHILL"
+    ]
   }
 }

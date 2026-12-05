@@ -3,7 +3,7 @@
 import * as State from '../state.js';
 import * as Sound from '../sound.js';
 import { avatarSVG } from '../avatar.js';
-import { SKIN, HAIR_COLORS, OUTFIT_COLORS, SHOE_COLORS, ITEMS, RARE_ITEMS, itemById } from '../content.js';
+import { SKIN, HAIR_COLORS, OUTFIT_COLORS, SHOE_COLORS, ITEMS, RARE_ITEMS, TRACK_ITEMS, itemById } from '../content.js';
 import { el, esc, icon, actions, go, reducedMotion } from '../ui.js';
 
 const TABS = [
@@ -94,15 +94,15 @@ export function avatarEditor(host, avatar, { player = null, onChange = () => {},
       return;
     }
     const owned = new Set(player?.rareItems || []);
-    const items = [...ITEMS.filter(i => i.slot === t.slot), ...RARE_ITEMS.filter(i => i.slot === t.slot)];
+    const items = [...ITEMS.filter(i => i.slot === t.slot), ...RARE_ITEMS.filter(i => i.slot === t.slot), ...TRACK_ITEMS.filter(i => i.slot === t.slot)];
     opts.innerHTML = `<div class="tiles">${items.map(it => {
       const locked = it.rare ? !owned.has(it.id) : it.level > lv;
       const pvAv = { ...avatar, [t.slot]: it.id };
       return `<button class="tile ${avatar[t.slot] === it.id ? 'on' : ''} ${locked ? 'locked' : ''}" data-act="${locked ? 'locked' : 'item'}" data-slot="${t.slot}" data-val="${it.id}" data-lv="${it.level}" aria-label="${esc(it.name)}${locked ? ', locked' : ''}">
         <span class="tile-art">${avatarSVG(pvAv, { crop: t.crop })}</span>
         <span class="tile-name">${esc(it.name)}</span>
-        ${locked ? `<span class="tile-lock">${icon(it.rare ? 'trophy' : 'lock')}<b>${it.rare ? 'Showdown' : 'Lv ' + it.level}</b></span>` : ''}
-        ${it.rare && !locked ? '<span class="tag rare">RARE</span>' : ''}
+        ${locked ? `<span class="tile-lock">${icon(it.track ? 'sprout' : it.rare ? 'trophy' : 'lock')}<b>${it.track ? 'Training' : it.rare ? 'Showdown' : 'Lv ' + it.level}</b></span>` : ''}
+        ${it.rare && !locked ? `<span class="tag rare">${it.track ? 'TRAINING' : 'RARE'}</span>` : ''}
         ${newItems.has(it.id) ? '<span class="tag new">NEW</span>' : ''}
       </button>`;
     }).join('')}</div>`;
@@ -114,7 +114,8 @@ export function avatarEditor(host, avatar, { player = null, onChange = () => {},
     item: b => { avatar[b.dataset.slot] = b.dataset.val; paintOptions(); onChange(avatar); previewDance(avatar); },
     locked: b => {
       const rare = RARE_ITEMS.some(i => i.id === b.dataset.val);
-      const tip = el(`<div class="lock-tip pop-in">${rare ? 'Win a Showdown to unlock!' : `Reach Level ${b.dataset.lv} to unlock!`}</div>`);
+      const trained = TRACK_ITEMS.some(i => i.id === b.dataset.val);
+      const tip = el(`<div class="lock-tip pop-in">${trained ? 'Finish a Training Track to unlock!' : rare ? 'Win a Showdown to unlock!' : `Reach Level ${b.dataset.lv} to unlock!`}</div>`);
       host.querySelectorAll('.lock-tip').forEach(x => x.remove());
       b.appendChild(tip);
       setTimeout(() => tip.remove(), 1600);

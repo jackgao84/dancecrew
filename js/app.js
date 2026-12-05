@@ -1,7 +1,7 @@
 import * as State from './state.js';
 import * as Sound from './sound.js';
 import { $ } from './ui.js';
-import { loadContent } from './data.js';
+import { loadContent, content } from './data.js';
 import { lockParent } from './screens/pin.js';
 import onboarding from './screens/onboarding.js';
 import home from './screens/home.js';
@@ -19,9 +19,14 @@ import rest from './screens/rest.js';
 import arcade from './screens/arcade.js';
 import play from './screens/play.js';
 import calibrate from './screens/calibrate.js';
+import train from './screens/train.js';
+import track from './screens/track.js';
+import thennow from './screens/thennow.js';
+import studio from './screens/studio.js';
 import './games/rare-art.js';
+import './track-art.js';
 
-const routes = { home, player, closet, moves, story, chapter, mission, practice, wall, rewards, parent, rest, arcade, play, calibrate };
+const routes = { home, player, closet, moves, story, chapter, mission, practice, wall, rewards, parent, rest, arcade, play, calibrate, train, track, thennow, studio };
 let cleanup = null;
 let lastRoute = '';
 
@@ -38,6 +43,7 @@ function render() {
   }
   const [name, ...args] = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   State.settleTickets();
+  State.seedStudio(content.studio?.templates || []); // v3: the Story Studio's starter template, once (no-op after)
   const route = routes[name] ? name : 'home';
   // Tuning the beat from Parent settings is a round trip: the PIN stays in until parent mode is left.
   const tuning = lastRoute === 'parent' && route === 'calibrate' && /^\/parent(\/|$)/.test(decodeURIComponent(args[0] || ''));

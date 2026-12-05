@@ -47,7 +47,7 @@
 .partner-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; }
 
 /* ---------- sparkline ---------- */
-.sparkline { width: 114px; height: 40px; flex: none; }
+.sparkline { width: 114px; height: 48px; flex: none; }
 .sparkline .sp-bar { fill: var(--sky); stroke: var(--ink); stroke-width: 1.5; }
 .sparkline .sp-best { fill: var(--yellow); stroke: var(--ink); stroke-width: 1.5; }
 .sparkline .sp-last { fill: var(--pink); stroke: var(--ink); stroke-width: 1.5; }
@@ -158,3 +158,15 @@ p > svg.ic, .muted svg.ic, small > svg.ic { display: inline-block; width: 1.25em
   .end-score .pb.new { animation: none; }
   .celebrate .ticket-line { animation-duration: .01ms; }
 }
+
+/* v3: practice made visible — best-jump stars on the charts, practice lines on the end card */
+.sparkline .sp-pb { fill: var(--yellow); stroke: var(--ink); stroke-width: 1.2; stroke-linejoin: round; }
+.practice-lines { display: flex; flex-direction: column; gap: 8px; align-items: center; width: 100%; }
+.pl-journey { display: inline-flex; align-items: center; gap: 8px; background: var(--mint-l); border: 3px solid var(--ink); border-radius: 16px; padding: 6px 12px; font-weight: 800; text-align: left; }
+.pl-journey svg.ic { width: 28px; height: 28px; flex: none; }
+.pl-why { font-weight: 900; font-size: 19px; }
+.pl-tricky { display: flex; flex-direction: column; align-items: center; gap: 8px; background: var(--white); border: 3px solid var(--ink); border-radius: 18px; padding: 8px 12px; }
+.pl-tricky p { font-weight: 800; }
+.pl-tricky svg.ic { width: 24px; height: 24px; display: inline-block; vertical-align: -5px; }
+.focus-line { display: inline-flex; align-items: center; gap: 6px; background: var(--mint-l); border: 3px solid var(--ink); border-radius: 999px; padding: 2px 14px 2px 6px; font-weight: 800; }
+.focus-line svg.ic { width: 24px; height: 24px; }

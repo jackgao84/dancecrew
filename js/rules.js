@@ -1,9 +1,11 @@
 // Pure game rules. No DOM, no storage — safe to unit test in Node.
+import { TRACK, MASTERY, ATTRIBUTION } from './v3-config.js';
 
 export const POINT_TYPES = {
   firstAsk: { pts: 1, color: 'sky' },
   words:    { pts: 1, color: 'mint' },
   kind:     { pts: 1, color: 'pink' },
+  tryFirst: { pts: 1, color: 'orange' }, // v3 "Had a go first": tried it before asking for help
   rewind:   { pts: 2, color: 'grape' },
 };
 export const XP_PER_POINT = 10;
@@ -105,7 +107,7 @@ export function weekSummary(state, pid, ts = Date.now()) {
 }
 
 // ---- Weekly challenge -----------------------------------------------------
-export const CHALLENGE_TYPES = ['firstAsk', 'words', 'kind', 'rewind', 'any'];
+export const CHALLENGE_TYPES = ['firstAsk', 'words', 'kind', 'tryFirst', 'rewind', 'any'];
 
 export function challengeProgress(state, ts = Date.now()) {
   const c = state.challenge;
@@ -265,4 +267,121 @@ export function mostImproved(scores) {
   const last = avg(scores.slice(-3));
   const prev = avg(scores.slice(-7, -3));
   return prev > 0 ? last >= prev * 1.15 : last > 0;
+}
+
+// =====================================================================
+// v3 — Training Tracks, chapters, move mastery, practice attribution.
+// Practice is what counts: track progress = confirmed practice sessions, never results.
+// =====================================================================
+
+/** Day key n days after `day` (noon-anchored, so a clock change never skips a day). */
+export function addDays(day, n) {
+  const d = new Date(day + 'T12:00:00');
+  d.setDate(d.getDate() + n);
+  return dayKey(d.getTime());
+}
+
+export const defaultRewardMode = kind => (TRACK.recognitionKinds.includes(kind) ? 'recognition' : 'stars');
+export const isConfirmed = s => s.status === 'confirmed';
+export const trackTarget = t => Math.max(1, (t.perWeek || 1) * (t.weeks || 1));
+export const trackConfirmed = t => (t.sessions || []).filter(isConfirmed).length;
+export const trackPending = t => (t.sessions || []).filter(s => !isConfirmed(s)).length;
+/** The last day of the plan, including any weeks a grown-up added (more time, same target). */
+export const trackEndDay = t => addDays(t.startDay, ((t.weeks || 1) + (t.extraWeeks || 0)) * 7 - 1);
+export const trackTimeUp = (t, now = Date.now()) => dayKey(now) > trackEndDay(t);
+
+/** What the progress bar shows: confirmed practice against the plan; pending is a separate, lighter segment. */
+export function trackProgress(t) {
+  const target = trackTarget(t);
+  const confirmed = trackConfirmed(t);
+  const pending = trackPending(t);
+  const frac = Math.min(1, confirmed / target);
+  return {
+    target, confirmed, pending, frac,
+    pendingFrac: Math.min(1, (confirmed + pending) / target) - frac,
+    extra: Math.max(0, confirmed - target),
+  };
+}
+
+export const sessionsOn = (t, day) => (t.sessions || []).filter(s => s.day === day).length;
+export const canLogSession = (t, now = Date.now()) => !t.done && sessionsOn(t, dayKey(now)) < TRACK.sessionsPerDayMax;
+
+/** Ready for the After + Check: the plan is done, or its weeks are over, or a grown-up said so — and
+ *  there is at least one confirmed practice session. */
+export function trackReady(t, now = Date.now()) {
+  if (!t || t.done) return false;
+  const p = trackProgress(t);
+  if (p.confirmed < 1) return false;
+  return p.confirmed >= p.target || trackTimeUp(t, now) || !!t.readyEarly;
+}
+
+export const activeTracks = (state, pid) => (state.tracks || []).filter(t => t.pid === pid && !t.done);
+export const doneTracks = (state, pid) => (state.tracks || []).filter(t => t.pid === pid && t.done);
+export const anyTrackDone = state => (state.tracks || []).some(t => t.done);
+
+/** This week (Mon–Sun) on one track, for the "This week: 2 of 3" line. */
+export function trackWeek(t, now = Date.now()) {
+  const days = weekDays(now);
+  const s = (t.sessions || []).filter(x => days.includes(x.day));
+  return { confirmed: s.filter(isConfirmed).length, pending: s.filter(x => !isConfirmed(x)).length, goal: t.perWeek };
+}
+
+// A goal about results or other people (judges, places, beating someone) gets a friendly nudge
+// towards a skill. Never a block: the player can keep their words.
+const RESULT_WORDS = /\b(win|wins|winning|won|beat|beats|beating|first|1st|second|2nd|third|3rd|place|trophy|trophies|medal|gold|champion|champ|best in|better than|faster than|top)\b/i;
+export const goalNudge = text => RESULT_WORDS.test(String(text || ''));
+
+// ---- chapters: Season 1 opens from the Crew Pot; chapter 7 opens with the crew's first finished track
+/** Is chapter n (1-based) open? `chapters` is the story list (content.story). */
+export function chapterOpen(state, n, chapters) {
+  const ch = chapters?.[n - 1];
+  if (!ch) return false;
+  if (ch.unlock === 'track') return anyTrackDone(state);
+  return n <= chaptersUnlocked(crewPot(state));
+}
+export const chaptersOpen = (state, chapters) => (chapters || []).filter((_, i) => chapterOpen(state, i + 1, chapters)).length;
+
+// ---- move mastery (levels rise with uses in games, capped per day)
+export function masteryLevel(uses = 0) {
+  return Math.max(1, MASTERY.levelAt.filter(n => uses >= n).length);
+}
+/** Uses still needed for the next level (0 at the top). */
+export function masteryToNext(uses = 0) {
+  const next = MASTERY.levelAt.find(n => n > uses);
+  return next == null ? 0 : next - uses;
+}
+/** Add up to `n` uses on `day`, honouring the daily cap. Pure: returns a new record + how many landed. */
+export function addMastery(rec, n, day) {
+  const dayUses = rec?.day === day ? rec.dayUses || 0 : 0;
+  const added = Math.max(0, Math.min(Math.floor(n) || 0, MASTERY.dailyCap - dayUses));
+  return { uses: (rec?.uses || 0) + added, day, dayUses: dayUses + added, added };
+}
+
+// ---- Arcade: connect practice to change (one player's own rounds only — never anyone else's)
+/** Which kept rounds set a new personal best when they were played (the first round sets none). */
+export function pbMarks(g) {
+  const rounds = g?.rounds || [];
+  let best = null;
+  return rounds.map((r, i) => {
+    const mark = r.pb != null ? !!r.pb : (i > 0 && best != null && r.s > best);
+    best = Math.max(best ?? r.s, r.s);
+    return mark;
+  });
+}
+
+/**
+ * The practice lines for an end card. `rec` comes from recordRound.
+ * journey: "Your best in Beat Battle went from 420 to 980 over 12 rounds."
+ * why (after a new best): "You've played this 6 times this week. That's why."
+ * tricky (a weaker round): curiosity, never blame.
+ */
+export function practiceLines(rec, title, { crew = false } = {}) {
+  if (!rec) return { journey: '', why: '', tricky: false };
+  const journey = rec.count >= ATTRIBUTION.minRounds && rec.best > rec.first
+    ? `Your ${crew ? 'crew ' : ''}best in ${title} went from ${rec.first.toLocaleString()} to ${rec.best.toLocaleString()} over ${rec.count} rounds.` : '';
+  const why = !rec.newBest ? ''
+    : rec.weekRounds >= ATTRIBUTION.minWeekRounds ? `You've played this ${crew ? 'together ' : ''}${rec.weekRounds} times this week. That's why.`
+      : 'Every round you play is practice. That\'s why.';
+  const tricky = !rec.firstRound && !rec.newBest && rec.prevScore != null && rec.score < rec.prevScore && rec.score < rec.best;
+  return { journey, why, tricky };
 }

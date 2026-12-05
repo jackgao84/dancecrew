@@ -1,0 +1,56 @@
+/* v3 Then → Now wall, cards, card editor, first-card prompt. Loaded after app.css. */
+.tn-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 18px; align-items: start; }
+.tn-card { display: flex; flex-direction: column; gap: 10px; }
+.tnc-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.tnc-top .icon-btn.sm { margin-left: auto; width: 44px; height: 44px; box-shadow: 0 3px 0 var(--ink); }
+.tnc-top .icon-btn.sm svg.ic { width: 22px; height: 22px; }
+.tnc-moment { display: inline-flex; align-items: center; gap: 6px; align-self: flex-start; font-size: 15px; font-weight: 800; color: var(--ink-soft); background: var(--cream); border: 2px solid var(--cream-d); border-radius: 999px; padding: 2px 12px 2px 6px; }
+.tnc-moment svg.ic { width: 20px; height: 20px; }
+.tnc-pair { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; }
+.tnc-pair > p { display: flex; flex-direction: column; gap: 2px; border: 3px solid var(--ink); border-radius: 18px; padding: 8px 12px; min-height: 100%; overflow-wrap: anywhere; }
+.tnc-pair small { font-weight: 900; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-soft); }
+.tnc-then { background: var(--cream); }
+.tnc-then span { font-weight: 800; }
+.tnc-now { background: var(--mint-l); }
+.tnc-now span { font-weight: 900; font-size: 20px; }
+.tnc-pair > p:only-child { grid-column: 1 / -1; }
+.tnc-arrow svg.ic { width: 30px; height: 30px; }
+.tnc-practised { display: flex; gap: 8px; align-items: flex-start; background: var(--yellow-l); border: 3px solid var(--ink); border-radius: 18px; padding: 8px 12px; font-size: 18px; overflow-wrap: anywhere; }
+.tnc-practised svg.ic { width: 28px; height: 28px; flex: none; }
+.show-me { align-self: flex-start; }
+.show-overlay .modal { width: min(860px, calc(100vw - 24px)); }
+.show-card { display: flex; flex-direction: column; gap: 14px; }
+.show-card h2 { overflow-wrap: anywhere; }
+
+/* card editor */
+.card-overlay .modal { width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; }
+.card-editor { display: flex; flex-direction: column; gap: 12px; text-align: left; }
+.card-editor h2 { display: flex; align-items: center; gap: 8px; }
+.card-editor h2 svg.ic { width: 34px; height: 34px; }
+.card-editor .lbl { display: flex; flex-direction: column; gap: 4px; font-weight: 800; }
+.ce-who { display: flex; flex-wrap: wrap; gap: 8px; }
+.ce-media { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ce-slot { display: flex; flex-direction: column; gap: 8px; background: var(--cream); border: 3px solid var(--ink); border-radius: 20px; padding: 10px; min-width: 0; }
+.ce-slot h3 small { font-weight: 700; color: var(--ink-soft); font-size: 14px; }
+.ce-slot .cap-row { flex-direction: column; }
+.ce-slot .cap-btn { min-height: 48px; font-size: 16px; padding: 0 14px; }
+
+/* first-card prompt (parent Log tab) */
+.card-prompt { display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; align-items: center; margin-bottom: 16px; }
+.card-prompt > svg.ic { width: 56px; height: 56px; }
+.card-prompt .row { grid-column: 1 / -1; }
+.cards-panel { display: flex; flex-direction: column; gap: 12px; }
+.cards-panel > .btn { align-self: flex-start; }
+.cards-panel h2 { display: flex; align-items: center; gap: 8px; }
+.cards-panel h2 svg.ic { width: 32px; height: 32px; }
+.cards-who { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+
+@media (max-width: 640px) {
+  .tn-cards { grid-template-columns: 1fr; }
+  .tnc-pair { grid-template-columns: 1fr; }
+  .tnc-arrow { justify-self: center; transform: rotate(90deg); }
+  .ce-media { grid-template-columns: 1fr; }
+  .card-prompt { grid-template-columns: 1fr; }
+  .card-prompt > svg.ic { width: 44px; height: 44px; }
+}
+.season-head { grid-column: 1 / -1; font-size: 26px; margin-top: 10px; }

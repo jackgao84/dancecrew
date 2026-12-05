@@ -9,10 +9,14 @@ import { content } from '../data.js';
 import { REWARD_ICONS } from '../content.js';
 import { el, esc, icon, actions, go, toast, hideToast, modal, confirmBox, TYPE_ICON, TYPE_COLOR } from '../ui.js';
 import { t, lang } from '../i18n.js';
+import { TRACK, NOTES } from '../v3-config.js';
+import * as Media from '../media.js';
+import { editCard } from '../card-editor.js';
+import { cardHTML, showCard } from './thennow.js';
 import { requirePin, parentUnlocked, touchParent, choosePin, lockParent } from './pin.js';
 
-const TABS = ['log', 'rewards', 'challenge', 'crew', 'history', 'settings'];
-const TAB_ICON = { log: 'star', rewards: 'gift', challenge: 'flag', crew: 'crew', history: 'clock', settings: 'gear' };
+const TABS = ['log', 'training', 'rewards', 'challenge', 'crew', 'history', 'settings'];
+const TAB_ICON = { log: 'star', training: 'sprout', rewards: 'gift', challenge: 'flag', crew: 'crew', history: 'clock', settings: 'gear' };
 let selectedPid = null; // remembered while the app is open
 let undoTicker = null;
 
@@ -22,12 +26,13 @@ export default function parent(root, tab = 'log') {
     requirePin().then(ok => (ok ? go('#/parent/' + tab) : go('#/home')));
     return;
   }
+  const waiting = State.pendingSessions().length;
   const screen = el(`<main class="screen parent" lang="${lang()}">
     <header class="topbar">
       <div class="title"><h1>${icon('lock', '#9B6BFF', 'inline-ic')} ${esc(t('parentMode'))}</h1><div class="sub">${esc(State.get().gameName)}</div></div>
       <button class="btn small white" data-act="exit">${esc(t('lock'))}</button>
     </header>
-    <nav class="ptabs" role="tablist">${TABS.map(x => `<button class="ptab ${x === tab ? 'on' : ''}" role="tab" aria-selected="${x === tab}" data-act="tab" data-tab="${x}">${icon(TAB_ICON[x])}<span>${esc(t('tab_' + x))}</span></button>`).join('')}</nav>
+    <nav class="ptabs" role="tablist">${TABS.map(x => `<button class="ptab ${x === tab ? 'on' : ''}" role="tab" aria-selected="${x === tab}" data-act="tab" data-tab="${x}">${icon(TAB_ICON[x])}<span>${esc(t('tab_' + x))}</span>${x === 'training' && waiting ? `<i class="ptab-badge" aria-label="${esc(t('waitingLine', { n: waiting }))}">${waiting}</i>` : ''}</button>`).join('')}</nav>
     <section class="pbody"></section>
   </main>`);
   root.appendChild(screen);
@@ -54,15 +59,20 @@ function renderLog(body) {
   const s = State.get();
   if (!State.player(selectedPid)) selectedPid = s.players[0].id;
   const today = R.dayKey();
-  const types = ['firstAsk', 'words', 'kind', 'rewind'];
+  const types = ['firstAsk', 'words', 'kind', 'tryFirst', 'rewind'];
+  const waiting = State.pendingSessions().length;
   body.innerHTML = `
+    ${s.v3?.cardPrompt ? `<section class="panel yellow-l card-prompt">${icon('thennow')}<div><h2>${esc(t('cardPromptTitle'))}</h2><p>${esc(t('cardPromptText'))}</p></div>
+      <div class="row"><button class="btn pink" data-act="firstCard">${icon('plus')} ${esc(t('cardPromptAdd'))}</button><button class="btn small white" data-act="laterCard">${esc(t('cardPromptLater'))}</button></div></section>` : ''}
+    ${waiting ? `<button class="wait-line panel mint-l" data-act="training">${icon('sprout')}<b>${esc(t('waitingLine', { n: waiting }))}</b><span class="btn small mint">${esc(t('review'))} ${icon('next')}</span></button>` : ''}
     <h2>${esc(t('whoDidIt'))}</h2>
     <div class="who-row">${s.players.map(p => `
       <button class="who ${p.id === selectedPid ? 'on' : ''}" data-act="who" data-id="${p.id}" aria-pressed="${p.id === selectedPid}">
         <span class="who-av">${avatarSVG(p.avatar, { crop: 'head' })}</span>
         <b>${esc(p.name)}</b><small>${esc(t('ptsToday', { n: R.pointsOn(s, p.id, today) }))}</small>
       </button>`).join('')}</div>
-    <label class="note-row"><span>${esc(t('noteLabel'))}</span><input class="field" maxlength="140" placeholder="${esc(t('notePh'))}" autocomplete="off"></label>
+    <label class="note-row"><span>${esc(t('noteLabel'))}</span><input class="field note-in" maxlength="140" placeholder="${esc(t('notePh'))}" autocomplete="off"></label>
+    <label class="note-row practice-row"><span>${icon('sprout', null, 'inline-ic')} ${esc(t('practiceLabel'))}</span><input class="field practice-in" maxlength="${NOTES.practiceMax}" placeholder="${esc(t('practicePh'))}" autocomplete="off"></label>
     <h2>${esc(t('whatHappened'))}</h2>
     <div class="type-grid">${types.map(ty => `
       <button class="type-btn ${TYPE_COLOR[ty]}" data-act="log" data-type="${ty}">
@@ -71,9 +81,13 @@ function renderLog(body) {
         ${ty === 'rewind' ? '<i class="x2-badge">x2</i>' : ''}
       </button>`).join('')}</div>
     <p class="muted small center">${esc(t('undoHint'))}</p>`;
-  const note = body.querySelector('.note-row input');
+  const note = body.querySelector('.note-in');
+  const practice = body.querySelector('.practice-in');
 
   return actions(body, {
+    training: () => go('#/parent/training'),
+    firstCard: async () => { const c = await editCard({}); if (c) go('#/parent/log'); },
+    laterCard: () => { State.dismissCardPrompt(); go('#/parent/log'); },
     who: b => {
       selectedPid = b.dataset.id;
       body.querySelectorAll('.who').forEach(w => { const on = w.dataset.id === selectedPid; w.classList.toggle('on', on); w.setAttribute('aria-pressed', on); });
@@ -81,6 +95,7 @@ function renderLog(body) {
     log: b => {
       const type = b.dataset.type;
       const res = State.addEntry(selectedPid, type, note.value);
+      if (practice.value.trim()) State.setPracticeNote(res.entry.id, practice.value); // v3: "What I practised"
       const p = res.player;
       // Instant feedback (sound + overlay) happens synchronously inside this tap.
       FX.celebratePoint(p, res.entry, State.unlockedMoves(p), res);
@@ -88,6 +103,7 @@ function renderLog(body) {
       if (res.newChapter) FX.celebrateChapter(res.newChapter, content.story[res.newChapter - 1]?.title || '');
       if (res.challengeDone) FX.showcase(State.get().players, { sub: `+${State.get().challenge.bonus} XP to the Crew Pot` });
       note.value = '';
+      practice.value = '';
       showUndo(res.entry, p.name, () => go('#/parent/log'));
       // refresh the "pts today" counters
       const who = body.querySelector(`.who[data-id="${p.id}"] small`);
@@ -246,17 +262,34 @@ function renderHistory(body) {
         return `<li>
           <span class="h-ic ${TYPE_COLOR[e.type]}">${icon(TYPE_ICON[e.type])}</span>
           <span class="h-main"><b>${esc(p?.name || '')}</b> · ${esc(t('type_' + e.type))}${e.note ? ` — “${esc(e.note)}”` : ''}
+          ${e.practice ? `<span class="h-practice">${icon('sprout', null, 'inline-ic')} ${esc(t('practiced', { text: e.practice }))}</span>` : ''}
           <small>${new Date(e.ts).toLocaleString(lang(), { weekday: 'short', hour: 'numeric', minute: '2-digit' })} · +${e.xp} XP</small></span>
-          ${canUndo ? `<button class="btn small white" data-act="undo" data-id="${e.id}">${esc(t('undo'))}</button>` : ''}
+          <span class="h-btns">${canUndo ? `<button class="btn small white" data-act="undo" data-id="${e.id}">${esc(t('undo'))}</button>` : ''}
+          <button class="btn small white" data-act="practice" data-id="${e.id}" aria-label="${esc(t('addPracticeNote'))}">${icon('sprout')}${e.practice ? icon('pencil') : icon('plus')}</button></span>
         </li>`;
       }).join('')}</ul>` : `<p class="muted">${esc(t('none'))}</p>`}</div>`;
   };
   paint();
   const off = actions(body, {
     undo: b => { if (State.undoEntry(b.dataset.id)) { Sound.soft(); toast(esc(t('undone'))); } go('#/parent/history'); },
+    practice: b => practiceNoteModal(State.get().log.find(e => e.id === b.dataset.id), () => go('#/parent/history')),
   });
   const timer = setInterval(() => { if (items.some(e => State.canUndo(e))) paint(); }, 5000);
   return () => { off(); clearInterval(timer); };
+}
+
+/** v3: attach (or edit) a short "What I practised" note on any point, any time. Never touches XP. */
+function practiceNoteModal(entry, after) {
+  if (!entry) return;
+  const m = modal(`<h2>${icon('sprout', null, 'inline-ic')} ${esc(t('practiceNote'))}</h2>
+    <p class="muted">${esc(State.player(entry.pid)?.name || '')} · ${esc(t('type_' + entry.type))}</p>
+    <label class="lbl">${esc(t('practiceLabel'))}<input class="field" maxlength="${NOTES.practiceMax}" value="${esc(entry.practice || '')}" placeholder="${esc(t('practicePh'))}" autocomplete="off"></label>
+    <div class="row"><button class="btn white" data-a="cancel">${esc(t('cancel'))}</button><button class="btn mint" data-a="save">${esc(t('save'))}</button></div>`);
+  m.el.addEventListener('click', e => {
+    const a = e.target.closest('[data-a]')?.dataset.a;
+    if (a === 'cancel') m.close();
+    if (a === 'save') { State.setPracticeNote(entry.id, m.el.querySelector('input').value); Sound.chime(); m.close(); after(); }
+  });
 }
 
 // ------------------------------------------------------------------ SETTINGS
@@ -276,6 +309,7 @@ function renderSettings(body) {
         <h3>${esc(t('backup'))}</h3>
         <p>${esc(t('backupHint'))}</p>
         <p class="small"><b>${esc(t('lastBackup', { when: last }))}</b></p>
+        <p class="small backup-clips">${icon('camera', null, 'inline-ic')} ${esc(t('backupClips'))}</p>
         <div class="row"><button class="btn mint" data-act="export">${icon('download')} ${esc(t('exportBtn'))}</button>
         <button class="btn white" data-act="import">${icon('upload')} ${esc(t('importBtn'))}</button></div>
         <input type="file" accept="application/json,.json" hidden>
@@ -289,6 +323,13 @@ function renderSettings(body) {
         <div class="chips">${R.WIND_DOWN_OPTIONS.map(w => `<button class="chip ${s.arcade.windDown === w ? 'on' : ''}" data-act="wind" data-v="${w}">${w === 'off' ? esc(t('off')) : w}</button>`).join('')}</div>
         <p class="small muted">${esc(t('windDownHint'))}</p>
         <button class="linkish" data-act="tune">${esc(t('tune'))}</button>
+      </div>
+      <div class="panel mint-l clips-panel">
+        <h3>${icon('camera', null, 'inline-ic')} ${esc(t('clipsTitle'))}</h3>
+        <p class="small">${esc(t('clipsHint'))}</p>
+        <div class="clips-usage" aria-live="polite"><p class="muted small">…</p></div>
+        <ul class="clip-list plain"></ul>
+        <button class="btn mint" data-act="exportClips">${icon('download')} ${esc(t('exportClips'))}</button>
       </div>
       <div class="panel orange-l">
         <h3>${esc(t('startOver'))}</h3>
@@ -315,7 +356,33 @@ function renderSettings(body) {
       toast(esc(t('importBad')));
     }
   });
-  return actions(body, {
+  let alive = true;
+  const fillClips = async () => {
+    const u = await Media.usage().catch(() => null);
+    if (!alive || !u) return;
+    const usage = body.querySelector('.clips-usage');
+    usage.innerHTML = `<p><b>${esc(t('clipsUsage', { n: u.count, used: Media.formatMB(u.bytes), cap: Media.formatMB(u.capBytes) }))}</b></p>
+      <div class="track-meter sm" role="img" aria-label="${esc(Media.formatMB(u.bytes))}"><i class="tm-done" style="--p:${Math.min(1, u.bytes / u.capBytes)}"></i></div>
+      ${u.site ? `<p class="small muted">${esc(t('siteUsage', { used: Media.formatMB(u.site.usage) }))}</p>` : ''}
+      ${u.count ? `<p class="small">${esc(t(u.persisted ? 'keptSafe' : 'notKeptSafe'))}</p>` : ''}`;
+    body.querySelector('.clip-list').innerHTML = u.list.length ? u.list.map(m => {
+      const o = State.mediaOwner(m.id);
+      return `<li class="clip-row" data-id="${esc(m.id)}"><span class="clip-ic">${icon(m.kind === 'photo' ? 'photo' : 'camera')}</span>
+        <span class="clip-text"><b>${o ? `${esc(o.who)} · ${esc(t('slot_' + o.slot))}` : esc(t('clipUnused'))}</b>
+        <small>${o ? esc(o.what) + ' · ' : ''}${esc(Media.formatMB(m.size))}${m.duration ? ` · ${Math.round(m.duration)} s` : ''} · ${new Date(m.created).toLocaleDateString(lang())}</small></span>
+        <button class="btn small white" data-act="delClip" data-id="${esc(m.id)}">${icon('trash')} ${esc(t('deleteClip'))}</button></li>`;
+    }).join('') : `<li class="muted small">${esc(t('clipsNone'))}</li>`;
+  };
+  fillClips();
+  const off = actions(body, {
+    exportClips: () => exportClips(),
+    delClip: async b => {
+      if (!(await confirmBox({ title: esc(t('deleteClip')) + '?', text: esc(t('deleteClipQ')), yes: t('deleteClip'), no: t('cancel'), yesCls: 'pink' }))) return;
+      await Media.deleteMedia(b.dataset.id).catch(() => {});
+      State.forgetMedia(b.dataset.id);
+      toast(esc(t('clipDeleted')));
+      fillClips();
+    },
     sound: b => { State.setSetting('sound', b.dataset.v === '1'); Sound.setEnabled(State.get().sound); go('#/parent/settings'); },
     pin: async () => {
       if (!(await requirePin({ fresh: true }))) return;
@@ -329,6 +396,35 @@ function renderSettings(body) {
     tune: () => go('#/calibrate/' + encodeURIComponent('/parent/settings')),
     erase: () => eraseFlow(),
   });
+  return () => { alive = false; off(); };
+}
+
+/** Clips and photos, separately from the backup: the share sheet on iPad (→ Save to Files), downloads elsewhere. */
+async function exportClips() {
+  const list = await Media.listMedia().catch(() => []);
+  if (!list.length) { toast(esc(t('exportClipsNone'))); return; }
+  const ext = type => ({ 'video/quicktime': 'mov', 'video/mp4': 'mp4', 'video/webm': 'webm', 'image/jpeg': 'jpg', 'image/png': 'png', 'image/heic': 'heic', 'image/gif': 'gif', 'image/webp': 'webp' }[type] || (type.split('/')[1] || 'bin'));
+  const safe = v => String(v || '').replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-').slice(0, 30) || 'clip';
+  const files = [];
+  for (const m of list) {
+    const rec = await Media.getMedia(m.id);
+    if (!rec) continue;
+    const o = State.mediaOwner(m.id);
+    const name = `${R.dayKey(m.created)}-${safe(o?.who)}-${safe(o?.what)}-${o ? o.slot : 'clip'}.${ext(rec.type)}`;
+    files.push(new File([rec.blob], name, { type: rec.type }));
+  }
+  try {
+    if (navigator.canShare?.({ files }) && navigator.maxTouchPoints > 1) { await navigator.share({ files, title: t('exportClips') }); return; }
+  } catch (e) {
+    if (e?.name === 'AbortError') return;
+  }
+  for (const f of files) {
+    const url = URL.createObjectURL(f);
+    const a = el(`<a href="${url}" download="${esc(f.name)}"></a>`);
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 4000);
+    await new Promise(r => setTimeout(r, 300));
+  }
 }
 
 async function exportBackup(after) {
@@ -365,8 +461,136 @@ function eraseFlow() {
   m.el.addEventListener('click', e => {
     const a = e.target.closest('[data-a]')?.dataset.a;
     if (a === 'no') m.close();
-    if (a === 'yes' && !yes.disabled) { State.eraseAll(); lockParent(); location.hash = ''; location.reload(); }
+    if (a === 'yes' && !yes.disabled) {
+      yes.disabled = true;
+      Media.eraseAllMedia().finally(() => { State.eraseAll(); lockParent(); location.hash = ''; location.reload(); });
+    }
   });
 }
 
-const TAB_RENDER = { log: renderLog, rewards: renderRewards, challenge: renderChallenge, crew: renderCrew, history: renderHistory, settings: renderSettings };
+const TAB_RENDER = { log: renderLog, training: renderTraining, rewards: renderRewards, challenge: renderChallenge, crew: renderCrew, history: renderHistory, settings: renderSettings };
+
+// ------------------------------------------------------------------ TRAINING (v3)
+// Batch confirm practice, per-track reward mode, more time, finish now. Nothing here can lower
+// progress: there is no reject, and a track with practice logged can't be removed.
+function renderTraining(body) {
+  const s = State.get();
+  const pending = State.pendingSessions();
+  const picked = new Set(pending.map(x => x.session.id)); // everything starts ticked
+  const groups = [];
+  for (const x of pending) {
+    const g = groups.find(y => y.track.id === x.track.id);
+    if (g) g.items.push(x); else groups.push({ track: x.track, player: x.player, items: [x] });
+  }
+  const tracks = s.tracks.filter(tr => State.player(tr.pid) && (!tr.done || R.trackPending(tr)))
+    .sort((a, b) => Number(a.done) - Number(b.done) || b.created - a.created);
+  const day = d => new Date(d + 'T12:00:00').toLocaleDateString(lang(), { weekday: 'short', day: 'numeric', month: 'short' });
+  body.innerHTML = `
+    <div class="panel white waiting-panel">
+      <h2>${icon('clock')} ${esc(t('waitingTitle'))}</h2>
+      ${groups.length ? `<p class="muted small">${esc(t('waitingHint'))}</p>
+        ${groups.map(g => `<div class="wait-group">
+          <h3><span class="who-av sm">${avatarSVG(g.player.avatar, { crop: 'head' })}</span> ${esc(g.player.name)} · ${esc(g.track.goal)}</h3>
+          <div class="wait-items">${g.items.map(x => `<button class="wait-item on" data-act="pick" data-id="${x.session.id}" aria-pressed="true">
+            <span class="tick">${icon('check')}</span>${esc(day(x.session.day))}</button>`).join('')}</div></div>`).join('')}
+        <button class="btn huge mint confirm-btn" data-act="confirm">${icon('check')} <span>${esc(t('confirmN', { n: picked.size }))}</span></button>`
+      : `<p class="muted">${esc(t('nothingWaiting'))}</p>`}
+    </div>
+    <div class="panel white tracks-panel">
+      <h2>${icon('sprout')} ${esc(t('tracksTitle'))}</h2>
+      <p class="muted small">${esc(t('tracksHint'))}</p>
+      ${tracks.length ? tracks.map(tr => trackRow(tr)).join('') : `<p class="muted">${esc(t('noTracks'))}</p>`}
+      <p class="small muted">${esc(t('rewardHint', { n: TRACK.starsPerSession }))}</p>
+    </div>
+    <div class="cards-host"></div>`;
+  const confirmBtn = body.querySelector('.confirm-btn span');
+  const offCards = renderCardsPanel(body.querySelector('.cards-host'));
+  const off = actions(body, {
+    pick: b => {
+      const id = b.dataset.id;
+      if (picked.has(id)) picked.delete(id); else picked.add(id);
+      b.classList.toggle('on', picked.has(id));
+      b.setAttribute('aria-pressed', picked.has(id));
+      confirmBtn.textContent = t('confirmN', { n: picked.size });
+    },
+    confirm: () => {
+      if (!picked.size) return;
+      const res = State.confirmSessions([...picked]);
+      Sound.star(); FX.confetti(50);
+      const starLines = res.tracks.map(x => {
+        const tr = State.trackById(x.id);
+        return tr.reward === 'stars' ? t('starsFor', { n: x.n, name: State.player(x.pid)?.name || '' }) : '';
+      }).filter(Boolean);
+      toast(esc([t('confirmedN', { n: res.confirmed }), ...starLines].join(' · ')));
+      go('#/parent/training');
+    },
+    reward: b => { State.setTrackReward(b.dataset.id, b.dataset.v); Sound.chime(); go('#/parent/training'); },
+    week: b => { if (State.addTrackWeek(b.dataset.id)) toast(esc(t('weekAdded'))); go('#/parent/training'); },
+    finish: b => {
+      const tr = State.trackById(b.dataset.id);
+      if (!R.trackConfirmed(tr)) { toast(esc(t('finishNeeds'))); return; }
+      State.finishEarly(tr.id);
+      toast(esc(t('finishNowDone', { name: State.player(tr.pid)?.name || '' })));
+      go('#/parent/training');
+    },
+    words: b => editTrackWords(State.trackById(b.dataset.id), () => go('#/parent/training')),
+    remove: async b => {
+      if (await confirmBox({ title: esc(t('removeTrack')) + '?', text: esc(t('removeTrackQ')), yes: t('removeTrack'), no: t('cancel'), yesCls: 'pink' })) {
+        State.removeTrack(b.dataset.id);
+        go('#/parent/training');
+      }
+    },
+  });
+  return () => { off(); offCards?.(); };
+}
+
+function trackRow(tr) {
+  const p = State.player(tr.pid);
+  const pr = R.trackProgress(tr);
+  const mode = m => `<button class="chip ${tr.reward === m ? 'on' : ''}" data-act="reward" data-id="${tr.id}" data-v="${m}" aria-pressed="${tr.reward === m}">${esc(t(m === 'stars' ? 'rewardStars' : 'rewardRecognition'))}</button>`;
+  return `<div class="track-row" data-track="${tr.id}">
+    <div class="tr-head"><span class="who-av sm">${avatarSVG(p.avatar, { crop: 'head' })}</span>
+      <span class="tr-title"><span><b>${esc(p.name)}</b> · ${esc(tr.goal)}${tr.done ? ` <span class="tag">${esc(t('finished'))}</span>` : ''}</span><small>${pr.confirmed} / ${pr.target}${pr.pending ? ` · ${pr.pending} waiting` : ''} · ${esc(tr.how)}</small></span></div>
+    <div class="track-meter sm" role="img" aria-label="${pr.confirmed} of ${pr.target}"><i class="tm-done" style="--p:${pr.frac}"></i><i class="tm-wait" style="--s:${pr.frac};--p:${pr.pendingFrac}"></i></div>
+    ${tr.done ? '' : `<div class="lbl">${esc(t('rewardMode'))}<div class="chips">${mode('recognition')}${mode('stars')}</div></div>
+    <div class="row tr-actions">
+      <button class="btn small white" data-act="words" data-id="${tr.id}">${icon('pencil')} ${esc(t('editWords'))}</button>
+      ${(tr.extraWeeks || 0) < TRACK.maxExtraWeeks ? `<button class="btn small white" data-act="week" data-id="${tr.id}">${icon('plus')} ${esc(t('addWeek'))}</button>` : ''}
+      ${!tr.readyEarly && !R.trackReady(tr) ? `<button class="btn small white" data-act="finish" data-id="${tr.id}">${icon('check')} ${esc(t('finishNow'))}</button>` : ''}
+      ${tr.sessions.length ? '' : `<button class="btn small white" data-act="remove" data-id="${tr.id}">${icon('trash')} ${esc(t('removeTrack'))}</button>`}
+    </div>`}
+  </div>`;
+}
+
+function editTrackWords(tr, after) {
+  const m = modal(`<h2>${esc(t('editWords'))}</h2>
+    <label class="lbl">${esc(t('goalLabel'))}<input class="field" data-k="goal" maxlength="${TRACK.goalMax}" value="${esc(tr.goal)}"></label>
+    <label class="lbl">${esc(t('howLabel'))}<textarea class="field" data-k="how" rows="2" maxlength="${TRACK.planMax}">${esc(tr.how)}</textarea></label>
+    <div class="row"><button class="btn white" data-a="cancel">${esc(t('cancel'))}</button><button class="btn mint" data-a="save">${esc(t('save'))}</button></div>`);
+  m.el.addEventListener('click', e => {
+    const a = e.target.closest('[data-a]')?.dataset.a;
+    if (a === 'cancel') m.close();
+    if (a === 'save') {
+      State.editTrack(tr.id, { goal: m.el.querySelector('[data-k=goal]').value, how: m.el.querySelector('[data-k=how]').value });
+      Sound.chime(); m.close(); after();
+    }
+  });
+}
+
+// Then → Now cards for every player (grown-ups add, edit, remove; "Show me" replays them).
+function renderCardsPanel(host) {
+  const s = State.get();
+  const cards = [...s.thenNow].sort((a, b) => b.date.localeCompare(a.date) || b.created - a.created);
+  host.innerHTML = `<div class="panel white cards-panel">
+    <h2>${icon('thennow')} ${esc(t('cardsTitle'))}</h2>
+    <p class="muted small">${esc(t('cardsHint'))}</p>
+    <button class="btn pink" data-act="addCard">${icon('plus')} ${esc(t('addCard'))}</button>
+    ${cards.length ? State.crewInOrder().filter(p => cards.some(c => c.pid === p.id)).map(p => `<h3 class="cards-who"><span class="who-av sm">${avatarSVG(p.avatar, { crop: 'head' })}</span> ${esc(p.name)}</h3>
+      <div class="tn-cards">${cards.filter(c => c.pid === p.id).map(c => cardHTML(c)).join('')}</div>`).join('') : `<p class="muted">${esc(t('noCards'))}</p>`}
+  </div>`;
+  return actions(host, {
+    addCard: async () => { if (await editCard({})) go('#/parent/training'); },
+    edit: async b => { const r = await editCard({ card: State.get().thenNow.find(c => c.id === b.dataset.id) }); if (r) go('#/parent/training'); },
+    show: b => showCard(State.get().thenNow.find(c => c.id === b.dataset.id)),
+  });
+}

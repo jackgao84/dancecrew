@@ -84,7 +84,7 @@ function card(g, p, s) {
   const key = lastKey(p, g);
   const st = State.gameStats(p, key);
   const stats = st.rounds
-    ? `<div class="gc-stats"><span class="gc-best">${icon('trophy')} Best ${st.best.toLocaleString()}</span>${sparkline(st.scores, { best: st.best })}${improvedBadge(st.improvedCount)}</div>`
+    ? `<div class="gc-stats"><span class="gc-best">${icon('trophy')} Best ${st.best.toLocaleString()}</span>${sparkline(st.scores, { best: st.best, marks: st.marks })}${improvedBadge(st.improvedCount)}</div>`
     : `<div class="gc-stats"><span class="gc-best new">${icon('sparkle')} New game!</span></div>`;
   if (g.kind === 'showdown') {
     const status = R.showdownStatus(s, p);

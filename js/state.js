@@ -2,11 +2,15 @@
 // Every change goes through mutate(), which enforces:
 //  - XP never goes down (the only exception is cancelling a mis-tap inside the 60 s undo window);
 //  - Play Tickets are never negative and never taken away — the only decrease is the player
-//    spending one ticket to start a round (beginRound).
+//    spending one ticket to start a round (beginRound);
+//  - v3: Training Track progress never goes down (a confirmed session stays confirmed, a finished
+//    track stays finished, a track with confirmed practice is never removed) and move mastery
+//    uses never go down.
 
 import * as R from './rules.js';
 import { KEYS, migrateLegacyKeys, readKey, removeKey } from './storage-keys.js';
-import { ITEMS, RARE_ITEMS, MOVES, BONUS_COLORS, BONUS_COLOR_START_LEVEL, DEFAULT_REWARDS, ROLES, randomAvatar } from './content.js';
+import { ITEMS, RARE_ITEMS, TRACK_ITEMS, MOVES, BONUS_COLORS, BONUS_COLOR_START_LEVEL, DEFAULT_REWARDS, ROLES, randomAvatar } from './content.js';
+import { TRACK, WALL, NOTES, STUDIO, MASTERY } from './v3-config.js';
 
 const KEY = KEYS.game;
 const VERSION = 1;
@@ -47,6 +51,7 @@ export function onChange(fn) { listeners.add(fn); return () => listeners.delete(
  */
 export function mutate(fn, { allowXpDrop = false, ticketSpender = null } = {}) {
   const before = new Map(S.players.map(p => [p.id, { xp: p.xp, tickets: p.tickets || 0 }]));
+  const v3Before = snapV3(S);
   const snapshot = JSON.stringify(S);
   const refuse = msg => { S = JSON.parse(snapshot); throw new Error(msg); };
   const result = fn(S);
@@ -59,9 +64,32 @@ export function mutate(fn, { allowXpDrop = false, ticketSpender = null } = {}) {
     if (t > R.TICKET_CAP) refuse('Ticket bank is capped');
     if (t < b.tickets && !(ticketSpender === p.id && b.tickets - t === 1)) refuse('Tickets can never be taken away');
   }
+  const v3Problem = checkV3(v3Before, S);
+  if (v3Problem) refuse(v3Problem);
   persist();
   listeners.forEach(l => l());
   return result;
+}
+
+// v3 guard: what may never go down.
+function snapV3(s) {
+  return {
+    tracks: new Map((s.tracks || []).map(t => [t.id, { confirmed: (t.sessions || []).filter(R.isConfirmed).map(x => x.id), done: !!t.done }])),
+    mastery: new Map(s.players.map(p => [p.id, Object.entries(p.mastery || {}).map(([k, v]) => [k, v?.uses || 0])])),
+  };
+}
+function checkV3(b, s) {
+  for (const [id, t0] of b.tracks) {
+    const t = (s.tracks || []).find(x => x.id === id);
+    if (!t) { if (t0.confirmed.length || t0.done) return 'Track progress can never go down'; continue; }
+    if (t0.done && !t.done) return 'Track progress can never go down';
+    const still = new Set((t.sessions || []).filter(R.isConfirmed).map(x => x.id));
+    if (t0.confirmed.some(x => !still.has(x))) return 'Track progress can never go down';
+  }
+  for (const p of s.players) {
+    for (const [k, u] of b.mastery.get(p.id) || []) if ((p.mastery?.[k]?.uses || 0) < u) return 'Move mastery can never go down';
+  }
+  return null;
 }
 
 export function requestPersistentStorage() {
@@ -93,6 +121,8 @@ export function setPin(pin) {
 const V2_PLAYER_DEFAULTS = () => ({
   tickets: 0, warmupDay: null, paidRound: null, play: null, games: {}, rareItems: [],
   showdownWeek: null, showdownWonFor: null, showdownUsed: [], showdownProgress: null,
+  // v3: move mastery, the four Beat Battle moves (null = newest four), Arcade practice focus, trophies
+  mastery: {}, beatMoves: null, focus: {}, trackTrophies: 0,
 });
 
 function newPlayer(role, name, avatar, designed) {
@@ -129,6 +159,11 @@ export function createGame({ gameName, crewName, heroName, heroAvatar, others, p
     reactions: {},
     crewOrder: null,
     showdown: { openedWeek: null, opened: [] },
+    // v3
+    tracks: [],
+    thenNow: [],
+    studio: { stories: [], seeded: [] },
+    v3: { cardPrompt: true },
   };
   persist();
   listeners.forEach(l => l());
@@ -152,6 +187,12 @@ function migrate(s) {
   s.crewOrder = Array.isArray(s.crewOrder) ? s.crewOrder : null;
   s.showdown = s.showdown || { openedWeek: s.challenge?.doneWeek || null };
   s.showdown.opened = s.showdown.opened || (s.showdown.openedWeek ? [s.showdown.openedWeek] : []);
+  // v3: Training Tracks, Then → Now cards, Story Studio. A save without cards shows the first-card prompt.
+  s.tracks = Array.isArray(s.tracks) ? s.tracks : [];
+  s.thenNow = Array.isArray(s.thenNow) ? s.thenNow : [];
+  s.studio = s.studio && Array.isArray(s.studio.stories) ? s.studio : { stories: [] };
+  s.studio.seeded = Array.isArray(s.studio.seeded) ? s.studio.seeded : [];
+  s.v3 = s.v3 && typeof s.v3 === 'object' ? s.v3 : { cardPrompt: !s.thenNow.length };
   for (const p of s.players) {
     p.newItems = p.newItems || [];
     p.missions = p.missions || {};
@@ -172,7 +213,8 @@ export const pot = () => R.crewPot(S);
 
 export function unlockedItems(p) {
   const lv = level(p);
-  return [...ITEMS.filter(i => i.level <= lv), ...RARE_ITEMS.filter(i => (p.rareItems || []).includes(i.id))];
+  const owned = p.rareItems || [];
+  return [...ITEMS.filter(i => i.level <= lv), ...RARE_ITEMS.filter(i => owned.includes(i.id)), ...TRACK_ITEMS.filter(i => owned.includes(i.id))];
 }
 export const ownsItem = (p, id) => unlockedItems(p).some(i => i.id === id);
 export function unlockedMoves(p) {
@@ -474,7 +516,13 @@ export function recordRound(pid, key, score, now = Date.now()) {
     const g = p.games[key] || (p.games[key] = { rounds: [], best: 0, improvedAt: null });
     const sc = Math.max(0, Math.round(score));
     const prevBest = g.best || 0;
-    g.rounds.push({ s: sc, t: now });
+    const prevScore = g.rounds.at(-1)?.s ?? null;
+    // v3 practice attribution: where this game started, how many rounds ever, rounds this week.
+    if (g.first == null) g.first = g.rounds[0]?.s ?? sc;
+    g.count = (g.count ?? g.rounds.length) + 1;
+    const wk = R.weekKey(now);
+    g.week = g.week?.wk === wk ? { wk, n: g.week.n + 1 } : { wk, n: 1 };
+    g.rounds.push({ s: sc, t: now, pb: prevScore != null && sc > prevBest });
     if (g.rounds.length > R.ROUND_HISTORY) g.rounds = g.rounds.slice(-R.ROUND_HISTORY);
     g.best = Math.max(prevBest, sc);
     const scores = g.rounds.map(r => r.s);
@@ -486,13 +534,29 @@ export function recordRound(pid, key, score, now = Date.now()) {
       s.events.push({ id: uid(), ts: now, kind: 'improved', pid, game: key.split('.')[0] });
     }
     const rank = 1 + scores.filter(x => x > sc).length; // 1 = best of the kept rounds
-    return { best: g.best, prevBest, newBest: sc > prevBest && prevBest > 0, firstRound: g.rounds.length === 1, rank, improved, scores: scores.slice(-7) };
+    return {
+      best: g.best, prevBest, newBest: sc > prevBest && prevBest > 0, firstRound: g.count === 1, rank, improved, scores: scores.slice(-7),
+      score: sc, prevScore, first: g.first, count: g.count, weekRounds: g.week.n, marks: R.pbMarks(g).slice(-7),
+    };
   });
 }
 
 export function gameStats(p, key) {
   const g = p.games?.[key];
-  return { best: g?.best || 0, scores: (g?.rounds || []).slice(-7).map(r => r.s), improvedCount: g?.improvedCount || 0, rounds: g?.rounds?.length || 0 };
+  return {
+    best: g?.best || 0, scores: (g?.rounds || []).slice(-7).map(r => r.s), improvedCount: g?.improvedCount || 0, rounds: g?.rounds?.length || 0,
+    marks: R.pbMarks(g).slice(-7), first: g?.first ?? g?.rounds?.[0]?.s ?? 0, count: g?.count ?? g?.rounds?.length ?? 0,
+  };
+}
+
+/** v3: the part of a game this player picked to practise next ("Holds"); shown on the next intro card. */
+export function setGameFocus(pid, gameId, part) {
+  if (!player(pid)) return;
+  mutate(s => {
+    const p = s.players.find(x => x.id === pid);
+    p.focus = { ...(p.focus || {}), [gameId]: part ? String(part).slice(0, 30) : undefined };
+    if (!part) delete p.focus[gameId];
+  });
 }
 
 /** Showdown: remember how far the player got this week (attempts resume from there) and the points banked so far. */
@@ -557,8 +621,10 @@ export function crewInOrder() {
 }
 
 // ---------------------------------------------------------------- backup
+// Clips and photos live in IndexedDB (media.js) and are never in this file: it carries only their ids.
+export const BACKUP_CLIPS_NOTE = 'not included: clips and photos stay on this iPad (Parent mode → Settings → Clips & photos → Export clips)';
 export function exportJSON() {
-  return JSON.stringify({ app: 'crew-game', exported: new Date().toISOString(), data: S }, null, 1);
+  return JSON.stringify({ app: 'crew-game', exported: new Date().toISOString(), clips: BACKUP_CLIPS_NOTE, data: S }, null, 1);
 }
 export function importJSON(text) {
   let obj;
@@ -571,6 +637,7 @@ export function importJSON(text) {
   // Restoring a backup never takes Play Tickets away: keep the higher count per player.
   const before = new Map((S?.players || []).map(p => [p.id, p.tickets || 0]));
   const next = migrate(data);
+  mergeV3(S, next); // never lowers track progress or loses a card or a story
   for (const p of next.players) if (before.has(p.id)) p.tickets = Math.min(R.TICKET_CAP, Math.max(p.tickets, before.get(p.id)));
   S = next;
   persist();
@@ -580,4 +647,375 @@ export function importJSON(text) {
 export function eraseAll() {
   removeKey(KEY);
   S = null;
+}
+
+// =====================================================================
+// v3 — Training Tracks, Then → Now cards, practice notes, Story Studio.
+// Practice is what counts: a track's progress is its confirmed practice sessions, never a result.
+// None of this checks wind-down or the daily game cap, and none of it adds game time.
+// =====================================================================
+const oneLine = (v, max) => String(v ?? '').replace(/\s+/g, ' ').trim().slice(0, max);
+const longText = (v, max) => String(v ?? '').replace(/\r\n?/g, '\n').trim().slice(0, max);
+const nearest = (v, list, fallback) => {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return fallback;
+  return list.reduce((best, x) => (Math.abs(x - n) < Math.abs(best - n) ? x : best), list[0]);
+};
+const isDay = d => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ''));
+const RATING = v => (v == null || v === '' ? null : Math.max(1, Math.min(5, Math.round(Number(v)) || 1)));
+const mediaSlot = (x, at = Date.now()) => (x ? { media: x.media || null, kind: x.kind === 'video' || x.kind === 'photo' ? x.kind : null, rating: RATING(x.rating), at: x.at || at } : null);
+export const TRACK_CHAPTER = 7; // the chapter the crew's first finished track opens (data/story.json, `unlock: "track"`)
+export const trackById = id => S.tracks.find(t => t.id === id) || null;
+
+/** Start a Training Track (Goal + Plan). One active track per player (config). */
+export function createTrack(pid, { goal, kind, how, perWeek, weeks } = {}, now = Date.now()) {
+  if (!player(pid)) return null;
+  if (R.activeTracks(S, pid).length >= TRACK.activeMax) return { error: 'active' };
+  const k = TRACK.kinds.includes(kind) ? kind : 'other';
+  const t = {
+    id: uid(), pid, goal: oneLine(goal, TRACK.goalMax) || 'My skill', kind: k, how: oneLine(how, TRACK.planMax),
+    perWeek: nearest(perWeek, TRACK.perWeek, TRACK.defaultPerWeek), weeks: nearest(weeks, TRACK.weeks, TRACK.defaultWeeks), extraWeeks: 0,
+    reward: R.defaultRewardMode(k), created: now, startDay: R.dayKey(now),
+    sessions: [], before: null, after: null, checkins: [], check: null,
+    readyEarly: false, done: false, doneAt: null, cardId: null, item: null,
+  };
+  mutate(s => { s.tracks.push(t); });
+  return trackById(t.id);
+}
+
+/** Before/After: a clip or photo id (media.js) and/or a grown-up's 1–5 rating. Fields not given are kept. */
+export function setTrackMedia(trackId, slot, { media, kind, rating } = {}, now = Date.now()) {
+  if (!['before', 'after'].includes(slot) || !trackById(trackId)) return false;
+  mutate(s => {
+    const t = s.tracks.find(x => x.id === trackId);
+    const cur = t[slot] || {};
+    t[slot] = mediaSlot({
+      media: media !== undefined ? media : cur.media, kind: kind !== undefined ? kind : cur.kind,
+      rating: rating !== undefined ? rating : cur.rating,
+    }, now);
+    // A finished track's card shows the same media.
+    const card = t.cardId && s.thenNow.find(c => c.id === t.cardId);
+    if (card) card[slot] = t[slot] ? { ...t[slot] } : null;
+  });
+  return true;
+}
+
+/** "I practised!" — one tap, a pending session until a grown-up confirms it. */
+export function logSession(trackId, now = Date.now()) {
+  const t = trackById(trackId);
+  if (!t || !R.canLogSession(t, now)) return null;
+  const sess = { id: uid(), ts: now, day: R.dayKey(now), status: 'pending' };
+  mutate(s => { s.tracks.find(x => x.id === trackId).sessions.push(sess); });
+  return sess;
+}
+
+/** The player takes back their own mis-tap, only while it is pending and only for a minute. */
+export function undoSession(trackId, sessionId, now = Date.now()) {
+  const sess = trackById(trackId)?.sessions.find(x => x.id === sessionId);
+  if (!sess || sess.status !== 'pending' || now - sess.ts > TRACK.undoMs) return false;
+  mutate(s => { const t = s.tracks.find(x => x.id === trackId); t.sessions = t.sessions.filter(x => x.id !== sessionId); });
+  return true;
+}
+
+/** Every session waiting for a grown-up (finished tracks too), oldest first. */
+export function pendingSessions() {
+  return S.tracks.flatMap(t => t.sessions.filter(x => !R.isConfirmed(x)).map(session => ({ track: t, session, player: player(t.pid) })))
+    .filter(x => x.player).sort((a, b) => a.session.ts - b.session.ts);
+}
+
+/** Parent batch confirm. Stars only in "recognition + stars" mode, given now and never taken back. */
+export function confirmSessions(ids, now = Date.now()) {
+  const want = new Set(ids);
+  return mutate(s => {
+    const out = { confirmed: 0, stars: 0, tracks: [] };
+    for (const t of s.tracks) {
+      let n = 0;
+      for (const x of t.sessions) {
+        if (!want.has(x.id) || R.isConfirmed(x)) continue;
+        x.status = 'confirmed';
+        x.confirmedAt = now;
+        if (t.reward === 'stars' && TRACK.starsPerSession > 0) {
+          const p = s.players.find(q => q.id === t.pid);
+          if (p) { p.stars += TRACK.starsPerSession; x.stars = TRACK.starsPerSession; out.stars += TRACK.starsPerSession; }
+        }
+        n++;
+      }
+      if (n) { out.confirmed += n; out.tracks.push({ id: t.id, pid: t.pid, n }); }
+    }
+    return out;
+  });
+}
+
+export function setTrackReward(trackId, mode) {
+  if (!['recognition', 'stars'].includes(mode) || !trackById(trackId)) return false;
+  mutate(s => { s.tracks.find(x => x.id === trackId).reward = mode; });
+  return true;
+}
+/** Fix the words (a grown-up, or the player's Check in). The plan's numbers never change. */
+export function editTrack(trackId, { goal, how } = {}) {
+  if (!trackById(trackId)) return false;
+  mutate(s => {
+    const t = s.tracks.find(x => x.id === trackId);
+    if (goal != null && oneLine(goal, TRACK.goalMax)) t.goal = oneLine(goal, TRACK.goalMax);
+    if (how != null) t.how = oneLine(how, TRACK.planMax);
+  });
+  return true;
+}
+/** More time, same target: the progress bar never rescales. */
+export function addTrackWeek(trackId) {
+  const t = trackById(trackId);
+  if (!t || t.done || (t.extraWeeks || 0) >= TRACK.maxExtraWeeks) return false;
+  mutate(s => { const x = s.tracks.find(y => y.id === trackId); x.extraWeeks = (x.extraWeeks || 0) + 1; });
+  return true;
+}
+/** A grown-up says "finish now": the player does the After + Check once there is confirmed practice. */
+export function finishEarly(trackId) {
+  if (!trackById(trackId)) return false;
+  mutate(s => { s.tracks.find(x => x.id === trackId).readyEarly = true; });
+  return true;
+}
+/** Only a track with no sessions at all can be removed, so no practice is ever lost. */
+export function removeTrack(trackId) {
+  const t = trackById(trackId);
+  if (!t || t.sessions.length || t.done) return false;
+  mutate(s => { s.tracks = s.tracks.filter(x => x.id !== trackId); });
+  return true;
+}
+/** Mid-track "Is your plan working?" — the player may rewrite how they practise. */
+export function checkIn(trackId, { working = null, how = null } = {}, now = Date.now()) {
+  if (!trackById(trackId)) return false;
+  mutate(s => {
+    const t = s.tracks.find(x => x.id === trackId);
+    t.checkins = [...(t.checkins || []), { ts: now, working: ['yes', 'some', 'notyet'].includes(working) ? working : null, how: how != null ? oneLine(how, TRACK.planMax) : null }].slice(-20);
+    if (how != null && oneLine(how, TRACK.planMax)) t.how = oneLine(how, TRACK.planMax);
+  });
+  return true;
+}
+
+/**
+ * Finish a ready track: Check answers, a Then → Now card, a Training item (or a trophy once they
+ * have all), a Crew Wall milestone, and — for the crew's first finished track — Chapter 7.
+ * Returns { track, card, item, trophy, chapter } or null when the track isn't ready, or has no
+ * After yet (a clip, a photo or a grown-up's rating): a track never finishes with an empty Now.
+ */
+export function finishTrack(trackId, { worked = null, change = '', canNow = '' } = {}, now = Date.now()) {
+  const t0 = trackById(trackId);
+  if (!t0 || !R.trackReady(t0, now) || !(t0.after?.media || t0.after?.rating)) return null;
+  const firstForCrew = !R.anyTrackDone(S);
+  return mutate(s => {
+    const t = s.tracks.find(x => x.id === trackId);
+    const p = s.players.find(x => x.id === t.pid);
+    t.done = true;
+    t.doneAt = now;
+    t.check = { worked: ['yes', 'some', 'notyet'].includes(worked) ? worked : null, change: oneLine(change, TRACK.checkMax), canNow: oneLine(canNow, TRACK.checkMax) };
+    const n = R.trackConfirmed(t);
+    const card = {
+      id: uid(), pid: t.pid, date: R.dayKey(now), startDay: t.startDay, moment: '',
+      couldnt: t.goal, canNow: t.check.canNow || `${n} practice session${n === 1 ? '' : 's'} later`, autoNow: !t.check.canNow,
+      practised: t.how, before: t.before ? { ...t.before } : null, after: t.after ? { ...t.after } : null,
+      trackId: t.id, created: now, updated: now,
+    };
+    s.thenNow.push(card);
+    t.cardId = card.id;
+    const item = TRACK_ITEMS.find(i => !(p.rareItems || []).includes(i.id)) || null;
+    if (item) { p.rareItems = [...(p.rareItems || []), item.id]; p.newItems.push(item.id); t.item = item.id; } else p.trackTrophies = (p.trackTrophies || 0) + 1;
+    s.events.push({ id: uid(), ts: now, kind: 'track', pid: t.pid, goal: t.goal, item: item?.id || null });
+    if (firstForCrew) s.events.push({ id: uid(), ts: now, kind: 'chapter', chapter: TRACK_CHAPTER });
+    s.v3.cardPrompt = false;
+    trimHistory(s);
+    return { track: t, card, item, trophy: item ? 0 : p.trackTrophies, chapter: firstForCrew ? TRACK_CHAPTER : 0 };
+  });
+}
+
+// ---------------------------------------------------------------- Then → Now cards
+/** Add or edit a card (grown-ups). Returns the saved card, or null without a real player. */
+export function saveCard(card) {
+  if (!card || !player(card.pid)) return null;
+  const now = Date.now();
+  const id = card.id && S.thenNow.some(c => c.id === card.id) ? card.id : uid();
+  mutate(s => {
+    const prev = s.thenNow.find(c => c.id === id) || {};
+    const next = {
+      ...prev, id, pid: card.pid, date: isDay(card.date) ? card.date : prev.date || R.dayKey(now),
+      moment: oneLine(card.moment, WALL.momentMax), couldnt: oneLine(card.couldnt, WALL.textMax),
+      canNow: oneLine(card.canNow, WALL.textMax), practised: oneLine(card.practised, WALL.textMax),
+      before: card.before !== undefined ? mediaSlot(card.before, now) : prev.before || null,
+      after: card.after !== undefined ? mediaSlot(card.after, now) : prev.after || null,
+      trackId: prev.trackId || null, created: prev.created || now, updated: now,
+    };
+    if (card.canNow !== undefined && prev.autoNow && card.canNow !== prev.canNow) next.autoNow = false;
+    const i = s.thenNow.findIndex(c => c.id === id);
+    if (i >= 0) s.thenNow[i] = next; else s.thenNow.push(next);
+    s.v3.cardPrompt = false;
+  });
+  return S.thenNow.find(c => c.id === id);
+}
+export function removeCard(id) {
+  if (!S.thenNow.some(c => c.id === id)) return false;
+  mutate(s => {
+    s.thenNow = s.thenNow.filter(c => c.id !== id);
+    s.tracks.forEach(t => { if (t.cardId === id) t.cardId = null; });
+  });
+  return true;
+}
+export function dismissCardPrompt() { mutate(s => { s.v3.cardPrompt = false; }); }
+
+/** Is this clip/photo still shown anywhere (a track or a card)? */
+export function mediaInUse(mediaId) {
+  return !!mediaId && [...S.tracks, ...S.thenNow].some(x => x.before?.media === mediaId || x.after?.media === mediaId);
+}
+/** What a stored clip belongs to, for the parent's list: { who, what, slot } or null when unused. */
+export function mediaOwner(mediaId) {
+  for (const t of S.tracks) for (const slot of ['before', 'after']) if (t[slot]?.media === mediaId) return { who: player(t.pid)?.name || '', what: t.goal, slot };
+  for (const c of S.thenNow) for (const slot of ['before', 'after']) if (c[slot]?.media === mediaId) return { who: player(c.pid)?.name || '', what: c.canNow || c.couldnt, slot };
+  return null;
+}
+
+/** Forget a deleted clip everywhere it was used (any rating stays). */
+export function forgetMedia(mediaId) {
+  mutate(s => {
+    for (const x of [...s.tracks, ...s.thenNow]) {
+      for (const slot of ['before', 'after']) if (x[slot]?.media === mediaId) x[slot] = { ...x[slot], media: null, kind: null };
+    }
+  });
+}
+
+// ---------------------------------------------------------------- "What I practised" notes on points
+export function setPracticeNote(entryId, text) {
+  if (!S.log.some(e => e.id === entryId)) return false;
+  mutate(s => {
+    const e = s.log.find(x => x.id === entryId);
+    const v = oneLine(text, NOTES.practiceMax);
+    if (v) e.practice = v; else delete e.practice;
+  });
+  return true;
+}
+
+// ---------------------------------------------------------------- Story Studio
+/** Seed starter templates once each (fixed ids, so a restore never doubles them). */
+export function seedStudio(templates = [], now = Date.now()) {
+  if (!hasGame()) return;
+  const fresh = templates.filter(t => t?.id && !S.studio.seeded.includes(t.id));
+  if (!fresh.length) return;
+  mutate(s => {
+    for (const t of fresh) {
+      if (!s.studio.stories.some(x => x.id === 'tpl-' + t.id)) {
+        s.studio.stories.push({
+          id: 'tpl-' + t.id, template: t.id, title: oneLine(t.title, STUDIO.titleMax), scene: longText(t.opening, STUDIO.sceneMax),
+          bg: 'home', cast: [], choices: [], author: null, status: 'draft', created: now, updated: now,
+        });
+      }
+      s.studio.seeded.push(t.id);
+    }
+  });
+}
+/** Save a story exactly as written (no spelling changes, no marking). The first share posts to the Crew Wall. */
+export function saveStory(story, now = Date.now()) {
+  if (!story) return null;
+  const id = story.id && S.studio.stories.some(x => x.id === story.id) ? story.id : uid();
+  let shared = false;
+  mutate(s => {
+    const prev = s.studio.stories.find(x => x.id === id) || {};
+    const author = story.author && s.players.some(p => p.id === story.author) ? story.author : null;
+    const next = {
+      ...prev, id, title: oneLine(story.title, STUDIO.titleMax), scene: longText(story.scene, STUDIO.sceneMax),
+      bg: String(story.bg || prev.bg || 'home'), cast: (story.cast || []).filter(Boolean).slice(0, STUDIO.maxCast),
+      choices: (story.choices || []).slice(0, STUDIO.maxChoices)
+        .map(c => ({ label: oneLine(c?.label, STUDIO.choiceMax), next: longText(c?.next, STUDIO.outcomeMax) }))
+        .filter(c => c.label || c.next),
+      author, status: story.status === 'ready' ? 'ready' : 'draft', created: prev.created || now, updated: now,
+    };
+    if (next.status === 'ready' && !prev.sharedAt) { next.sharedAt = now; shared = true; }
+    const i = s.studio.stories.findIndex(x => x.id === id);
+    if (i >= 0) s.studio.stories[i] = next; else s.studio.stories.push(next);
+    if (shared && author) s.events.push({ id: uid(), ts: now, kind: 'story', pid: author, title: next.title });
+  });
+  return S.studio.stories.find(x => x.id === id);
+}
+export function removeStory(id) {
+  if (!S.studio.stories.some(x => x.id === id)) return false;
+  mutate(s => { s.studio.stories = s.studio.stories.filter(x => x.id !== id); });
+  return true;
+}
+
+// ---------------------------------------------------------------- move mastery
+/** A move's mastery level (1–3) for one player. */
+export const moveLevel = (p, moveId) => R.masteryLevel(p?.mastery?.[moveId]?.uses || 0);
+/** CSS class for a practised move ('' at level 1, so level 1 is exactly the original look). */
+export const masteryClass = (p, moveId) => { const l = moveLevel(p, moveId); return l > 1 ? 'mastery-' + l : ''; };
+
+/**
+ * A Beat Battle round is one use of each unlocked move the dancer did at least MASTERY.minHits
+ * times — at most MASTERY.dailyCap uses per move per day, so it never becomes a grind.
+ * Returns [{ id, name, added, uses, before, level }] for moves that gained a use.
+ */
+export function recordMoveUses(pid, hits = {}, now = Date.now()) {
+  const p = player(pid);
+  if (!p) return [];
+  const unlocked = new Set(unlockedMoves(p).map(m => m.id));
+  const day = R.dayKey(now);
+  const want = Object.entries(hits).filter(([id, n]) => unlocked.has(id) && n >= MASTERY.minHits);
+  if (!want.length) return [];
+  return mutate(s => {
+    const q = s.players.find(x => x.id === pid);
+    q.mastery = q.mastery || {};
+    const out = [];
+    for (const [id] of want) {
+      const before = R.masteryLevel(q.mastery[id]?.uses || 0);
+      const { added, ...rec } = R.addMastery(q.mastery[id], 1, day);
+      q.mastery[id] = rec;
+      if (added) out.push({ id, name: MOVES.find(m => m.id === id)?.name || id, added, uses: rec.uses, before, level: R.masteryLevel(rec.uses) });
+    }
+    return out;
+  });
+}
+
+/** The four moves Beat Battle uses (picked on the Moves screen). Only unlocked moves; [] = newest four. */
+export function setBeatMoves(pid, ids = []) {
+  const p = player(pid);
+  if (!p) return false;
+  const unlocked = new Set(unlockedMoves(p).map(m => m.id));
+  const clean = [...new Set(ids)].filter(id => unlocked.has(id)).slice(0, 4);
+  mutate(s => { s.players.find(x => x.id === pid).beatMoves = clean.length ? clean : null; });
+  return true;
+}
+
+// ---------------------------------------------------------------- restore merge
+/** Restoring a backup never lowers track progress or loses a card or story made since. Orphans go. */
+function mergeV3(cur, next) {
+  if (!cur) return;
+  const pids = new Set(next.players.map(p => p.id));
+  const byId = new Map(next.tracks.map(t => [t.id, t]));
+  for (const t of cur.tracks || []) {
+    const n = byId.get(t.id);
+    if (!n) { next.tracks.push(JSON.parse(JSON.stringify(t))); continue; }
+    const sess = new Map((n.sessions || []).map(x => [x.id, x]));
+    for (const x of t.sessions || []) {
+      const y = sess.get(x.id);
+      if (!y || (R.isConfirmed(x) && !R.isConfirmed(y))) sess.set(x.id, { ...x });
+    }
+    n.sessions = [...sess.values()].sort((a, b) => a.ts - b.ts);
+    if (t.done && !n.done) Object.assign(n, { done: true, doneAt: t.doneAt, check: t.check, cardId: t.cardId, item: t.item });
+    n.extraWeeks = Math.max(n.extraWeeks || 0, t.extraWeeks || 0);
+    n.before = n.before || t.before || null;
+    n.after = n.after || t.after || null;
+  }
+  next.tracks = next.tracks.filter(t => pids.has(t.pid));
+  const union = (a = [], b = []) => {
+    const m = new Map(a.map(x => [x.id, x]));
+    for (const x of b) if (!m.has(x.id) || (x.updated || 0) > (m.get(x.id).updated || 0)) m.set(x.id, JSON.parse(JSON.stringify(x)));
+    return [...m.values()];
+  };
+  next.thenNow = union(next.thenNow, cur.thenNow).filter(c => pids.has(c.pid));
+  next.studio.stories = union(next.studio.stories, cur.studio?.stories).filter(x => !x.author || pids.has(x.author));
+  next.studio.seeded = [...new Set([...(next.studio.seeded || []), ...(cur.studio?.seeded || [])])];
+  if (next.thenNow.length) next.v3.cardPrompt = false;
+  for (const p of next.players) {
+    const c = cur.players?.find(x => x.id === p.id);
+    if (!c) continue;
+    const trackOwned = (c.rareItems || []).filter(id => TRACK_ITEMS.some(i => i.id === id));
+    p.rareItems = [...new Set([...(p.rareItems || []), ...trackOwned])];
+    p.trackTrophies = Math.max(p.trackTrophies || 0, c.trackTrophies || 0);
+    for (const [k, v] of Object.entries(c.mastery || {})) if ((v?.uses || 0) > (p.mastery?.[k]?.uses || 0)) p.mastery = { ...p.mastery, [k]: { ...v } };
+  }
 }

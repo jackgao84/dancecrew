@@ -79,7 +79,15 @@ export const RARE_ITEMS = [
   { id: 'owlshades',  slot: 'face',   name: 'Owl-Eye Shades',    rare: true, blurb: 'A gift from the Neon Owls.' },
   { id: 'champcap',   slot: 'head',   name: 'Champion Snapback', rare: true, blurb: 'For crews who run it back.' },
 ];
-export const itemById = id => ITEMS.find(i => i.id === id) || RARE_ITEMS.find(i => i.id === id);
+// v3: Training items, one per finished Training Track (in this order; recognition for practice,
+// never for a result). Kept apart from RARE_ITEMS so Showdown prizes are unchanged. Art: js/track-art.js.
+export const TRACK_ITEMS = [
+  { id: 'practicekicks',  slot: 'shoes',  name: 'Practice Kicks',  rare: true, track: true, blurb: 'Every scuff is a practice session.' },
+  { id: 'focusband',      slot: 'head',   name: 'Focus Band',      rare: true, track: true, blurb: 'Eyes on the tricky bit.' },
+  { id: 'traininghoodie', slot: 'outfit', name: 'Training Hoodie', rare: true, track: true, blurb: 'Three chevrons: practise, practise, practise.' },
+  { id: 'practicestar',   slot: 'face',   name: 'Practice Star',   rare: true, track: true, blurb: 'Stuck on after a Training Track.' },
+];
+export const itemById = id => ITEMS.find(i => i.id === id) || RARE_ITEMS.find(i => i.id === id) || TRACK_ITEMS.find(i => i.id === id);
 
 export const MOVES = [
   { id: 'bounce', name: 'Bounce Step',  level: 1,  color: 'yellow', blurb: 'Knees soft, bounce to the beat.' },
