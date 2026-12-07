@@ -5,7 +5,7 @@
 // Cache Storage is shared with the other apps on this origin: only names with this app's prefix
 // (or its pre-prefix `crew-v<n>` names) are ever deleted.
 const PREFIX = 'dancecrew-';
-const VERSION = PREFIX + 'v4';
+const VERSION = PREFIX + 'v5';
 const ours = k => k.startsWith(PREFIX) || /^crew-v\d+$/.test(k);
 const FILES = [
   './',
@@ -90,6 +90,7 @@ const FILES = [
   './js/train-ui.js',
   './js/ui.js',
   './js/v3-config.js',
+  './js/village-pack.js',
   './data/arcade.json',
   './data/missions.json',
   './data/sparks.json',

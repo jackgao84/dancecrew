@@ -22,6 +22,12 @@
 .stage-hint { position: relative; text-align: center; font-size: 24px; font-weight: 900; z-index: 2; }
 .crew-row { position: relative; z-index: 2; display: flex; justify-content: center; align-items: flex-end; gap: 0; }
 
+/* ---------- inside the Family Hub village: the way back there leads the top bar (not drawn elsewhere) ---------- */
+.home .topbar .village-btn { flex: none; }
+@media (max-width: 640px) {
+  .home .topbar .village-btn { flex: 0 0 100%; } /* its own row on phones: the title row below stays as it is */
+}
+
 /* ---------- a crew member: avatar (tap = dance, hold = drag) + name tag (= their page) ---------- */
 .crew-member {
   flex: 1 1 0; max-width: 200px; min-width: 0;

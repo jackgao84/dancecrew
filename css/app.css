@@ -734,6 +734,12 @@ textarea.field { resize: vertical; min-height: 80px; }
 .settings-grid .panel { display: flex; flex-direction: column; gap: 10px; }
 .settings-grid .panel:first-child { grid-row: span 2; }
 .parent h3 { margin-top: 4px; }
+/* "Moving to the village" (only on the old address): its own panel after Clips & photos, drawn like it. */
+.village-move h3 { display: flex; align-items: center; gap: 8px; }
+.village-move h3 svg.ic { width: 28px; height: 28px; }
+.village-move .btn { align-self: flex-start; }
+.vm-out { display: flex; flex-direction: column; gap: 8px; }
+.vm-out:empty, .vm-msg:empty { display: none; }
 
 /* =========================================================
    Rewards (kid view)

@@ -5,7 +5,9 @@
 //    layout too); the order is saved;
 //  - idle life: every so often someone does a little move (off under reduced motion);
 //  - recent Crew Wall moments (last 24 h) show on a banner and the WHOLE crew cheers together —
-//    never a per-member "nothing yet" state.
+//    never a per-member "nothing yet" state;
+//  - inside the Family Hub village (same address, js/village-pack.js) a "Back to the village" button
+//    leads there. Anywhere else (GitHub Pages) it isn't drawn at all.
 import * as State from '../state.js';
 import * as Sound from '../sound.js';
 import * as R from '../rules.js';
@@ -15,6 +17,7 @@ import { content } from '../data.js';
 import { el, esc, icon, actions, go, reducedMotion, timeAgo } from '../ui.js';
 import { requirePin } from './pin.js';
 import { challengeText, wallItems, momentText } from './wall.js';
+import { villageHome } from '../village-pack.js';
 
 export { challengeText };
 
@@ -117,9 +120,11 @@ export default function home(root) {
   const rm = reducedMotion();
   const crew = State.crewInOrder();
   const moments = pickMoments(wallItems(s));
+  const village = villageHome();
 
   const screen = el(`<main class="screen home">
-    <header class="topbar">
+    <header class="topbar${village ? ' in-village' : ''}">
+      ${village ? `<button class="btn small sky village-btn" data-act="village">${icon('home', '#5EE0B0')} Back to the village</button>` : ''}
       <div class="title"><h1>${esc(s.gameName)}</h1><div class="sub">${esc(s.crewName)} · road to the Big Showcase</div></div>
       <button class="icon-btn" data-act="sound" aria-label="Sound on or off">${icon(s.sound ? 'sound' : 'mute')}</button>
       <button class="icon-btn grape" data-act="parent" aria-label="Parent mode">${icon('lock')}</button>
@@ -354,6 +359,7 @@ export default function home(root) {
       if (State.get().sound) Sound.chime();
     },
     parent: async () => { if (await requirePin()) go('#/parent'); },
+    village: () => { const v = villageHome(); if (v) location.assign(v); },
   });
 
   return () => {

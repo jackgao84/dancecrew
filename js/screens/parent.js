@@ -1,5 +1,6 @@
 // Parent mode: log real-life points, edit rewards, set the weekly challenge,
-// manage the crew and back up data. Everything here sits behind the PIN.
+// manage the crew and back up data (and, on the old address, pack it for the
+// Family Hub village). Everything here sits behind the PIN.
 import * as State from '../state.js';
 import * as Sound from '../sound.js';
 import * as R from '../rules.js';
@@ -14,6 +15,7 @@ import * as Media from '../media.js';
 import { editCard } from '../card-editor.js';
 import { cardHTML, showCard } from './thennow.js';
 import { requirePin, parentUnlocked, touchParent, choosePin, lockParent } from './pin.js';
+import { villageHome, pack, offerFile, PackError } from '../village-pack.js';
 
 const TABS = ['log', 'training', 'rewards', 'challenge', 'crew', 'history', 'settings'];
 const TAB_ICON = { log: 'star', training: 'sprout', rewards: 'gift', challenge: 'flag', crew: 'crew', history: 'clock', settings: 'gear' };
@@ -296,6 +298,8 @@ function practiceNoteModal(entry, after) {
 function renderSettings(body) {
   const s = State.get();
   const last = s.lastBackup ? new Date(s.lastBackup).toLocaleDateString(lang()) : t('never');
+  const village = villageHome();
+  let packed = null; // the last "Pack for the village" file, until it's saved
   body.innerHTML = `
     <div class="settings-grid">
       <div class="panel white">
@@ -331,6 +335,12 @@ function renderSettings(body) {
         <ul class="clip-list plain"></ul>
         <button class="btn mint" data-act="exportClips">${icon('download')} ${esc(t('exportClips'))}</button>
       </div>
+      ${village ? '' : `<div class="panel yellow-l village-move">
+        <h3>${icon('home', '#5EE0B0', 'inline-ic')} ${esc(t('villageTitle'))}</h3>
+        <p class="small">${esc(t('villageHint'))}</p>
+        <button class="btn mint" data-act="pack">${icon('download')} ${esc(t('villagePack'))}</button>
+        <div class="vm-out" aria-live="polite"></div>
+      </div>`}
       <div class="panel orange-l">
         <h3>${esc(t('startOver'))}</h3>
         <p class="small">${esc(t('startOverHint'))}</p>
@@ -390,6 +400,8 @@ function renderSettings(body) {
       if (pin) { State.setPin(pin); toast(esc(t('pinSaved'))); }
     },
     export: () => exportBackup(() => go('#/parent/settings')),
+    pack: async b => { packed = await packForVillage(b, body.querySelector('.vm-out')); },
+    saveFile: b => { if (packed) saveForVillage(b, packed); },
     import: () => file.click(),
     cap: b => { State.setArcade({ capMin: Number(b.dataset.v) }); toast(esc(t('arcadeSaved'))); go('#/parent/settings'); },
     wind: b => { State.setArcade({ windDown: b.dataset.v }); toast(esc(t('arcadeSaved'))); go('#/parent/settings'); },
@@ -449,6 +461,46 @@ async function exportBackup(after) {
   }
   State.mutate(s => { s.lastBackup = Date.now(); });
   after?.();
+}
+
+// ------------------------------------------------------------------ MOVING TO THE VILLAGE
+// Only on the game's old address: "Pack for the village" makes one file of everything saved here, which the
+// village's "Bring in old progress" reads. js/village-pack.js is the village's own module, copied byte for
+// byte; it only reads storage.
+const packMessage = e => (e instanceof PackError ? e.message : t('villageError'));
+
+async function packForVillage(btn, out) {
+  btn.disabled = true;
+  out.innerHTML = `<p class="small"><b>${esc(t('villagePacking'))}</b></p>`;
+  try {
+    const r = await pack({ kind: 'move' });
+    if (!r) { out.innerHTML = `<p class="small"><b>${esc(t('villageNothing'))}</b></p>`; return null; }
+    out.innerHTML = `<p class="small"><b>${esc(t('villagePacked'))}</b></p>
+      <ul class="plain">${r.games.map(g => `<li><b>${esc(g.name)}</b>: ${esc(g.summary)}</li>`).join('')}</ul>
+      <div class="row"><button class="btn mint" data-act="saveFile">${icon('download')} ${esc(t('villageSave'))}</button></div>
+      <p class="small vm-msg" role="status"></p>`;
+    return r;
+  } catch (e) {
+    console.warn('Pack', e);
+    out.innerHTML = `<p class="small"><b>${esc(packMessage(e))}</b></p>`;
+    return null;
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+// Called straight from the tap: the iPad only opens the share sheet (Save to Files) from one.
+function saveForVillage(btn, r) {
+  const msg = btn.closest('.vm-out').querySelector('.vm-msg');
+  msg.textContent = '';
+  offerFile(r.blob, r.name).then(how => {
+    if (how === 'cancelled') return; // the button stays for another go
+    btn.closest('.row').remove();
+    msg.textContent = t('villageSaved');
+  }, e => {
+    console.warn('Save', e);
+    msg.textContent = packMessage(e);
+  });
 }
 
 function eraseFlow() {
