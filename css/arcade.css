@@ -76,9 +76,8 @@
 .game-overlay > * { pointer-events: auto; }
 .intro-card, .end-card, .reason-card { width: min(560px, 100%); max-height: min(100%, calc(100dvh - 110px)); overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
 /* A card's main buttons stay in view at its bottom when its other parts need scrolling (short screens). */
-.end-card > .center-row, .intro-card > .center-row { position: sticky; bottom: 0; z-index: 2; width: 100%; background: var(--bg); padding: 8px 0 4px; flex-wrap: nowrap; }
+.end-card > .center-row, .intro-card > .center-row { position: sticky; bottom: 0; z-index: 2; width: 100%; background: var(--bg); padding: 8px 0 12px; flex-wrap: nowrap; }
 .end-card > .center-row > .btn, .intro-card > .center-row > .btn { flex: 0 1 auto; min-width: 0; }
-.intro-card > [data-act=start] { position: sticky; bottom: 0; z-index: 2; flex: none; }
 .intro-ic { width: 84px; height: 84px; border-radius: 26px; border: var(--line) solid var(--ink); display: grid; place-items: center; background: var(--yellow); box-shadow: 0 5px 0 var(--ink); }
 .intro-ic.pink { background: var(--pink); } .intro-ic.sky { background: var(--sky); } .intro-ic.mint { background: var(--mint); } .intro-ic.grape { background: var(--grape); } .intro-ic.orange { background: var(--orange); }
 .intro-ic svg.ic { width: 56px; height: 56px; }
@@ -151,10 +150,15 @@
   .ghost-text { font-size: 15px; }
 }
 
-/* Short landscape phones: tighter cards so more of them fits above the buttons. */
+/* Short landscape phones: wider, tighter cards so the whole start card fits without scrolling. */
 @media (orientation: landscape) and (max-height: 500px) {
   .game-overlay { inset: 60px 0 0 0; padding: 8px; }
-  .intro-card, .end-card, .reason-card { gap: 8px; }
+  .intro-card, .end-card, .reason-card { gap: 8px; width: min(720px, 100%); padding: 10px 16px; }
+  .intro-card > .intro-ic { position: absolute; top: 10px; left: 14px; width: 48px; height: 48px; border-radius: 16px; box-shadow: 0 3px 0 var(--ink); }
+  .intro-card > .intro-ic svg.ic { width: 32px; height: 32px; }
+  .intro-card > h2 { min-height: 48px; display: flex; align-items: center; padding: 0 56px; }
+  .intro-line { font-size: 17px; }
+  .intro-card .btn.huge, .end-card .btn.huge { min-height: 58px; font-size: 22px; padding: 0 26px; }
 }
 
 /* Icons inside running text size to the text (an unsized inline SVG fills its container). */
