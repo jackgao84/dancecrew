@@ -1,0 +1,9535 @@
+{
+ "device": "iPhone 13",
+ "viewport": {
+  "width": 390,
+  "height": 664
+ },
+ "engine": "webkit",
+ "pages": [
+  {
+   "route": "home",
+   "landed": "#/home",
+   "shot": "iphone-13/010-home.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/jmpcbc9fvoo",
+   "landed": "#/player/jmpcbc9fvoo",
+   "shot": "iphone-13/011-player-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/bv3xoe4fvoo",
+   "landed": "#/player/bv3xoe4fvoo",
+   "shot": "iphone-13/012-player-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "closet/jmpcbc9fvoo",
+   "landed": "#/closet/jmpcbc9fvoo",
+   "shot": "iphone-13/013-closet-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "moves/jmpcbc9fvoo",
+   "landed": "#/moves/jmpcbc9fvoo",
+   "shot": "iphone-13/014-moves-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "story",
+   "landed": "#/story",
+   "shot": "iphone-13/015-story.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/1",
+   "landed": "#/chapter/1",
+   "shot": "iphone-13/016-chapter-1.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/2",
+   "landed": "#/chapter/2",
+   "shot": "iphone-13/017-chapter-2.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/3",
+   "landed": "#/chapter/3",
+   "shot": "iphone-13/018-chapter-3.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/4",
+   "landed": "#/chapter/4",
+   "shot": "iphone-13/019-chapter-4.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/5",
+   "landed": "#/story",
+   "shot": "iphone-13/020-chapter-5.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/6",
+   "landed": "#/story",
+   "shot": "iphone-13/021-chapter-6.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/7",
+   "landed": "#/story",
+   "shot": "iphone-13/022-chapter-7.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/snap",
+   "landed": "#/mission/jmpcbc9fvoo/snap",
+   "shot": "iphone-13/023-mission-hero-snap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/solo",
+   "landed": "#/mission/jmpcbc9fvoo/solo",
+   "shot": "iphone-13/024-mission-hero-solo.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/cap",
+   "landed": "#/mission/jmpcbc9fvoo/cap",
+   "shot": "iphone-13/025-mission-hero-cap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/glitch",
+   "landed": "#/mission/jmpcbc9fvoo/glitch",
+   "shot": "iphone-13/026-mission-hero-glitch.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/bumped",
+   "landed": "#/mission/jmpcbc9fvoo/bumped",
+   "shot": "iphone-13/027-mission-hero-bumped.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/battle",
+   "landed": "#/mission/jmpcbc9fvoo/battle",
+   "shot": "iphone-13/028-mission-hero-battle.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/turn",
+   "landed": "#/mission/jmpcbc9fvoo/turn",
+   "shot": "iphone-13/029-mission-hero-turn.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/jmpcbc9fvoo/again",
+   "landed": "#/mission/jmpcbc9fvoo/again",
+   "shot": "iphone-13/030-mission-hero-again.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "practice/jmpcbc9fvoo",
+   "landed": "#/practice/jmpcbc9fvoo",
+   "shot": "iphone-13/031-practice-hero.jpg",
+   "issues": [],
+   "scope": "game-overlay",
+   "errors": []
+  },
+  {
+   "route": "wall",
+   "landed": "#/wall",
+   "shot": "iphone-13/032-wall.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rewards/jmpcbc9fvoo",
+   "landed": "#/rewards/jmpcbc9fvoo",
+   "shot": "iphone-13/033-rewards-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rest/jmpcbc9fvoo",
+   "landed": "#/rest/jmpcbc9fvoo",
+   "shot": "iphone-13/034-rest-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/jmpcbc9fvoo",
+   "landed": "#/arcade/jmpcbc9fvoo",
+   "shot": "iphone-13/035-arcade-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/bv3xoe4fvoo",
+   "landed": "#/arcade/bv3xoe4fvoo",
+   "shot": "iphone-13/036-arcade-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "calibrate/%2Farcade%2Fjmpcbc9fvoo",
+   "landed": "#/calibrate/%2Farcade%2Fjmpcbc9fvoo",
+   "shot": "iphone-13/037-calibrate-2Farcade-2Fhero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/jmpcbc9fvoo",
+   "landed": "#/train/jmpcbc9fvoo",
+   "shot": "iphone-13/038-train-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/jmpcbc9fvoo/new",
+   "landed": "#/train/jmpcbc9fvoo",
+   "shot": "iphone-13/039-train-hero-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "track/qrl852gfvoq",
+   "landed": "#/track/qrl852gfvoq",
+   "shot": "iphone-13/040-track-qrl852gfvoq.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "thennow/jmpcbc9fvoo",
+   "landed": "#/thennow/jmpcbc9fvoo",
+   "shot": "iphone-13/041-thennow-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio",
+   "landed": "#/studio",
+   "shot": "iphone-13/042-studio.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/edit/new",
+   "landed": "#/studio/edit/new",
+   "shot": "iphone-13/043-studio-edit-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent",
+   "landed": "#/parent/log",
+   "shot": "iphone-13/044-parent.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/log",
+   "landed": "#/parent/log",
+   "shot": "iphone-13/045-parent-log.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/rewards",
+   "landed": "#/parent/rewards",
+   "shot": "iphone-13/046-parent-rewards.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/history",
+   "landed": "#/parent/history",
+   "shot": "iphone-13/047-parent-history.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      131,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/challenge",
+   "landed": "#/parent/challenge",
+   "shot": "iphone-13/048-parent-challenge.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      88,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      131,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/training",
+   "landed": "#/parent/training",
+   "shot": "iphone-13/049-parent-training.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/settings",
+   "landed": "#/parent/settings",
+   "shot": "iphone-13/050-parent-settings.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/play/tpl-wizard",
+   "landed": "#/studio/play/tpl-wizard",
+   "shot": "iphone-13/051-studio-play.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "route": "studio/edit/tpl-wizard",
+   "landed": "#/studio/edit/tpl-wizard",
+   "shot": "iphone-13/052-studio-edit.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "games": [
+  {
+   "game": "beat",
+   "tier": "chill",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "iphone-13/053-beat-chill-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "iphone-13/054-beat-chill-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "iphone-13/055-beat-chill-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "iphone-13/056-beat-chill-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "groove",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "iphone-13/057-beat-groove-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "iphone-13/058-beat-groove-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "iphone-13/059-beat-groove-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "iphone-13/060-beat-groove-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "hype",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "iphone-13/061-beat-hype-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "iphone-13/062-beat-hype-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "iphone-13/063-beat-hype-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "iphone-13/064-beat-hype-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 21,
+   "again": 1
+  },
+  {
+   "game": "dash",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "iphone-13/065-dash-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "iphone-13/066-dash-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "iphone-13/067-dash-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "iphone-13/068-dash-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 29,
+   "again": 1
+  },
+  {
+   "game": "spark",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "iphone-13/069-spark-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "iphone-13/070-spark-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "iphone-13/071-spark-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "iphone-13/072-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "tapFail": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 17,
+   "again": 1
+  },
+  {
+   "game": "showdown",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "iphone-13/073-showdown-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "iphone-13/074-showdown-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "iphone-13/075-showdown-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "iphone-13/076-showdown-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 4,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 17,
+   "again": 0
+  },
+  {
+   "game": "combo",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "iphone-13/077-combo-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "iphone-13/078-combo-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "iphone-13/079-combo-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "iphone-13/080-combo-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "pause-card",
+   "steps": [
+    {
+     "at": "paused",
+     "shot": "iphone-13/081-pause-card.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ]
+  }
+ ],
+ "onboarding": [
+  {
+   "step": 0,
+   "shot": "iphone-13/001-onboarding-0.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 1,
+   "shot": "iphone-13/002-onboarding-1.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 2,
+   "shot": "iphone-13/003-onboarding-2.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 3,
+   "shot": "iphone-13/004-onboarding-3.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 4,
+   "shot": "iphone-13/005-onboarding-4.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 5,
+   "shot": "iphone-13/006-onboarding-5.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 6,
+   "shot": "iphone-13/007-onboarding-6.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 7,
+   "shot": "iphone-13/008-onboarding-7.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "overlay pin-overlay",
+   "errors": []
+  },
+  {
+   "step": 8,
+   "shot": "iphone-13/009-onboarding-8.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  }
+ ],
+ "clicks": [
+  {
+   "route": "player/qlb292ellt4",
+   "label": "practised I practised!",
+   "landed": "#/player/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.pink[data-act=rewards]",
+     "text": "Rewards",
+     "rect": [
+      32,
+      520,
+      160,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "iphone-13/082-click-player-hero-5.jpg"
+  },
+  {
+   "route": "player/qlb292ellt4",
+   "label": "track Open",
+   "landed": "#/track/xptxck9llt7",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.huge.pink[data-act=practised]",
+     "text": "I practised!",
+     "rect": [
+      32,
+      544,
+      326,
+      70
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/083-click-player-hero-6.jpg"
+  },
+  {
+   "route": "player/qlb292ellt4",
+   "label": "closet Closet 1 new! NEW",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile.on[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      557,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/084-click-player-hero-7.jpg"
+  },
+  {
+   "route": "player/qlb292ellt4",
+   "label": "thennow Then → Now What practice changed",
+   "landed": "#/thennow/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.mint[data-act=train]",
+     "text": "Training",
+     "rect": [
+      108,
+      473,
+      174,
+      54
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/085-click-player-hero-9.jpg"
+  },
+  {
+   "route": "player/qlb292ellt4",
+   "label": "arcade Arcade 10 tickets (+6 coming) · free war",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "player/qlb292ellt4",
+   "label": "arcade Arcade 10 tickets (+6 coming) · free war",
+   "landed": "#/player/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.big-link.panel.orange-l[data-act=arcade]",
+     "text": "Arcade 10 tickets (+6 coming) · free warm-up! PLAY",
+     "rect": [
+      12,
+      532,
+      366,
+      108
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/086-click-player-hero-10.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "done Done",
+   "landed": "#/player/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.pink[data-act=rewards]",
+     "text": "Rewards",
+     "rect": [
+      32,
+      520,
+      160,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "iphone-13/087-click-closet-hero-1.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Hair",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile.on[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      557,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/088-click-closet-hero-2.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Hair colour",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #4A2E22",
+     "rect": [
+      98,
+      557,
+      54,
+      54
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch.on[data-act=color]",
+     "text": "colour #7A4A2A",
+     "rect": [
+      166,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #B5502E",
+     "rect": [
+      234,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/089-click-closet-hero-3.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Skin",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #F5C9A0",
+     "rect": [
+      98,
+      557,
+      54,
+      54
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch.on[data-act=color]",
+     "text": "colour #E3A877",
+     "rect": [
+      166,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #C68650",
+     "rect": [
+      234,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/090-click-closet-hero-4.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Outfit",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Comfy Hoodie",
+     "rect": [
+      144,
+      557,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/091-click-closet-hero-5.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Outfit colour",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #FF7AB6",
+     "rect": [
+      98,
+      557,
+      54,
+      54
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #5CC8FF",
+     "rect": [
+      166,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch.on[data-act=color]",
+     "text": "colour #5EE0B0",
+     "rect": [
+      234,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/092-click-closet-hero-6.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Sneakers",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Stripe Hi-Tops",
+     "rect": [
+      144,
+      557,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/093-click-closet-hero-7.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Sneaker colour",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #FFD23F",
+     "rect": [
+      98,
+      557,
+      54,
+      54
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #FF7AB6",
+     "rect": [
+      166,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.swatch[data-act=color]",
+     "text": "colour #5CC8FF",
+     "rect": [
+      234,
+      557,
+      54,
+      54
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/094-click-closet-hero-8.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Hats",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      481,
+      75,
+      44
+     ],
+     "extra": "under span.msg"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Backwards Cap",
+     "rect": [
+      144,
+      557,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/095-click-closet-hero-9.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "tab Face",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Hair",
+     "rect": [
+      12,
+      148,
+      72,
+      44
+     ],
+     "extra": "under div.editor-preview"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Hair colour",
+     "rect": [
+      94,
+      148,
+      133,
+      44
+     ],
+     "extra": "under svg.av.mv-idle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Skin",
+     "rect": [
+      237,
+      148,
+      73,
+      44
+     ],
+     "extra": "under div.editor-preview"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile.locked[data-act=locked]",
+     "text": "Practice Star Training",
+     "rect": [
+      144,
+      536,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/096-click-closet-hero-10.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Short Crop",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      525,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/097-click-closet-hero-11.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Curly Top",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip.on[data-act=tab]",
+     "text": "Hair",
+     "rect": [
+      12,
+      24,
+      72,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Hair colour",
+     "rect": [
+      94,
+      24,
+      133,
+      44
+     ],
+     "extra": "under svg.av.mv-glide"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Skin",
+     "rect": [
+      237,
+      24,
+      73,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Outfit",
+     "rect": [
+      12,
+      78,
+      86,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Outfit colour",
+     "rect": [
+      108,
+      78,
+      148,
+      44
+     ],
+     "extra": "under svg.av.mv-glide"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Sneakers",
+     "rect": [
+      12,
+      132,
+      117,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Sneaker colour",
+     "rect": [
+      139,
+      132,
+      169,
+      44
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Top Bun",
+     "rect": [
+      144,
+      412,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Spiky Top",
+     "rect": [
+      144,
+      562,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/098-click-closet-hero-12.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Ponytail",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      525,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/099-click-closet-hero-13.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Long & Straight",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Hats",
+     "rect": [
+      12,
+      36,
+      75,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      36,
+      75,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Spiky Top",
+     "rect": [
+      144,
+      412,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      563,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/100-click-closet-hero-14.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Top Bun",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Hats",
+     "rect": [
+      12,
+      36,
+      75,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      36,
+      75,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Spiky Top",
+     "rect": [
+      144,
+      412,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      563,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/101-click-closet-hero-15.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Buzz Cut",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Hats",
+     "rect": [
+      12,
+      36,
+      75,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=tab]",
+     "text": "Face",
+     "rect": [
+      97,
+      36,
+      75,
+      44
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      112,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Spiky Top",
+     "rect": [
+      144,
+      412,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      563,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/102-click-closet-hero-16.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Side Tufts",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      33,
+      102,
+      138
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      484,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/103-click-closet-hero-17.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Spiky Top",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      33,
+      102,
+      138
+     ],
+     "extra": "under svg.av.mv-glide"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      484,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/104-click-closet-hero-18.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Space Buns",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      33,
+      102,
+      138
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      484,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/105-click-closet-hero-19.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Cloud Curls",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      33,
+      102,
+      138
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview.dancing"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      484,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/106-click-closet-hero-20.jpg"
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Tall Flat-Top",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "closet/qlb292ellt4",
+   "label": "item Tall Flat-Top",
+   "landed": "#/closet/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Short Crop",
+     "rect": [
+      30,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Curly Top",
+     "rect": [
+      144,
+      33,
+      102,
+      138
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Ponytail",
+     "rect": [
+      258,
+      33,
+      102,
+      138
+     ],
+     "extra": "under div.editor-preview"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.tile[data-act=item]",
+     "text": "Tall Flat-Top",
+     "rect": [
+      144,
+      484,
+      102,
+      138
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/107-click-closet-hero-21.jpg"
+  },
+  {
+   "route": "moves/qlb292ellt4",
+   "label": "beat Play a beat",
+   "landed": "#/moves/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.move-card.sky[data-act=pick]",
+     "text": "Wave Ripple",
+     "rect": [
+      137,
+      455,
+      115,
+      196
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/108-click-moves-hero-1.jpg"
+  },
+  {
+   "route": "moves/qlb292ellt4",
+   "label": "battle In Beat Battle",
+   "landed": "#/moves/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.move-card.sky[data-act=pick]",
+     "text": "Wave Ripple",
+     "rect": [
+      137,
+      392,
+      115,
+      196
+     ],
+     "extra": "under div.toast"
+    }
+   ],
+   "shot": "iphone-13/109-click-moves-hero-2.jpg"
+  },
+  {
+   "route": "moves/qlb292ellt4",
+   "label": "pick Bounce Step",
+   "landed": "#/moves/qlb292ellt4",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.move-card.sky[data-act=pick]",
+     "text": "Wave Ripple",
+     "rect": [
+      137,
+      467,
+      115,
+      196
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "iphone-13/110-click-moves-hero-3.jpg"
+  },
+  {
+   "route": "studio/edit/new",
+   "label": "save Save draft",
+   "landed": "#/studio/edit/new",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.pink[data-act=share]",
+     "text": "Share with the crew",
+     "rect": [
+      32,
+      568,
+      326,
+      54
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "iphone-13/111-click-studio-edit-new-25.jpg"
+  },
+  {
+   "route": "studio/edit/new",
+   "label": "try Try it",
+   "landed": "#/studio/edit/new",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.pink[data-act=share]",
+     "text": "Share with the crew",
+     "rect": [
+      32,
+      568,
+      326,
+      54
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "iphone-13/112-click-studio-edit-new-26.jpg"
+  },
+  {
+   "route": "studio/edit/new",
+   "label": "share Share with the crew",
+   "landed": "#/studio/edit/new",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.pink[data-act=share]",
+     "text": "Share with the crew",
+     "rect": [
+      32,
+      568,
+      326,
+      54
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "iphone-13/113-click-studio-edit-new-27.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "tab Log",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/114-click-parent-settings-1.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "tab Training 1",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/115-click-parent-settings-2.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "tab Rewards",
+   "landed": "#/parent/rewards",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/116-click-parent-settings-3.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "tab Challenge",
+   "landed": "#/parent/challenge",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      88,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      131,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/117-click-parent-settings-4.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "tab Crew",
+   "landed": "#/parent/crew",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      131,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/118-click-parent-settings-5.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "tab History",
+   "landed": "#/parent/history",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      131,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/119-click-parent-settings-6.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "tab Settings",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/120-click-parent-settings-7.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "sound On",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/121-click-parent-settings-8.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "sound Off",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/122-click-parent-settings-9.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 5 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/123-click-parent-settings-13.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 10 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/124-click-parent-settings-14.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 15 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/125-click-parent-settings-15.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 20 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/126-click-parent-settings-16.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 25 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/127-click-parent-settings-17.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 30 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/128-click-parent-settings-18.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 45 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/129-click-parent-settings-19.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 60 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/130-click-parent-settings-20.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 17:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/131-click-parent-settings-21.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 17:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/132-click-parent-settings-22.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 18:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/133-click-parent-settings-23.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 18:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/134-click-parent-settings-24.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 19:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/135-click-parent-settings-25.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 19:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/136-click-parent-settings-26.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 20:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/137-click-parent-settings-27.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 20:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/138-click-parent-settings-28.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 21:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/139-click-parent-settings-29.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "tab Log",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.wait-line.panel.mint-l[data-act=training]",
+     "text": "1 practice sessions waiting Review",
+     "rect": [
+      12,
+      592,
+      366,
+      105
+     ],
+     "extra": "under div.toast"
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/140-click-parent-training-1.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "tab Training 1",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/141-click-parent-training-2.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "tab Rewards",
+   "landed": "#/parent/rewards",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/142-click-parent-training-3.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "tab Challenge",
+   "landed": "#/parent/challenge",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      88,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      131,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/143-click-parent-training-4.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "tab Crew",
+   "landed": "#/parent/crew",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      131,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/144-click-parent-training-5.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "tab History",
+   "landed": "#/parent/history",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      131,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/145-click-parent-training-6.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "tab Settings",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/146-click-parent-training-7.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "pick Sat, Dec 12",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/147-click-parent-training-8.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "confirm Confirm 1",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/148-click-parent-training-9.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "week Add a week",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/149-click-parent-training-11.jpg"
+  },
+  {
+   "route": "parent/training",
+   "label": "finish Finish now",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/150-click-parent-training-12.jpg"
+  },
+  {
+   "route": "parent/rewards",
+   "label": "tab Log",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/151-click-parent-rewards-1.jpg"
+  },
+  {
+   "route": "parent/rewards",
+   "label": "tab Training",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/152-click-parent-rewards-2.jpg"
+  },
+  {
+   "route": "parent/rewards",
+   "label": "tab Rewards",
+   "landed": "#/parent/rewards",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/153-click-parent-rewards-3.jpg"
+  },
+  {
+   "route": "parent/rewards",
+   "label": "tab Challenge",
+   "landed": "#/parent/challenge",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      88,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      131,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/154-click-parent-rewards-4.jpg"
+  },
+  {
+   "route": "parent/rewards",
+   "label": "tab Crew",
+   "landed": "#/parent/crew",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      131,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/155-click-parent-rewards-5.jpg"
+  },
+  {
+   "route": "parent/rewards",
+   "label": "tab History",
+   "landed": "#/parent/history",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      131,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/156-click-parent-rewards-6.jpg"
+  },
+  {
+   "route": "parent/rewards",
+   "label": "tab Settings",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/157-click-parent-rewards-7.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "tab Log",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/158-click-parent-log-1.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "tab Training",
+   "landed": "#/parent/training",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/159-click-parent-log-2.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "tab Rewards",
+   "landed": "#/parent/rewards",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/160-click-parent-log-3.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "tab Challenge",
+   "landed": "#/parent/challenge",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      88,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      131,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/161-click-parent-log-4.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "tab Crew",
+   "landed": "#/parent/crew",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      131,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/162-click-parent-log-5.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "tab History",
+   "landed": "#/parent/history",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      131,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/163-click-parent-log-6.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "tab Settings",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/164-click-parent-log-7.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "laterCard Later",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/165-click-parent-log-9.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "who Dad 0 pts today",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/166-click-parent-log-10.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "who Mum 0 pts today",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/167-click-parent-log-11.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "who Grandma 0 pts today",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/168-click-parent-log-12.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log First ask Did it the first time they wer",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      -405,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      -405,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      -405,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      -405,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      12,
+      45,
+      366,
+      56
+     ],
+     "extra": "under div.cel-who.outline-text"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      12,
+      168,
+      366,
+      56
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      12,
+      282,
+      366,
+      99
+     ],
+     "extra": "under svg.av.mv-bounce"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      12,
+      397,
+      366,
+      99
+     ],
+     "extra": "under span.tag"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      12,
+      512,
+      366,
+      99
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      206,
+      568,
+      89,
+      44
+     ],
+     "extra": "under div.tap-hint"
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      -362,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      -362,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      -362,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      -362,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/169-click-parent-log-13.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Used my words Said how they felt instead",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      -520,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      -520,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      -520,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      -520,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      12,
+      53,
+      366,
+      56
+     ],
+     "extra": "under div.cel-who.outline-text"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      12,
+      167,
+      366,
+      99
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      12,
+      282,
+      366,
+      99
+     ],
+     "extra": "under svg.av.mv-bounce"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      12,
+      397,
+      366,
+      99
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      12,
+      511,
+      366,
+      99
+     ],
+     "extra": "under div.ticket-line"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      206,
+      568,
+      89,
+      44
+     ],
+     "extra": "under div.tap-hint"
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      -477,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      -477,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      -477,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      -477,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/170-click-parent-log-14.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Kind move Helped, shared or cheered some",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      -635,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      -635,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      -635,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      -635,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      12,
+      52,
+      366,
+      99
+     ],
+     "extra": "under div.cel-who.outline-text"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      12,
+      167,
+      366,
+      99
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      12,
+      282,
+      366,
+      99
+     ],
+     "extra": "under svg.av.mv-bounce"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      12,
+      396,
+      366,
+      99
+     ],
+     "extra": "under span.tag"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      12,
+      511,
+      366,
+      119
+     ],
+     "extra": "under div.tap-hint"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      206,
+      568,
+      89,
+      44
+     ],
+     "extra": "under div.tap-hint"
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      -592,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      -592,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      -592,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      -592,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/171-click-parent-log-15.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Had a go first Tried it themselves befor",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "parent/log",
+   "label": "log Had a go first Tried it themselves befor",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      -733,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      -733,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      -733,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      -733,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      12,
+      -46,
+      366,
+      99
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      12,
+      69,
+      366,
+      99
+     ],
+     "extra": "under div.cel-who"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      12,
+      184,
+      366,
+      99
+     ],
+     "extra": "under svg.av."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      12,
+      298,
+      366,
+      99
+     ],
+     "extra": "under rect"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      12,
+      413,
+      366,
+      119
+     ],
+     "extra": "under p.small"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      206,
+      568,
+      89,
+      44
+     ],
+     "extra": "under button.btn.huge"
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      -690,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      -690,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      -690,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      -690,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/172-click-parent-log-16.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log REWIND Owned a mistake and replayed it t",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "parent/log",
+   "label": "log REWIND Owned a mistake and replayed it t",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      -733,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      -733,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      -733,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      -733,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      12,
+      -46,
+      366,
+      99
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      12,
+      69,
+      366,
+      99
+     ],
+     "extra": "under div.cel-who"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      12,
+      184,
+      366,
+      99
+     ],
+     "extra": "under svg.av."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      12,
+      298,
+      366,
+      99
+     ],
+     "extra": "under rect"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      12,
+      413,
+      366,
+      119
+     ],
+     "extra": "under p.small"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      206,
+      568,
+      89,
+      44
+     ],
+     "extra": "under button.btn.huge"
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      -690,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      -690,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      -690,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      -690,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "shot": "iphone-13/173-click-parent-log-17.jpg"
+  }
+ ],
+ "errors": [],
+ "seed": {
+  "ids": [
+   {
+    "id": "jmpcbc9fvoo",
+    "role": "hero",
+    "name": "Aria"
+   },
+   {
+    "id": "bv3xoe4fvoo",
+    "role": "sib",
+    "name": "Jayden"
+   },
+   {
+    "id": "3f4x3bsfvoo",
+    "role": "p1",
+    "name": "Dad"
+   },
+   {
+    "id": "vcf650rfvoo",
+    "role": "p2",
+    "name": "Mum"
+   },
+   {
+    "id": "tv9t46ifvoo",
+    "role": "gp",
+    "name": "Grandma"
+   }
+  ],
+  "track": "qrl852gfvoq",
+  "missions": 8,
+  "chapters": 7
+ },
+ "gameList": [
+  {
+   "id": "beat",
+   "kind": "arcade",
+   "tiers": [
+    "chill",
+    "groove",
+    "hype"
+   ]
+  },
+  {
+   "id": "dash",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "spark",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "showdown",
+   "kind": "showdown",
+   "tiers": []
+  },
+  {
+   "id": "combo",
+   "kind": "coop",
+   "tiers": []
+  }
+ ]
+}
