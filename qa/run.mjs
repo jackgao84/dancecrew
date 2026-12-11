@@ -43,6 +43,19 @@ const CHECK = () => {
   };
   const docW = document.documentElement.scrollWidth;
   if (docW > vw + 1) issues.push({ kind: 'page-scrolls-sideways', el: 'html', text: '', rect: [0, 0, docW, 0], extra: `${docW}px wide in a ${vw}px screen` });
+  if (docW > vw + 1) {
+    // Name the innermost elements that stick out past the right edge (the cause of the sideways scroll).
+    const over = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.right > vw + 1; };
+    let n = 0;
+    for (const el of document.body.querySelectorAll('*')) {
+      if (n >= 8 || !over(el)) continue;
+      let clipped = false;
+      for (let a = el.parentElement; a && a !== document.body; a = a.parentElement) { const ox = getComputedStyle(a).overflowX; if (ox !== 'visible') { clipped = true; break; } }
+      if (clipped || [...el.children].some(over)) continue;
+      const cs = getComputedStyle(el);
+      say('widener', el, `w=${Math.round(el.getBoundingClientRect().width)} ws=${cs.whiteSpace} minw=${cs.minWidth}`); n++;
+    }
+  }
 
   // Only look at the top layer: an open modal, else a shown game overlay card, else the whole page.
   const overlays = [...document.querySelectorAll('.overlay')].filter(o => !o.classList.contains('leaving') && shown(o));
