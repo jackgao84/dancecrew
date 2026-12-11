@@ -75,6 +75,8 @@
 .game-overlay[hidden] { display: none !important; }
 .game-overlay > * { pointer-events: auto; }
 .intro-card, .end-card, .reason-card { width: min(560px, 100%); max-height: min(100%, calc(100dvh - 110px)); overflow: auto; overscroll-behavior: contain; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
+/* The end card's buttons stay in view at the bottom of the card when its other parts need scrolling (short screens). */
+.end-card > .center-row { position: sticky; bottom: 0; z-index: 2; width: 100%; background: var(--bg); padding: 8px 0 4px; }
 .intro-ic { width: 84px; height: 84px; border-radius: 26px; border: var(--line) solid var(--ink); display: grid; place-items: center; background: var(--yellow); box-shadow: 0 5px 0 var(--ink); }
 .intro-ic.pink { background: var(--pink); } .intro-ic.sky { background: var(--sky); } .intro-ic.mint { background: var(--mint); } .intro-ic.grape { background: var(--grape); } .intro-ic.orange { background: var(--orange); }
 .intro-ic svg.ic { width: 56px; height: 56px; }
@@ -145,6 +147,12 @@
   .game-overlay { inset: 60px 0 0 0; padding: 10px; }
   .intro-line { font-size: 18px; }
   .ghost-text { font-size: 15px; }
+}
+
+/* Short landscape phones: the cards may use the whole play area, or there is no room left for their buttons. */
+@media (orientation: landscape) and (max-height: 500px) {
+  .game-overlay { inset: 0; padding: 8px; }
+  .intro-card, .end-card, .reason-card { gap: 8px; }
 }
 
 /* Icons inside running text size to the text (an unsized inline SVG fills its container). */
