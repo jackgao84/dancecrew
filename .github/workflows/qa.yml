@@ -1,0 +1,56 @@
+name: QA phone and iPad play-through
+on:
+  push:
+    branches: [qa-harness]
+    paths: [qa/target.txt, qa/run.mjs, .github/workflows/qa.yml]
+permissions:
+  contents: write
+concurrency: { group: qa, cancel-in-progress: true }
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        device: ["iPhone SE", "iPhone 13", "iPhone 13 landscape", "Galaxy S8", "iPad Mini", "iPad Mini landscape", "iPad (gen 7)", "iPad (gen 7) landscape", "iPad Pro 11", "iPad Pro 11 landscape"]
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: harness }
+      - name: Check out the game to test
+        run: |
+          REF=$(head -1 harness/qa/target.txt | tr -d '[:space:]')
+          git clone --depth 1 --branch "$REF" "https://github.com/${GITHUB_REPOSITORY}.git" game
+          git -C game log --oneline -1
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install Playwright
+        run: |
+          cd harness/qa && npm init -y >/dev/null && npm install playwright@1.49.1 http-server@14.1.1 >/dev/null
+          npx playwright install --with-deps webkit chromium
+      - name: Play through
+        env: { DEVICE: "${{ matrix.device }}" }
+        run: |
+          npx --prefix harness/qa http-server game -p 8080 -s -c-1 &
+          sleep 2
+          node harness/qa/run.mjs "$DEVICE" "$PWD/out"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "out-${{ strategy.job-index }}", path: out, retention-days: 3 }
+  collect:
+    needs: play
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: dl }
+      - name: Commit results to this branch
+        run: |
+          REF=$(head -1 qa/target.txt | tr -d '[:space:]')
+          DEST="qa-results/$(echo "$REF" | tr '/' '_')"
+          rm -rf "$DEST" && mkdir -p "$DEST"
+          for d in dl/*/; do cp -r "$d"* "$DEST"/ 2>/dev/null || true; done
+          echo "${GITHUB_RUN_ID} $(date -u)" > "$DEST/RUN.txt"
+          git config user.name "qa-bot" && git config user.email "qa-bot@users.noreply.github.com"
+          git add qa-results && git commit -m "QA results for $REF" && git push || echo "nothing to push"
