@@ -15,32 +15,32 @@
    "errors": []
   },
   {
-   "route": "player/do3ssmw73rg",
-   "landed": "#/player/do3ssmw73rg",
+   "route": "player/2eu8pu2o1rr",
+   "landed": "#/player/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/011-player-hero.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "player/1qgw8z873rg",
-   "landed": "#/player/1qgw8z873rg",
+   "route": "player/ncf40rto1rr",
+   "landed": "#/player/ncf40rto1rr",
    "shot": "iphone-13-landscape/012-player-sib.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "closet/do3ssmw73rg",
-   "landed": "#/closet/do3ssmw73rg",
+   "route": "closet/2eu8pu2o1rr",
+   "landed": "#/closet/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/013-closet-hero.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "moves/do3ssmw73rg",
-   "landed": "#/moves/do3ssmw73rg",
+   "route": "moves/2eu8pu2o1rr",
+   "landed": "#/moves/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/014-moves-hero.jpg",
    "issues": [],
    "scope": "page",
@@ -111,72 +111,72 @@
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/snap",
-   "landed": "#/mission/do3ssmw73rg/snap",
+   "route": "mission/2eu8pu2o1rr/snap",
+   "landed": "#/mission/2eu8pu2o1rr/snap",
    "shot": "iphone-13-landscape/023-mission-hero-snap.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/solo",
-   "landed": "#/mission/do3ssmw73rg/solo",
+   "route": "mission/2eu8pu2o1rr/solo",
+   "landed": "#/mission/2eu8pu2o1rr/solo",
    "shot": "iphone-13-landscape/024-mission-hero-solo.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/cap",
-   "landed": "#/mission/do3ssmw73rg/cap",
+   "route": "mission/2eu8pu2o1rr/cap",
+   "landed": "#/mission/2eu8pu2o1rr/cap",
    "shot": "iphone-13-landscape/025-mission-hero-cap.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/glitch",
-   "landed": "#/mission/do3ssmw73rg/glitch",
+   "route": "mission/2eu8pu2o1rr/glitch",
+   "landed": "#/mission/2eu8pu2o1rr/glitch",
    "shot": "iphone-13-landscape/026-mission-hero-glitch.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/bumped",
-   "landed": "#/mission/do3ssmw73rg/bumped",
+   "route": "mission/2eu8pu2o1rr/bumped",
+   "landed": "#/mission/2eu8pu2o1rr/bumped",
    "shot": "iphone-13-landscape/027-mission-hero-bumped.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/battle",
-   "landed": "#/mission/do3ssmw73rg/battle",
+   "route": "mission/2eu8pu2o1rr/battle",
+   "landed": "#/mission/2eu8pu2o1rr/battle",
    "shot": "iphone-13-landscape/028-mission-hero-battle.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/turn",
-   "landed": "#/mission/do3ssmw73rg/turn",
+   "route": "mission/2eu8pu2o1rr/turn",
+   "landed": "#/mission/2eu8pu2o1rr/turn",
    "shot": "iphone-13-landscape/029-mission-hero-turn.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "mission/do3ssmw73rg/again",
-   "landed": "#/mission/do3ssmw73rg/again",
+   "route": "mission/2eu8pu2o1rr/again",
+   "landed": "#/mission/2eu8pu2o1rr/again",
    "shot": "iphone-13-landscape/030-mission-hero-again.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "practice/do3ssmw73rg",
-   "landed": "#/practice/do3ssmw73rg",
+   "route": "practice/2eu8pu2o1rr",
+   "landed": "#/practice/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/031-practice-hero.jpg",
    "issues": [
     {
@@ -185,7 +185,7 @@
      "text": "Chill",
      "rect": [
       222,
-      271,
+      301,
       84,
       48
      ],
@@ -197,7 +197,7 @@
      "text": "Groove",
      "rect": [
       316,
-      271,
+      301,
       110,
       48
      ],
@@ -209,7 +209,7 @@
      "text": "Hype",
      "rect": [
       437,
-      271,
+      301,
       91,
       48
      ],
@@ -228,72 +228,72 @@
    "errors": []
   },
   {
-   "route": "rewards/do3ssmw73rg",
-   "landed": "#/rewards/do3ssmw73rg",
+   "route": "rewards/2eu8pu2o1rr",
+   "landed": "#/rewards/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/033-rewards-hero.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "rest/do3ssmw73rg",
-   "landed": "#/rest/do3ssmw73rg",
+   "route": "rest/2eu8pu2o1rr",
+   "landed": "#/rest/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/034-rest-hero.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "arcade/do3ssmw73rg",
-   "landed": "#/arcade/do3ssmw73rg",
+   "route": "arcade/2eu8pu2o1rr",
+   "landed": "#/arcade/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/035-arcade-hero.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "arcade/1qgw8z873rg",
-   "landed": "#/arcade/1qgw8z873rg",
+   "route": "arcade/ncf40rto1rr",
+   "landed": "#/arcade/ncf40rto1rr",
    "shot": "iphone-13-landscape/036-arcade-sib.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "calibrate/%2Farcade%2Fdo3ssmw73rg",
-   "landed": "#/calibrate/%2Farcade%2Fdo3ssmw73rg",
+   "route": "calibrate/%2Farcade%2F2eu8pu2o1rr",
+   "landed": "#/calibrate/%2Farcade%2F2eu8pu2o1rr",
    "shot": "iphone-13-landscape/037-calibrate-2Farcade-2Fhero.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "train/do3ssmw73rg",
-   "landed": "#/train/do3ssmw73rg",
+   "route": "train/2eu8pu2o1rr",
+   "landed": "#/train/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/038-train-hero.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "train/do3ssmw73rg/new",
-   "landed": "#/train/do3ssmw73rg",
+   "route": "train/2eu8pu2o1rr/new",
+   "landed": "#/train/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/039-train-hero-new.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "track/e9c7bmz73ri",
-   "landed": "#/track/e9c7bmz73ri",
-   "shot": "iphone-13-landscape/040-track-e9c7bmz73ri.jpg",
+   "route": "track/bksn429o1rt",
+   "landed": "#/track/bksn429o1rt",
+   "shot": "iphone-13-landscape/040-track-bksn429o1rt.jpg",
    "issues": [],
    "scope": "page",
    "errors": []
   },
   {
-   "route": "thennow/do3ssmw73rg",
-   "landed": "#/thennow/do3ssmw73rg",
+   "route": "thennow/2eu8pu2o1rr",
+   "landed": "#/thennow/2eu8pu2o1rr",
    "shot": "iphone-13-landscape/041-thennow-hero.jpg",
    "issues": [],
    "scope": "page",
@@ -492,7 +492,7 @@
        "text": "Chill",
        "rect": [
         220,
-        273,
+        303,
         86,
         49
        ],
@@ -504,7 +504,7 @@
        "text": "Groove",
        "rect": [
         315,
-        273,
+        303,
         112,
         49
        ],
@@ -516,11 +516,23 @@
        "text": "Hype",
        "rect": [
         438,
-        273,
+        303,
         93,
         49
        ],
        "extra": "under div.game-host"
+      },
+      {
+       "kind": "control-covered",
+       "el": "button.btn.huge.pink[data-act=start]",
+       "text": "Let's go!",
+       "rect": [
+        240,
+        215,
+        270,
+        85
+       ],
+       "extra": "under p.intro-line"
       }
      ],
      "errors": []
@@ -564,7 +576,7 @@
        "text": "Chill",
        "rect": [
         218,
-        274,
+        304,
         87,
         49
        ],
@@ -576,7 +588,7 @@
        "text": "Groove",
        "rect": [
         315,
-        274,
+        304,
         114,
         49
        ],
@@ -588,11 +600,23 @@
        "text": "Hype",
        "rect": [
         439,
-        274,
+        304,
         94,
         49
        ],
        "extra": "under div.game-host"
+      },
+      {
+       "kind": "control-covered",
+       "el": "button.btn.huge.pink[data-act=start]",
+       "text": "Let's go!",
+       "rect": [
+        238,
+        217,
+        274,
+        87
+       ],
+       "extra": "under p.intro-line"
       }
      ],
      "errors": []
@@ -636,9 +660,9 @@
        "text": "Chill",
        "rect": [
         218,
-        275,
+        304,
         87,
-        50
+        49
        ],
        "extra": "under div.game-host"
       },
@@ -648,9 +672,9 @@
        "text": "Groove",
        "rect": [
         315,
-        275,
+        304,
         114,
-        50
+        49
        ],
        "extra": "under div.game-host"
       },
@@ -660,11 +684,23 @@
        "text": "Hype",
        "rect": [
         439,
-        275,
+        304,
         94,
-        50
+        49
        ],
        "extra": "under div.game-host"
+      },
+      {
+       "kind": "control-covered",
+       "el": "button.btn.huge.pink[data-act=start]",
+       "text": "Let's go!",
+       "rect": [
+        238,
+        217,
+        274,
+        86
+       ],
+       "extra": "under p.intro-line"
       }
      ],
      "errors": []
@@ -690,9 +726,9 @@
        "el": "button.btn.white[data-act=quit]",
        "text": "Arcade",
        "rect": [
-        143,
-        228,
-        203,
+        141,
+        261,
+        204,
         67
        ],
        "extra": "under p.best-moment"
@@ -703,8 +739,8 @@
        "text": "Play again",
        "rect": [
         359,
-        228,
-        248,
+        261,
+        250,
         67
        ],
        "extra": "under p.best-moment"
@@ -726,20 +762,7 @@
     {
      "at": "intro",
      "shot": "iphone-13-landscape/065-dash-intro.jpg",
-     "issues": [
-      {
-       "kind": "control-covered",
-       "el": "button.btn.huge.pink[data-act=start]",
-       "text": "Let's go!",
-       "rect": [
-        242,
-        277,
-        266,
-        84
-       ],
-       "extra": "under div.game-host"
-      }
-     ],
+     "issues": [],
      "errors": []
     },
     {
@@ -764,7 +787,7 @@
    "controls": 0,
    "autoplay": true,
    "phase": "ended",
-   "seconds": 35,
+   "seconds": 38,
    "again": 1
   },
   {
@@ -809,20 +832,7 @@
     {
      "at": "intro",
      "shot": "iphone-13-landscape/073-showdown-intro.jpg",
-     "issues": [
-      {
-       "kind": "control-covered",
-       "el": "button.btn.huge.pink[data-act=start]",
-       "text": "Let's go!",
-       "rect": [
-        242,
-        277,
-        266,
-        84
-       ],
-       "extra": "under div.game-host"
-      }
-     ],
+     "issues": [],
      "errors": []
     },
     {
@@ -864,7 +874,7 @@
        "text": "Aria covers it",
        "rect": [
         188,
-        277,
+        307,
         170,
         48
        ],
@@ -876,7 +886,7 @@
        "text": "Jayden covers it",
        "rect": [
         367,
-        277,
+        307,
         195,
         48
        ],
@@ -900,32 +910,7 @@
     {
      "at": "end",
      "shot": "iphone-13-landscape/080-combo-end.jpg",
-     "issues": [
-      {
-       "kind": "control-covered",
-       "el": "button.btn.white[data-act=quit]",
-       "text": "Arcade",
-       "rect": [
-        143,
-        229,
-        203,
-        67
-       ],
-       "extra": "under span.pb."
-      },
-      {
-       "kind": "control-covered",
-       "el": "button.btn.pink[data-act=again]",
-       "text": "Play again",
-       "rect": [
-        359,
-        229,
-        248,
-        67
-       ],
-       "extra": "under span.pb."
-      }
-     ],
+     "issues": [],
      "errors": []
     }
    ],
@@ -941,20 +926,7 @@
     {
      "at": "paused",
      "shot": "iphone-13-landscape/081-pause-card.jpg",
-     "issues": [
-      {
-       "kind": "control-covered",
-       "el": "button.btn.huge.pink[data-act=resume]",
-       "text": "Keep going",
-       "rect": [
-        222,
-        279,
-        307,
-        84
-       ],
-       "extra": "under div.bb"
-      }
-     ],
+     "issues": [],
      "errors": []
     }
    ]
@@ -1048,32 +1020,32 @@
  "seed": {
   "ids": [
    {
-    "id": "do3ssmw73rg",
+    "id": "2eu8pu2o1rr",
     "role": "hero",
     "name": "Aria"
    },
    {
-    "id": "1qgw8z873rg",
+    "id": "ncf40rto1rr",
     "role": "sib",
     "name": "Jayden"
    },
    {
-    "id": "9mjxdtb73rg",
+    "id": "ikkd1pbo1rr",
     "role": "p1",
     "name": "Dad"
    },
    {
-    "id": "0wvja5i73rg",
+    "id": "lmm657lo1rr",
     "role": "p2",
     "name": "Mum"
    },
    {
-    "id": "u2z32zb73rg",
+    "id": "bwynpito1rr",
     "role": "gp",
     "name": "Grandma"
    }
   ],
-  "track": "e9c7bmz73ri",
+  "track": "bksn429o1rt",
   "missions": 8,
   "chapters": 7
  },
