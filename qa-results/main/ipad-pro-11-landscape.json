@@ -1,0 +1,808 @@
+{
+ "device": "iPad Pro 11 landscape",
+ "viewport": {
+  "width": 1194,
+  "height": 834
+ },
+ "engine": "webkit",
+ "pages": [
+  {
+   "route": "home",
+   "landed": "#/home",
+   "shot": "ipad-pro-11-landscape/010-home.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/n79aw3hnhm0",
+   "landed": "#/player/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/011-player-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/zgrshpenhm0",
+   "landed": "#/player/zgrshpenhm0",
+   "shot": "ipad-pro-11-landscape/012-player-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "closet/n79aw3hnhm0",
+   "landed": "#/closet/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/013-closet-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "moves/n79aw3hnhm0",
+   "landed": "#/moves/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/014-moves-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "story",
+   "landed": "#/story",
+   "shot": "ipad-pro-11-landscape/015-story.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/1",
+   "landed": "#/chapter/1",
+   "shot": "ipad-pro-11-landscape/016-chapter-1.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/2",
+   "landed": "#/chapter/2",
+   "shot": "ipad-pro-11-landscape/017-chapter-2.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/3",
+   "landed": "#/chapter/3",
+   "shot": "ipad-pro-11-landscape/018-chapter-3.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/4",
+   "landed": "#/chapter/4",
+   "shot": "ipad-pro-11-landscape/019-chapter-4.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/5",
+   "landed": "#/story",
+   "shot": "ipad-pro-11-landscape/020-chapter-5.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/6",
+   "landed": "#/story",
+   "shot": "ipad-pro-11-landscape/021-chapter-6.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/7",
+   "landed": "#/story",
+   "shot": "ipad-pro-11-landscape/022-chapter-7.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/snap",
+   "landed": "#/mission/n79aw3hnhm0/snap",
+   "shot": "ipad-pro-11-landscape/023-mission-hero-snap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/solo",
+   "landed": "#/mission/n79aw3hnhm0/solo",
+   "shot": "ipad-pro-11-landscape/024-mission-hero-solo.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/cap",
+   "landed": "#/mission/n79aw3hnhm0/cap",
+   "shot": "ipad-pro-11-landscape/025-mission-hero-cap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/glitch",
+   "landed": "#/mission/n79aw3hnhm0/glitch",
+   "shot": "ipad-pro-11-landscape/026-mission-hero-glitch.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/bumped",
+   "landed": "#/mission/n79aw3hnhm0/bumped",
+   "shot": "ipad-pro-11-landscape/027-mission-hero-bumped.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/battle",
+   "landed": "#/mission/n79aw3hnhm0/battle",
+   "shot": "ipad-pro-11-landscape/028-mission-hero-battle.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/turn",
+   "landed": "#/mission/n79aw3hnhm0/turn",
+   "shot": "ipad-pro-11-landscape/029-mission-hero-turn.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/n79aw3hnhm0/again",
+   "landed": "#/mission/n79aw3hnhm0/again",
+   "shot": "ipad-pro-11-landscape/030-mission-hero-again.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "practice/n79aw3hnhm0",
+   "landed": "#/practice/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/031-practice-hero.jpg",
+   "issues": [],
+   "scope": "game-overlay",
+   "errors": []
+  },
+  {
+   "route": "wall",
+   "landed": "#/wall",
+   "shot": "ipad-pro-11-landscape/032-wall.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rewards/n79aw3hnhm0",
+   "landed": "#/rewards/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/033-rewards-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rest/n79aw3hnhm0",
+   "landed": "#/rest/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/034-rest-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/n79aw3hnhm0",
+   "landed": "#/arcade/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/035-arcade-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/zgrshpenhm0",
+   "landed": "#/arcade/zgrshpenhm0",
+   "shot": "ipad-pro-11-landscape/036-arcade-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "calibrate/%2Farcade%2Fn79aw3hnhm0",
+   "landed": "#/calibrate/%2Farcade%2Fn79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/037-calibrate-2Farcade-2Fhero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/n79aw3hnhm0",
+   "landed": "#/train/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/038-train-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/n79aw3hnhm0/new",
+   "landed": "#/train/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/039-train-hero-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "track/na792q1nhm3",
+   "landed": "#/track/na792q1nhm3",
+   "shot": "ipad-pro-11-landscape/040-track-na792q1nhm3.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "thennow/n79aw3hnhm0",
+   "landed": "#/thennow/n79aw3hnhm0",
+   "shot": "ipad-pro-11-landscape/041-thennow-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio",
+   "landed": "#/studio",
+   "shot": "ipad-pro-11-landscape/042-studio.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/edit/new",
+   "landed": "#/studio/edit/new",
+   "shot": "ipad-pro-11-landscape/043-studio-edit-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent",
+   "landed": "#/parent/log",
+   "shot": "ipad-pro-11-landscape/044-parent.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/log",
+   "landed": "#/parent/log",
+   "shot": "ipad-pro-11-landscape/045-parent-log.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/rewards",
+   "landed": "#/parent/rewards",
+   "shot": "ipad-pro-11-landscape/046-parent-rewards.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/history",
+   "landed": "#/parent/history",
+   "shot": "ipad-pro-11-landscape/047-parent-history.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/challenge",
+   "landed": "#/parent/challenge",
+   "shot": "ipad-pro-11-landscape/048-parent-challenge.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/training",
+   "landed": "#/parent/training",
+   "shot": "ipad-pro-11-landscape/049-parent-training.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/settings",
+   "landed": "#/parent/settings",
+   "shot": "ipad-pro-11-landscape/050-parent-settings.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/play/tpl-wizard",
+   "landed": "#/studio/play/tpl-wizard",
+   "shot": "ipad-pro-11-landscape/051-studio-play.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "route": "studio/edit/tpl-wizard",
+   "landed": "#/studio/edit/tpl-wizard",
+   "shot": "ipad-pro-11-landscape/052-studio-edit.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "games": [
+  {
+   "game": "beat",
+   "tier": "chill",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-pro-11-landscape/053-beat-chill-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-pro-11-landscape/054-beat-chill-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-pro-11-landscape/055-beat-chill-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-pro-11-landscape/056-beat-chill-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "groove",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-pro-11-landscape/057-beat-groove-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-pro-11-landscape/058-beat-groove-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-pro-11-landscape/059-beat-groove-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-pro-11-landscape/060-beat-groove-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "hype",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-pro-11-landscape/061-beat-hype-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-pro-11-landscape/062-beat-hype-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-pro-11-landscape/063-beat-hype-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-pro-11-landscape/064-beat-hype-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "dash",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-pro-11-landscape/065-dash-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-pro-11-landscape/066-dash-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-pro-11-landscape/067-dash-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-pro-11-landscape/068-dash-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 35,
+   "again": 1
+  },
+  {
+   "game": "spark",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-pro-11-landscape/069-spark-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-pro-11-landscape/070-spark-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-pro-11-landscape/071-spark-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-pro-11-landscape/072-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "tapFail": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 18,
+   "again": 1
+  },
+  {
+   "game": "showdown",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-pro-11-landscape/073-showdown-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-pro-11-landscape/074-showdown-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-pro-11-landscape/075-showdown-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-pro-11-landscape/076-showdown-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 4,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 18,
+   "again": 0
+  },
+  {
+   "game": "combo",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-pro-11-landscape/077-combo-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-pro-11-landscape/078-combo-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-pro-11-landscape/079-combo-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-pro-11-landscape/080-combo-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 25,
+   "again": 1
+  },
+  {
+   "game": "pause-card",
+   "steps": [
+    {
+     "at": "paused",
+     "shot": "ipad-pro-11-landscape/081-pause-card.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ]
+  }
+ ],
+ "onboarding": [
+  {
+   "step": 0,
+   "shot": "ipad-pro-11-landscape/001-onboarding-0.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 1,
+   "shot": "ipad-pro-11-landscape/002-onboarding-1.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 2,
+   "shot": "ipad-pro-11-landscape/003-onboarding-2.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 3,
+   "shot": "ipad-pro-11-landscape/004-onboarding-3.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 4,
+   "shot": "ipad-pro-11-landscape/005-onboarding-4.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 5,
+   "shot": "ipad-pro-11-landscape/006-onboarding-5.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 6,
+   "shot": "ipad-pro-11-landscape/007-onboarding-6.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 7,
+   "shot": "ipad-pro-11-landscape/008-onboarding-7.jpg",
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "Cancel",
+     "rect": [
+      457,
+      323,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    },
+    {
+     "kind": "small-tap-target",
+     "el": "button.pin-key.ghost",
+     "text": "Cancel",
+     "rect": [
+      457,
+      323,
+      20,
+      13
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "⌫",
+     "rect": [
+      457,
+      323,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    },
+    {
+     "kind": "small-tap-target",
+     "el": "button.pin-key.ghost",
+     "text": "⌫",
+     "rect": [
+      457,
+      323,
+      20,
+      13
+     ],
+     "extra": ""
+    }
+   ],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "overlay pin-overlay",
+   "errors": []
+  },
+  {
+   "step": 8,
+   "shot": "ipad-pro-11-landscape/009-onboarding-8.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  }
+ ],
+ "clicks": [],
+ "errors": [],
+ "seed": {
+  "ids": [
+   {
+    "id": "n79aw3hnhm0",
+    "role": "hero",
+    "name": "Aria"
+   },
+   {
+    "id": "zgrshpenhm0",
+    "role": "sib",
+    "name": "Jayden"
+   },
+   {
+    "id": "mfr9uw7nhm0",
+    "role": "p1",
+    "name": "Dad"
+   },
+   {
+    "id": "2rvmyhonhm0",
+    "role": "p2",
+    "name": "Mum"
+   },
+   {
+    "id": "akqnf01nhm0",
+    "role": "gp",
+    "name": "Grandma"
+   }
+  ],
+  "track": "na792q1nhm3",
+  "missions": 8,
+  "chapters": 7
+ },
+ "gameList": [
+  {
+   "id": "beat",
+   "kind": "arcade",
+   "tiers": [
+    "chill",
+    "groove",
+    "hype"
+   ]
+  },
+  {
+   "id": "dash",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "spark",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "showdown",
+   "kind": "showdown",
+   "tiers": []
+  },
+  {
+   "id": "combo",
+   "kind": "coop",
+   "tiers": []
+  }
+ ]
+}

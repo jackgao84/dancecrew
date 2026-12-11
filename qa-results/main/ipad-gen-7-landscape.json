@@ -1,0 +1,2019 @@
+{
+ "device": "iPad (gen 7) landscape",
+ "viewport": {
+  "width": 1080,
+  "height": 810
+ },
+ "engine": "webkit",
+ "pages": [
+  {
+   "route": "home",
+   "landed": "#/home",
+   "shot": "ipad-gen-7-landscape/010-home.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/gp6xtesnzt5",
+   "landed": "#/player/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/011-player-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/j3ook2snzt5",
+   "landed": "#/player/j3ook2snzt5",
+   "shot": "ipad-gen-7-landscape/012-player-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "closet/gp6xtesnzt5",
+   "landed": "#/closet/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/013-closet-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "moves/gp6xtesnzt5",
+   "landed": "#/moves/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/014-moves-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "story",
+   "landed": "#/story",
+   "shot": "ipad-gen-7-landscape/015-story.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/1",
+   "landed": "#/chapter/1",
+   "shot": "ipad-gen-7-landscape/016-chapter-1.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/2",
+   "landed": "#/chapter/2",
+   "shot": "ipad-gen-7-landscape/017-chapter-2.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/3",
+   "landed": "#/chapter/3",
+   "shot": "ipad-gen-7-landscape/018-chapter-3.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/4",
+   "landed": "#/chapter/4",
+   "shot": "ipad-gen-7-landscape/019-chapter-4.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/5",
+   "landed": "#/story",
+   "shot": "ipad-gen-7-landscape/020-chapter-5.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/6",
+   "landed": "#/story",
+   "shot": "ipad-gen-7-landscape/021-chapter-6.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/7",
+   "landed": "#/story",
+   "shot": "ipad-gen-7-landscape/022-chapter-7.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/snap",
+   "landed": "#/mission/gp6xtesnzt5/snap",
+   "shot": "ipad-gen-7-landscape/023-mission-hero-snap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/solo",
+   "landed": "#/mission/gp6xtesnzt5/solo",
+   "shot": "ipad-gen-7-landscape/024-mission-hero-solo.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/cap",
+   "landed": "#/mission/gp6xtesnzt5/cap",
+   "shot": "ipad-gen-7-landscape/025-mission-hero-cap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/glitch",
+   "landed": "#/mission/gp6xtesnzt5/glitch",
+   "shot": "ipad-gen-7-landscape/026-mission-hero-glitch.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/bumped",
+   "landed": "#/mission/gp6xtesnzt5/bumped",
+   "shot": "ipad-gen-7-landscape/027-mission-hero-bumped.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/battle",
+   "landed": "#/mission/gp6xtesnzt5/battle",
+   "shot": "ipad-gen-7-landscape/028-mission-hero-battle.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/turn",
+   "landed": "#/mission/gp6xtesnzt5/turn",
+   "shot": "ipad-gen-7-landscape/029-mission-hero-turn.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/gp6xtesnzt5/again",
+   "landed": "#/mission/gp6xtesnzt5/again",
+   "shot": "ipad-gen-7-landscape/030-mission-hero-again.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "practice/gp6xtesnzt5",
+   "landed": "#/practice/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/031-practice-hero.jpg",
+   "issues": [],
+   "scope": "game-overlay",
+   "errors": []
+  },
+  {
+   "route": "wall",
+   "landed": "#/wall",
+   "shot": "ipad-gen-7-landscape/032-wall.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rewards/gp6xtesnzt5",
+   "landed": "#/rewards/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/033-rewards-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rest/gp6xtesnzt5",
+   "landed": "#/rest/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/034-rest-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/gp6xtesnzt5",
+   "landed": "#/arcade/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/035-arcade-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/j3ook2snzt5",
+   "landed": "#/arcade/j3ook2snzt5",
+   "shot": "ipad-gen-7-landscape/036-arcade-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "calibrate/%2Farcade%2Fgp6xtesnzt5",
+   "landed": "#/calibrate/%2Farcade%2Fgp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/037-calibrate-2Farcade-2Fhero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/gp6xtesnzt5",
+   "landed": "#/train/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/038-train-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/gp6xtesnzt5/new",
+   "landed": "#/train/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/039-train-hero-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "track/3b1l92rnzt7",
+   "landed": "#/track/3b1l92rnzt7",
+   "shot": "ipad-gen-7-landscape/040-track-3b1l92rnzt7.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "thennow/gp6xtesnzt5",
+   "landed": "#/thennow/gp6xtesnzt5",
+   "shot": "ipad-gen-7-landscape/041-thennow-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio",
+   "landed": "#/studio",
+   "shot": "ipad-gen-7-landscape/042-studio.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/edit/new",
+   "landed": "#/studio/edit/new",
+   "shot": "ipad-gen-7-landscape/043-studio-edit-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent",
+   "landed": "#/parent/log",
+   "shot": "ipad-gen-7-landscape/044-parent.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/log",
+   "landed": "#/parent/log",
+   "shot": "ipad-gen-7-landscape/045-parent-log.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/rewards",
+   "landed": "#/parent/rewards",
+   "shot": "ipad-gen-7-landscape/046-parent-rewards.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/history",
+   "landed": "#/parent/history",
+   "shot": "ipad-gen-7-landscape/047-parent-history.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/challenge",
+   "landed": "#/parent/challenge",
+   "shot": "ipad-gen-7-landscape/048-parent-challenge.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/training",
+   "landed": "#/parent/training",
+   "shot": "ipad-gen-7-landscape/049-parent-training.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/settings",
+   "landed": "#/parent/settings",
+   "shot": "ipad-gen-7-landscape/050-parent-settings.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/play/tpl-wizard",
+   "landed": "#/studio/play/tpl-wizard",
+   "shot": "ipad-gen-7-landscape/051-studio-play.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "route": "studio/edit/tpl-wizard",
+   "landed": "#/studio/edit/tpl-wizard",
+   "shot": "ipad-gen-7-landscape/052-studio-edit.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "games": [
+  {
+   "game": "beat",
+   "tier": "chill",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-gen-7-landscape/053-beat-chill-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-gen-7-landscape/054-beat-chill-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-gen-7-landscape/055-beat-chill-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-gen-7-landscape/056-beat-chill-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "groove",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-gen-7-landscape/057-beat-groove-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-gen-7-landscape/058-beat-groove-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-gen-7-landscape/059-beat-groove-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-gen-7-landscape/060-beat-groove-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "hype",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-gen-7-landscape/061-beat-hype-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-gen-7-landscape/062-beat-hype-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-gen-7-landscape/063-beat-hype-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-gen-7-landscape/064-beat-hype-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "dash",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-gen-7-landscape/065-dash-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-gen-7-landscape/066-dash-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-gen-7-landscape/067-dash-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-gen-7-landscape/068-dash-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 40,
+   "again": 1
+  },
+  {
+   "game": "spark",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-gen-7-landscape/069-spark-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-gen-7-landscape/070-spark-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-gen-7-landscape/071-spark-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-gen-7-landscape/072-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "tapFail": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 17,
+   "again": 1
+  },
+  {
+   "game": "showdown",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-gen-7-landscape/073-showdown-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-gen-7-landscape/074-showdown-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-gen-7-landscape/075-showdown-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-gen-7-landscape/076-showdown-end.jpg",
+     "issues": [
+      {
+       "kind": "control-covered",
+       "el": "button.btn.white[data-act=quit]",
+       "text": "Arcade",
+       "rect": [
+        449,
+        768,
+        182,
+        60
+       ],
+       "extra": "under div.game-host"
+      }
+     ],
+     "errors": []
+    }
+   ],
+   "controls": 4,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 19,
+   "again": 0
+  },
+  {
+   "game": "combo",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-gen-7-landscape/077-combo-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-gen-7-landscape/078-combo-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-gen-7-landscape/079-combo-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-gen-7-landscape/080-combo-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "pause-card",
+   "steps": [
+    {
+     "at": "paused",
+     "shot": "ipad-gen-7-landscape/081-pause-card.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ]
+  }
+ ],
+ "onboarding": [
+  {
+   "step": 0,
+   "shot": "ipad-gen-7-landscape/001-onboarding-0.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 1,
+   "shot": "ipad-gen-7-landscape/002-onboarding-1.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 2,
+   "shot": "ipad-gen-7-landscape/003-onboarding-2.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 3,
+   "shot": "ipad-gen-7-landscape/004-onboarding-3.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 4,
+   "shot": "ipad-gen-7-landscape/005-onboarding-4.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 5,
+   "shot": "ipad-gen-7-landscape/006-onboarding-5.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 6,
+   "shot": "ipad-gen-7-landscape/007-onboarding-6.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 7,
+   "shot": "ipad-gen-7-landscape/008-onboarding-7.jpg",
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "Cancel",
+     "rect": [
+      400,
+      311,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    },
+    {
+     "kind": "small-tap-target",
+     "el": "button.pin-key.ghost",
+     "text": "Cancel",
+     "rect": [
+      400,
+      311,
+      20,
+      13
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "⌫",
+     "rect": [
+      400,
+      311,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    },
+    {
+     "kind": "small-tap-target",
+     "el": "button.pin-key.ghost",
+     "text": "⌫",
+     "rect": [
+      400,
+      311,
+      20,
+      13
+     ],
+     "extra": ""
+    }
+   ],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "overlay pin-overlay",
+   "errors": []
+  },
+  {
+   "step": 8,
+   "shot": "ipad-gen-7-landscape/009-onboarding-8.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  }
+ ],
+ "clicks": [
+  {
+   "route": "home",
+   "label": "parent ",
+   "landed": "#/home",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "Cancel",
+     "rect": [
+      400,
+      277,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "⌫",
+     "rect": [
+      400,
+      277,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/082-click-home-1.jpg"
+  },
+  {
+   "route": "player/9xzo6jbu2c8",
+   "label": "arcade Arcade 10 tickets (+6 coming) · free war",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "player/9xzo6jbu2c8",
+   "label": "arcade Arcade 10 tickets (+6 coming) · free war",
+   "landed": "#/player/9xzo6jbu2c8",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.big-link.panel.orange-l[data-act=arcade]",
+     "text": "Arcade 10 tickets (+6 coming) · free warm-up! PLAY",
+     "rect": [
+      474,
+      686,
+      590,
+      100
+     ],
+     "extra": "under button.btn.small"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/083-click-player-hero-10.jpg"
+  },
+  {
+   "route": "thennow/9xzo6jbu2c8",
+   "label": "add Add a card (grown-ups)",
+   "landed": "#/thennow/9xzo6jbu2c8",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "Cancel",
+     "rect": [
+      400,
+      306,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "⌫",
+     "rect": [
+      400,
+      306,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/084-click-thennow-hero-1.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "pin Change PIN",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "Cancel",
+     "rect": [
+      400,
+      277,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.pin-key.ghost",
+     "text": "⌫",
+     "rect": [
+      400,
+      277,
+      20,
+      13
+     ],
+     "extra": "under button.pin-key"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/085-click-parent-settings-10.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 5 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip.on[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/086-click-parent-settings-13.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 10 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/087-click-parent-settings-14.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 15 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/088-click-parent-settings-15.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 20 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/089-click-parent-settings-16.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 25 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/090-click-parent-settings-17.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 30 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/091-click-parent-settings-18.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 45 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/092-click-parent-settings-19.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "cap 60 min",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/093-click-parent-settings-20.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 17:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/094-click-parent-settings-21.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 17:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/095-click-parent-settings-22.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 18:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/096-click-parent-settings-23.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 18:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/097-click-parent-settings-24.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 19:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/098-click-parent-settings-25.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 19:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/099-click-parent-settings-26.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 20:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/100-click-parent-settings-27.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 20:30",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/101-click-parent-settings-28.jpg"
+  },
+  {
+   "route": "parent/settings",
+   "label": "wind 21:00",
+   "landed": "#/parent/settings",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.chip[data-act=cap]",
+     "text": "5 min",
+     "rect": [
+      572,
+      745,
+      95,
+      48
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/102-click-parent-settings-29.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log First ask Did it the first time they wer",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white[data-act=exit]",
+     "text": "Lock & exit",
+     "rect": [
+      871,
+      23,
+      153,
+      48
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Log",
+     "rect": [
+      58,
+      104,
+      100,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Training",
+     "rect": [
+      166,
+      102,
+      138,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Rewards",
+     "rect": [
+      312,
+      102,
+      142,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      462,
+      102,
+      153,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      623,
+      102,
+      112,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      743,
+      102,
+      131,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      882,
+      102,
+      140,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Aria 6 pts today",
+     "rect": [
+      56,
+      245,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Jayden 1 pts today",
+     "rect": [
+      252,
+      245,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Dad 0 pts today",
+     "rect": [
+      447,
+      245,
+      186,
+      136
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Mum 0 pts today",
+     "rect": [
+      643,
+      245,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who.on[data-act=who]",
+     "text": "Grandma 1 pts today",
+     "rect": [
+      838,
+      248,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      56,
+      427,
+      968,
+      56
+     ],
+     "extra": "under ellipse.av-shadow"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      56,
+      551,
+      968,
+      56
+     ],
+     "extra": "under span.tag"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      56,
+      665,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      548,
+      665,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      639,
+      738,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate."
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/103-click-parent-log-13.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Used my words Said how they felt instead",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Aria 6 pts today",
+     "rect": [
+      56,
+      -67,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Jayden 1 pts today",
+     "rect": [
+      252,
+      -67,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Dad 0 pts today",
+     "rect": [
+      447,
+      -67,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Mum 0 pts today",
+     "rect": [
+      643,
+      -67,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who.on[data-act=who]",
+     "text": "Grandma 2 pts today",
+     "rect": [
+      838,
+      -64,
+      186,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      56,
+      115,
+      968,
+      56
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      56,
+      239,
+      968,
+      56
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      56,
+      353,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      548,
+      353,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      56,
+      473,
+      476,
+      104
+     ],
+     "extra": "under div.label.big-title"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      548,
+      473,
+      476,
+      104
+     ],
+     "extra": "under div.label.big-title"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      56,
+      593,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      639,
+      738,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate."
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/104-click-parent-log-14.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Kind move Helped, shared or cheered some",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      56,
+      95,
+      968,
+      56
+     ],
+     "extra": "under div.cel-who.outline-text"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      56,
+      219,
+      968,
+      56
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      56,
+      333,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      548,
+      333,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      56,
+      453,
+      476,
+      104
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      548,
+      453,
+      476,
+      104
+     ],
+     "extra": "under div.label.big-title"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      56,
+      573,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      639,
+      738,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate."
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/105-click-parent-log-15.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Had a go first Tried it themselves befor",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "parent/log",
+   "label": "log Had a go first Tried it themselves befor",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      56,
+      95,
+      968,
+      56
+     ],
+     "extra": "under div.label.big-title"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      56,
+      219,
+      968,
+      56
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      56,
+      333,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      548,
+      333,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      56,
+      453,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      548,
+      453,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      56,
+      573,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      639,
+      738,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate.levelup"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/106-click-parent-log-16.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log REWIND Owned a mistake and replayed it t",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "parent/log",
+   "label": "log REWIND Owned a mistake and replayed it t",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      56,
+      95,
+      968,
+      56
+     ],
+     "extra": "under div.label.big-title"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      56,
+      219,
+      968,
+      56
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      56,
+      333,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      548,
+      333,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      56,
+      453,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      548,
+      453,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      56,
+      573,
+      476,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      639,
+      738,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate.levelup"
+    }
+   ],
+   "shot": "ipad-gen-7-landscape/107-click-parent-log-17.jpg"
+  }
+ ],
+ "errors": [],
+ "seed": {
+  "ids": [
+   {
+    "id": "gp6xtesnzt5",
+    "role": "hero",
+    "name": "Aria"
+   },
+   {
+    "id": "j3ook2snzt5",
+    "role": "sib",
+    "name": "Jayden"
+   },
+   {
+    "id": "9lsoeornzt5",
+    "role": "p1",
+    "name": "Dad"
+   },
+   {
+    "id": "q1ne6v2nzt5",
+    "role": "p2",
+    "name": "Mum"
+   },
+   {
+    "id": "mh3yd1anzt5",
+    "role": "gp",
+    "name": "Grandma"
+   }
+  ],
+  "track": "3b1l92rnzt7",
+  "missions": 8,
+  "chapters": 7
+ },
+ "gameList": [
+  {
+   "id": "beat",
+   "kind": "arcade",
+   "tiers": [
+    "chill",
+    "groove",
+    "hype"
+   ]
+  },
+  {
+   "id": "dash",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "spark",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "showdown",
+   "kind": "showdown",
+   "tiers": []
+  },
+  {
+   "id": "combo",
+   "kind": "coop",
+   "tiers": []
+  }
+ ]
+}
