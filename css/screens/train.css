@@ -70,8 +70,8 @@
 .ready-banner > svg.ic { width: 60px; height: 60px; }
 .ready-banner .btn { grid-column: 1 / -1; justify-self: center; }
 .practice-panel { display: grid; grid-template-columns: minmax(120px, 26%) 1fr; gap: 16px; align-items: center; }
-.pp-dancer { height: 220px; display: grid; place-items: center; }
-.pp-dancer .av { height: 100%; width: auto; }
+.pp-dancer { height: 220px; display: flex; align-items: center; justify-content: center; min-width: 0; }
+.pp-dancer .av { height: 100%; width: auto; max-width: 100%; }
 .pp-prog { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .pp-prog .btn.huge { align-self: flex-start; }
 .btn.rested { opacity: .8; }
@@ -174,7 +174,7 @@
   .practice-panel { grid-template-columns: 1fr; }
   .pp-dancer { height: 160px; }
   .pp-prog .btn.huge { align-self: stretch; }
-  .track-grid { grid-template-columns: 1fr; }
+  .track-grid { grid-template-columns: minmax(0, 1fr); }
   .tn-row { grid-template-columns: 1fr; }
   .tn-mid { flex-direction: row; max-width: none; }
   .tn-mid svg.ic { width: 36px; height: 36px; }
