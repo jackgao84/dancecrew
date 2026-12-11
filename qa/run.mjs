@@ -1,5 +1,5 @@
 // Plays Dance Crew on one emulated device and writes report.json plus screenshots.
-// run 3: checks the end-card follow-up on the fix branch
+// run 4: checks the sticky card buttons on the fix branch
 // Usage: node run.mjs "<Playwright device name>" <out dir>
 import { chromium, webkit, devices } from 'playwright';
 import fs from 'node:fs';
