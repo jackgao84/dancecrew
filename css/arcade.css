@@ -152,13 +152,14 @@
 
 /* Short landscape phones: wider, tighter cards so the whole start card fits without scrolling. */
 @media (orientation: landscape) and (max-height: 500px) {
-  .game-overlay { inset: 60px 0 0 0; padding: 8px; }
-  .intro-card, .end-card, .reason-card { gap: 8px; width: min(720px, 100%); padding: 10px 16px; }
-  .intro-card > .intro-ic { position: absolute; top: 10px; left: 14px; width: 48px; height: 48px; border-radius: 16px; box-shadow: 0 3px 0 var(--ink); }
-  .intro-card > .intro-ic svg.ic { width: 32px; height: 32px; }
-  .intro-card > h2 { min-height: 48px; display: flex; align-items: center; padding: 0 56px; }
+  .game-overlay { inset: 60px 0 0 0; padding: 6px 8px; }
+  .intro-card, .end-card, .reason-card { gap: 6px; width: min(720px, 100%); padding: 10px 16px; }
+  .intro-card > .intro-ic { position: absolute; top: 10px; left: 14px; width: 40px; height: 40px; border-radius: 14px; box-shadow: 0 3px 0 var(--ink); }
+  .intro-card > .intro-ic svg.ic { width: 28px; height: 28px; }
+  .intro-card > h2 { min-height: 40px; display: flex; align-items: center; padding: 0 56px; }
   .intro-line { font-size: 17px; }
-  .intro-card .btn.huge, .end-card .btn.huge { min-height: 58px; font-size: 22px; padding: 0 26px; }
+  .intro-card .btn.huge, .end-card .btn.huge { min-height: 50px; font-size: 21px; padding: 0 24px; }
+  .intro-card .chip { min-height: 40px; }
 }
 
 /* Icons inside running text size to the text (an unsized inline SVG fills its container). */
