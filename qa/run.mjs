@@ -1,5 +1,5 @@
 // Plays Dance Crew on one emulated device and writes report.json plus screenshots.
-// run 6: checks the tighter start card on short landscape phones
+// run 7: Season 2 chapters 7 to 9, all missions played to the end, the new Spot the Spark scenes
 // Usage: node run.mjs "<Playwright device name>" <out dir>
 import { chromium, webkit, devices } from 'playwright';
 import fs from 'node:fs';
@@ -16,7 +16,7 @@ fs.mkdirSync(SHOTS, { recursive: true });
 const dev = devices[DEVICE];
 if (!dev) { console.error('Unknown device', DEVICE); process.exit(1); }
 const engine = dev.defaultBrowserType === 'chromium' ? chromium : webkit;
-const report = { device: DEVICE, viewport: dev.viewport, engine: dev.defaultBrowserType, pages: [], games: [], onboarding: [], clicks: [], errors: [] };
+const report = { device: DEVICE, viewport: dev.viewport, engine: dev.defaultBrowserType, pages: [], games: [], onboarding: [], clicks: [], errors: [], story: [], chapters: [], missions: [], sparks: [] };
 const save = () => fs.writeFileSync(path.join(OUT, slug + '.json'), JSON.stringify(report, null, 1));
 let shotN = 0;
 
@@ -320,6 +320,138 @@ async function games() {
   await context.close();
 }
 
+// ------------------------------------------------------------------ 3b. Season 2 content: chapters 7 to 9, every mission played, new spark scenes
+const NEW_MISSIONS = ['screen', 'homework', 'pancake', 'gameover', 'leftout', 'keepgoing'];
+const NEW_SPARKS = ['timer', 'cards', 'spill', 'pass', 'rip', 'flyers', 'missed', 'tall', 'spin', 'rainbow'];
+async function finishTracks(page, n) {
+  const done = await page.evaluate(n => {
+    const S = window.__crew.State;
+    let s = S.get();
+    for (let i = (s.tracks || []).length; i < n; i++) {
+      try { S.createTrack(s.players[i % s.players.length].id, { goal: 'Goal ' + i, kind: 'move', how: 'Practise', perWeek: 3, weeks: 4 }); } catch (e) {}
+    }
+    s = S.get();
+    (s.tracks || []).forEach((t, i) => { t.done = i < n; t.doneAt = i < n ? Date.now() : null; });
+    localStorage.setItem('dancecrew:game-v1', JSON.stringify(s));
+    return (s.tracks || []).filter(t => t.done).length;
+  }, n);
+  await page.reload();
+  await page.waitForFunction(() => window.__crew && window.__crew.State.hasGame(), null, { timeout: 15000 });
+  await settle(page, 800);
+  takeErrs(page);
+  return done;
+}
+async function goHash(page, r, ms = 1100) { await page.evaluate(h => { location.hash = '#/' + h; }, r); await settle(page, ms); }
+const lockLines = page => page.evaluate(() => (document.querySelector('#app')?.innerText || '').split('\n').map(x => x.trim()).filter(x => /Training Track/.test(x)));
+
+async function playMission(page, heroId, id, prefs) {
+  const rec = { mission: id, prefs: prefs.join('>'), path: [], steps: [] };
+  report.missions.push(rec);
+  try {
+    await goHash(page, 'home', 400);
+    await goHash(page, `mission/${heroId}/${id}`, 1200);
+    const start = page.locator('#app [data-act="start"]:visible');
+    if (!(await start.count())) { rec.blocked = true; rec.steps.push({ at: 'no start', landed: await page.evaluate(() => location.hash), shot: await shot(page, `m-${id}-nostart`, false), errors: takeErrs(page) }); return; }
+    await start.first().click({ timeout: 3000 });
+    await settle(page, 600);
+    let choiceShots = 0;
+    const t0 = Date.now();
+    while (Date.now() - t0 < 150000) {
+      const st = await page.evaluate(() => { const m = window.__mission; return m ? { phase: m.phase, ready: m.ready } : null; });
+      if (!st) { rec.lost = await page.evaluate(() => location.hash); break; }
+      if (st.phase === 'results') break;
+      if (st.phase === 'choices' && st.ready) {
+        const opts = await page.$$eval('.choice[data-act="choose"]', bs => bs.filter(b => b.getBoundingClientRect().width > 0).map(b => ({ i: b.dataset.i, kind: b.dataset.kind, text: b.innerText.replace(/\s+/g, ' ').trim().slice(0, 70) })));
+        if (opts.length) {
+          const pick = prefs.map(k => opts.find(o => o.kind === k)).find(Boolean) || opts[0];
+          rec.path.push(pick.kind);
+          if (choiceShots < 2) { choiceShots++; const c = await check(page); rec.steps.push({ at: 'choices', options: opts.map(o => o.kind + ': ' + o.text), shot: await shot(page, `m-${id}-${prefs[0]}-choice${choiceShots}`, false), issues: c.issues, errors: takeErrs(page) }); }
+          await page.locator(`.choice[data-act="choose"][data-i="${pick.i}"]`).first().click({ timeout: 2000 }).catch(e => rec.clickFail = (rec.clickFail || 0) + 1);
+          await settle(page, 600);
+          continue;
+        }
+      }
+      if (st.phase === 'line') { const a = page.locator('#app [data-act="advance"]:visible').first(); if (await a.count()) await a.click({ timeout: 1500 }).catch(() => {}); }
+      await settle(page, 450);
+    }
+    rec.phase = await page.evaluate(() => window.__mission?.phase || null);
+    rec.kinds = await page.evaluate(() => window.__mission?.kinds || null);
+    rec.seconds = Math.round((Date.now() - t0) / 1000);
+    const c = await check(page);
+    rec.steps.push({ at: 'end', shot: await shot(page, `m-${id}-${prefs[0]}-end`, true), issues: c.issues, errors: takeErrs(page) });
+  } catch (e) { rec.errors = ['harness: ' + e.message.slice(0, 200)]; }
+  save();
+}
+
+async function season2() {
+  const context = await browser.newContext({ ...dev, timezoneId: 'Asia/Bangkok', locale: 'en-GB' });
+  const page = await newPage(context);
+  const info = await seed(page);
+  const [hero] = info.ids;
+  // story list before any finished track, after one, after three
+  for (const n of [0, 1, 3]) {
+    try {
+      const done = await finishTracks(page, n);
+      await goHash(page, 'story');
+      const c = await check(page);
+      report.story.push({ finished: done, open: await page.evaluate(async () => { const R = await import('./js/rules.js'); const { content } = await import('./js/data.js'); return [7, 8, 9].map(k => R.chapterOpen(window.__crew.State.get(), k, content.story)); }), lockLines: await lockLines(page), shot: await shot(page, `story-tracks-${n}`), issues: c.issues, errors: takeErrs(page) });
+    } catch (e) { report.story.push({ finished: n, errors: ['harness: ' + e.message.slice(0, 200)] }); }
+    save();
+  }
+  // chapters 7, 8 and 9 panel by panel (three tracks finished now)
+  for (const k of [7, 8, 9]) {
+    const rec = { chapter: k, panels: [] };
+    report.chapters.push(rec);
+    try {
+      await goHash(page, 'story', 500);
+      await goHash(page, `chapter/${k}`, 1200);
+      rec.landed = await page.evaluate(() => location.hash);
+      for (let i = 0; i < 14; i++) {
+        if (!(await page.locator('#app .comic-nav [data-act="next"]:visible').count())) break;
+        const c = await check(page);
+        rec.panels.push({ panel: i + 1, caption: await page.evaluate(() => document.querySelector('#app .comic .caption')?.innerText || ''), bubbles: await page.evaluate(() => [...document.querySelectorAll('#app .comic .bubble, #app .comic [class*=bubble]')].map(b => b.innerText.replace(/\s+/g, ' ').trim()).filter(Boolean).slice(0, 4)), shot: await shot(page, `ch${k}-p${i + 1}`, false), issues: c.issues, errors: takeErrs(page) });
+        await page.locator('#app .comic-nav [data-act="next"]:visible').first().click({ timeout: 3000 });
+        await settle(page, 700);
+      }
+      const c = await check(page);
+      rec.done = { text: await page.evaluate(() => document.querySelector('.chapter-done')?.innerText.replace(/\s+/g, ' ').trim() || ''), shot: await shot(page, `ch${k}-done`, false), issues: c.issues, errors: takeErrs(page) };
+    } catch (e) { rec.errors = ['harness: ' + e.message.slice(0, 200)]; }
+    save();
+  }
+  // every mission to the end along the hot-then-repair path; the new ones also along the calm path
+  const all = await page.evaluate(async () => (await (await fetch('./data/missions.json')).json()).missions.map(m => m.id));
+  for (const id of all) await playMission(page, hero.id, id, ['hot', 'repair', 'calm', 'words', 'minute']);
+  for (const id of all.filter(x => NEW_MISSIONS.includes(x))) await playMission(page, hero.id, id, ['minute', 'words', 'calm', 'repair']);
+  // Spot the Spark with only the new scenes in the pool
+  try {
+    const gid = await page.evaluate(async () => (await import('./js/games/registry.js')).readyGames().map(g => g.id).find(x => /spark/.test(x)) || null);
+    const rec = { game: gid, scenes: [], steps: [] };
+    report.sparks.push(rec);
+    if (gid) {
+      await goHash(page, 'home', 400);
+      await page.evaluate(async ids => { const { content } = await import('./js/data.js'); content.sparks = content.sparks.filter(s => ids.includes(s.id)); }, NEW_SPARKS);
+      await goHash(page, `play/${gid}/${hero.id}`, 1200);
+      await page.locator('[data-act="start"]').first().click({ timeout: 3000 });
+      await page.waitForFunction(() => window.__game?.phase === 'playing', null, { timeout: 15000 }).catch(() => {});
+      await page.evaluate(() => window.__game?.autoplay?.());
+      const t0 = Date.now(); let last = '';
+      while (Date.now() - t0 < 110000) {
+        const ph = await page.evaluate(() => window.__game?.phase);
+        if (ph === 'ended' || ph === 'left') break;
+        const cap = await page.evaluate(() => document.querySelector('.sp-cap-text')?.textContent || '');
+        if (cap && cap !== last) { last = cap; if (!rec.scenes.includes(cap)) { rec.scenes.push(cap); if (rec.steps.length < 12) { const c = await check(page); rec.steps.push({ at: cap, shot: await shot(page, `spark-${rec.steps.length + 1}`, false), issues: c.issues, errors: takeErrs(page) }); } } }
+        await page.evaluate(() => window.__game?.autoplay?.());
+        await settle(page, 700);
+      }
+      rec.phase = await page.evaluate(() => window.__game?.phase);
+      const c = await check(page);
+      rec.steps.push({ at: 'end', shot: await shot(page, 'spark-end', false), issues: c.issues, errors: takeErrs(page) });
+    }
+  } catch (e) { report.errors.push('sparks: ' + e.message.slice(0, 160)); }
+  save();
+  await context.close();
+}
+
 // ------------------------------------------------------------------ 4. click every control once (two devices only)
 const DENY = /erase|delete|remove|reset|import|export|wipe|forget|undo|leave|quit|back|logout|lock/i;
 async function clickAll(info) {
@@ -362,6 +494,7 @@ async function clickAll(info) {
 try {
   await onboarding(); save();
   const info = await screens(); save();
+  await season2(); save();
   await games(); save();
   if (['iPhone SE', 'iPad Mini', 'iPhone 13', 'iPad (gen 7) landscape'].includes(DEVICE)) await clickAll(info);
 } catch (e) {
