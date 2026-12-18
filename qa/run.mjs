@@ -1,5 +1,5 @@
 // Plays Dance Crew on one emulated device and writes report.json plus screenshots.
-// run 7: Season 2 chapters 7 to 9, all missions played to the end, the new Spot the Spark scenes
+// run 8: Season 2 chapters 7 to 9, all missions played to the end, the new Spot the Spark scenes
 // Usage: node run.mjs "<Playwright device name>" <out dir>
 import { chromium, webkit, devices } from 'playwright';
 import fs from 'node:fs';
@@ -349,6 +349,7 @@ async function playMission(page, heroId, id, prefs) {
   report.missions.push(rec);
   try {
     await goHash(page, 'home', 400);
+    await page.evaluate(() => { for (const p of window.__crew.State.get().players) p.missionDay = null; }); // one mission a day: let the test play them all
     await goHash(page, `mission/${heroId}/${id}`, 1200);
     const start = page.locator('#app [data-act="start"]:visible');
     if (!(await start.count())) { rec.blocked = true; rec.steps.push({ at: 'no start', landed: await page.evaluate(() => location.hash), shot: await shot(page, `m-${id}-nostart`, false), errors: takeErrs(page) }); return; }
