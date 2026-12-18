@@ -30,8 +30,8 @@ export function pinPad({ title, sub = '', check = () => true, showForgot = false
         <div class="pin-dots" aria-live="polite"><i></i><i></i><i></i><i></i></div>
         <p class="pin-msg" aria-live="polite">&nbsp;</p>
         <div class="pin-keys">${keys.map(k => k === 'x'
-          ? `<button class="pin-key ghost" data-k="x">${esc(t('cancel'))}</button>`
-          : k === 'del' ? `<button class="pin-key ghost" data-k="del" aria-label="Delete">⌫</button>`
+          ? `<button class="pin-key soft" data-k="x">${esc(t('cancel'))}</button>`
+          : k === 'del' ? `<button class="pin-key soft" data-k="del" aria-label="Delete">⌫</button>`
           : `<button class="pin-key" data-k="${k}">${k}</button>`).join('')}</div>
         ${showForgot ? `<button class="linkish" data-k="forgot">${esc(t('forgotPin'))}</button>` : ''}
       </div>`, { onClose: () => resolve(null), cls: 'pin-overlay', dismissable: false });
