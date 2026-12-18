@@ -1,0 +1,2326 @@
+{
+ "device": "Galaxy S8",
+ "viewport": {
+  "width": 360,
+  "height": 740
+ },
+ "engine": "chromium",
+ "pages": [
+  {
+   "route": "home",
+   "landed": "#/home",
+   "shot": "galaxy-s8/010-home.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/52xeqlebkbr",
+   "landed": "#/player/52xeqlebkbr",
+   "shot": "galaxy-s8/011-player-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/icpa8bibkbs",
+   "landed": "#/player/icpa8bibkbs",
+   "shot": "galaxy-s8/012-player-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "closet/52xeqlebkbr",
+   "landed": "#/closet/52xeqlebkbr",
+   "shot": "galaxy-s8/013-closet-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "moves/52xeqlebkbr",
+   "landed": "#/moves/52xeqlebkbr",
+   "shot": "galaxy-s8/014-moves-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "story",
+   "landed": "#/story",
+   "shot": "galaxy-s8/015-story.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/1",
+   "landed": "#/chapter/1",
+   "shot": "galaxy-s8/016-chapter-1.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/2",
+   "landed": "#/chapter/2",
+   "shot": "galaxy-s8/017-chapter-2.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/3",
+   "landed": "#/chapter/3",
+   "shot": "galaxy-s8/018-chapter-3.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/4",
+   "landed": "#/chapter/4",
+   "shot": "galaxy-s8/019-chapter-4.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/5",
+   "landed": "#/story",
+   "shot": "galaxy-s8/020-chapter-5.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/6",
+   "landed": "#/story",
+   "shot": "galaxy-s8/021-chapter-6.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/7",
+   "landed": "#/story",
+   "shot": "galaxy-s8/022-chapter-7.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/8",
+   "landed": "#/story",
+   "shot": "galaxy-s8/023-chapter-8.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/9",
+   "landed": "#/story",
+   "shot": "galaxy-s8/024-chapter-9.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/snap",
+   "landed": "#/mission/52xeqlebkbr/snap",
+   "shot": "galaxy-s8/025-mission-hero-snap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/solo",
+   "landed": "#/mission/52xeqlebkbr/solo",
+   "shot": "galaxy-s8/026-mission-hero-solo.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/cap",
+   "landed": "#/mission/52xeqlebkbr/cap",
+   "shot": "galaxy-s8/027-mission-hero-cap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/glitch",
+   "landed": "#/mission/52xeqlebkbr/glitch",
+   "shot": "galaxy-s8/028-mission-hero-glitch.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/bumped",
+   "landed": "#/mission/52xeqlebkbr/bumped",
+   "shot": "galaxy-s8/029-mission-hero-bumped.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/battle",
+   "landed": "#/mission/52xeqlebkbr/battle",
+   "shot": "galaxy-s8/030-mission-hero-battle.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/turn",
+   "landed": "#/mission/52xeqlebkbr/turn",
+   "shot": "galaxy-s8/031-mission-hero-turn.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/again",
+   "landed": "#/mission/52xeqlebkbr/again",
+   "shot": "galaxy-s8/032-mission-hero-again.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/screen",
+   "landed": "#/mission/52xeqlebkbr/screen",
+   "shot": "galaxy-s8/033-mission-hero-screen.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/homework",
+   "landed": "#/mission/52xeqlebkbr/homework",
+   "shot": "galaxy-s8/034-mission-hero-homework.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/pancake",
+   "landed": "#/mission/52xeqlebkbr/pancake",
+   "shot": "galaxy-s8/035-mission-hero-pancake.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/gameover",
+   "landed": "#/mission/52xeqlebkbr/gameover",
+   "shot": "galaxy-s8/036-mission-hero-gameover.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/leftout",
+   "landed": "#/mission/52xeqlebkbr/leftout",
+   "shot": "galaxy-s8/037-mission-hero-leftout.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/52xeqlebkbr/keepgoing",
+   "landed": "#/mission/52xeqlebkbr/keepgoing",
+   "shot": "galaxy-s8/038-mission-hero-keepgoing.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "practice/52xeqlebkbr",
+   "landed": "#/practice/52xeqlebkbr",
+   "shot": "galaxy-s8/039-practice-hero.jpg",
+   "issues": [],
+   "scope": "game-overlay",
+   "errors": []
+  },
+  {
+   "route": "wall",
+   "landed": "#/wall",
+   "shot": "galaxy-s8/040-wall.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rewards/52xeqlebkbr",
+   "landed": "#/rewards/52xeqlebkbr",
+   "shot": "galaxy-s8/041-rewards-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rest/52xeqlebkbr",
+   "landed": "#/rest/52xeqlebkbr",
+   "shot": "galaxy-s8/042-rest-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/52xeqlebkbr",
+   "landed": "#/arcade/52xeqlebkbr",
+   "shot": "galaxy-s8/043-arcade-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/icpa8bibkbs",
+   "landed": "#/arcade/icpa8bibkbs",
+   "shot": "galaxy-s8/044-arcade-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "calibrate/%2Farcade%2F52xeqlebkbr",
+   "landed": "#/calibrate/%2Farcade%2F52xeqlebkbr",
+   "shot": "galaxy-s8/045-calibrate-2Farcade-2Fhero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/52xeqlebkbr",
+   "landed": "#/train/52xeqlebkbr",
+   "shot": "galaxy-s8/046-train-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/52xeqlebkbr/new",
+   "landed": "#/train/52xeqlebkbr",
+   "shot": "galaxy-s8/047-train-hero-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "track/vyvqtrobkbt",
+   "landed": "#/track/vyvqtrobkbt",
+   "shot": "galaxy-s8/048-track-vyvqtrobkbt.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "thennow/52xeqlebkbr",
+   "landed": "#/thennow/52xeqlebkbr",
+   "shot": "galaxy-s8/049-thennow-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio",
+   "landed": "#/studio",
+   "shot": "galaxy-s8/050-studio.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/edit/new",
+   "landed": "#/studio/edit/new",
+   "shot": "galaxy-s8/051-studio-edit-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent",
+   "landed": "#/parent/log",
+   "shot": "galaxy-s8/052-parent.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/log",
+   "landed": "#/parent/log",
+   "shot": "galaxy-s8/053-parent-log.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/rewards",
+   "landed": "#/parent/rewards",
+   "shot": "galaxy-s8/054-parent-rewards.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/history",
+   "landed": "#/parent/history",
+   "shot": "galaxy-s8/055-parent-history.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      88,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      131,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/challenge",
+   "landed": "#/parent/challenge",
+   "shot": "galaxy-s8/056-parent-challenge.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      88,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      131,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/training",
+   "landed": "#/parent/training",
+   "shot": "galaxy-s8/057-parent-training.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      86,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      129,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/settings",
+   "landed": "#/parent/settings",
+   "shot": "galaxy-s8/058-parent-settings.jpg",
+   "issues": [
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      306,
+      86,
+      104,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      418,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      510,
+      86,
+      84,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "control-off-screen-sideways",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      602,
+      88,
+      92,
+      73
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Challenge",
+     "rect": [
+      319,
+      129,
+      78,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Crew",
+     "rect": [
+      440,
+      129,
+      40,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "History",
+     "rect": [
+      524,
+      129,
+      57,
+      19
+     ],
+     "extra": ""
+    },
+    {
+     "kind": "text-off-screen",
+     "el": "span",
+     "text": "Settings",
+     "rect": [
+      615,
+      131,
+      66,
+      19
+     ],
+     "extra": ""
+    }
+   ],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/play/tpl-wizard",
+   "landed": "#/studio/play/tpl-wizard",
+   "shot": "galaxy-s8/059-studio-play.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "route": "studio/edit/tpl-wizard",
+   "landed": "#/studio/edit/tpl-wizard",
+   "shot": "galaxy-s8/060-studio-edit.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "games": [
+  {
+   "game": "beat",
+   "tier": "chill",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "galaxy-s8/123-beat-chill-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "galaxy-s8/124-beat-chill-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "galaxy-s8/125-beat-chill-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/126-beat-chill-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "groove",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "galaxy-s8/127-beat-groove-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "galaxy-s8/128-beat-groove-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "galaxy-s8/129-beat-groove-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/130-beat-groove-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "hype",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "galaxy-s8/131-beat-hype-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "galaxy-s8/132-beat-hype-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "galaxy-s8/133-beat-hype-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/134-beat-hype-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "dash",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "galaxy-s8/135-dash-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "galaxy-s8/136-dash-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "galaxy-s8/137-dash-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/138-dash-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 29,
+   "again": 1
+  },
+  {
+   "game": "spark",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "galaxy-s8/139-spark-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "galaxy-s8/140-spark-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "galaxy-s8/141-spark-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/142-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 18,
+   "again": 1
+  },
+  {
+   "game": "showdown",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "galaxy-s8/143-showdown-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "galaxy-s8/144-showdown-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "galaxy-s8/145-showdown-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/146-showdown-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 4,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 17,
+   "again": 0
+  },
+  {
+   "game": "combo",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "galaxy-s8/147-combo-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "galaxy-s8/148-combo-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "galaxy-s8/149-combo-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/150-combo-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "pause-card",
+   "steps": [
+    {
+     "at": "paused",
+     "shot": "galaxy-s8/151-pause-card.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ]
+  }
+ ],
+ "onboarding": [
+  {
+   "step": 0,
+   "shot": "galaxy-s8/001-onboarding-0.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 1,
+   "shot": "galaxy-s8/002-onboarding-1.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 2,
+   "shot": "galaxy-s8/003-onboarding-2.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 3,
+   "shot": "galaxy-s8/004-onboarding-3.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 4,
+   "shot": "galaxy-s8/005-onboarding-4.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 5,
+   "shot": "galaxy-s8/006-onboarding-5.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 6,
+   "shot": "galaxy-s8/007-onboarding-6.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 7,
+   "shot": "galaxy-s8/008-onboarding-7.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "overlay pin-overlay",
+   "errors": []
+  },
+  {
+   "step": 8,
+   "shot": "galaxy-s8/009-onboarding-8.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  }
+ ],
+ "clicks": [],
+ "errors": [],
+ "story": [
+  {
+   "finished": 0,
+   "open": [
+    false,
+    false,
+    false
+   ],
+   "lockLines": [
+    "Finish a Training Track to unlock",
+    "Finish 2 more Training Tracks to unlock",
+    "Finish 3 more Training Tracks to unlock"
+   ],
+   "shot": "galaxy-s8/061-story-tracks-0.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "finished": 1,
+   "open": [
+    true,
+    false,
+    false
+   ],
+   "lockLines": [
+    "Finish one more Training Track to unlock",
+    "Finish 2 more Training Tracks to unlock"
+   ],
+   "shot": "galaxy-s8/062-story-tracks-1.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "finished": 3,
+   "open": [
+    true,
+    true,
+    true
+   ],
+   "lockLines": [],
+   "shot": "galaxy-s8/063-story-tracks-3.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "chapters": [
+  {
+   "chapter": 7,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "A new flyer goes up: the Spring Jam. Three rounds. Judges pick each one.",
+     "bubbles": [
+      "ARIA New season, new moves. Let's train!"
+     ],
+     "shot": "galaxy-s8/064-ch7-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "Day 1. The new move: a Spin Freeze with a DOUBLE spin.",
+     "bubbles": [
+      "ARIA I can't do it.",
+      "GRANDMA Not yet. That's what practice is for."
+     ],
+     "shot": "galaxy-s8/065-ch7-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Training montage! The same tricky bit, again and again.",
+     "bubbles": [
+      "MUM Again! A little slower.",
+      "ARIA Wobble… wobble… better!"
+     ],
+     "shot": "galaxy-s8/066-ch7-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "The Spring Jam. Round 1.",
+     "bubbles": [
+      "MC SUNNY The judges say… Round 1 goes to The Neon Owls!"
+     ],
+     "shot": "galaxy-s8/067-ch7-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Backstage. Everyone is quiet.",
+     "bubbles": [
+      "ARIA We practised SO much.",
+      "DAD And it showed. The judges pick the round. What we practise is up to us."
+     ],
+     "shot": "galaxy-s8/068-ch7-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Aria is captain today.",
+     "bubbles": [
+      "ARIA Okay, crew. What do we want to practise before the final round?",
+      "JAYDEN The double spin landing!"
+     ],
+     "shot": "galaxy-s8/069-ch7-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Final round. The double spin lands. Clean.",
+     "bubbles": [],
+     "shot": "galaxy-s8/070-ch7-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "The judges put The Groove Squad third. The clean double spin? That came from practice.",
+     "bubbles": [
+      "KIKO Your double spin got SO much better since Round 1!",
+      "ARIA Practice made it better. Same time tomorrow, crew?"
+     ],
+     "shot": "galaxy-s8/071-ch7-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/7",
+   "done": {
+    "text": "Chapter 7 complete! The next chapter is ready too! Back to the story",
+    "shot": "galaxy-s8/072-ch7-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  },
+  {
+   "chapter": 8,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "The crew starts a brand-new routine for the Summer Jam.",
+     "bubbles": [
+      "JAYDEN Let's show the families at the park on Saturday!",
+      "ARIA No way. It's not ready yet."
+     ],
+     "shot": "galaxy-s8/073-ch8-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "That night, Aria practises. And practises. And practises.",
+     "bubbles": [
+      "ARIA If it's not perfect, I'm not showing anyone."
+     ],
+     "shot": "galaxy-s8/074-ch8-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Someone hears the music and pops in.",
+     "bubbles": [
+      "DAD Can I see what you've got so far?",
+      "ARIA Only when it's finished!"
+     ],
+     "shot": "galaxy-s8/075-ch8-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "",
+     "bubbles": [
+      "DAD Here's a secret. A routine is never finished. You show it so it can get better.",
+      "ARIA Even the Neon Owls show theirs unfinished?"
+     ],
+     "shot": "galaxy-s8/076-ch8-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Saturday at the park. Families on picnic blankets.",
+     "bubbles": [
+      "KIKO Ours isn't ready either! We'll go after you.",
+      "ARIA Okay. Here goes, crew."
+     ],
+     "shot": "galaxy-s8/077-ch8-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Halfway through, Aria misses a step.",
+     "bubbles": [
+      "ARIA Stop and start again from the top? Or keep going?"
+     ],
+     "shot": "galaxy-s8/078-ch8-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Aria keeps going. Back on the beat by the next count.",
+     "bubbles": [],
+     "shot": "galaxy-s8/079-ch8-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "Nobody minded the missed step. Everyone clapped anyway.",
+     "bubbles": [
+      "KIKO That spin in the middle gave me an idea for ours!",
+      "ARIA It wasn't ready. I showed it anyway. Now I know what to practise next!"
+     ],
+     "shot": "galaxy-s8/080-ch8-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/8",
+   "done": {
+    "text": "Chapter 8 complete! The next chapter is ready too! Back to the story",
+    "shot": "galaxy-s8/081-ch8-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  },
+  {
+   "chapter": 9,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "After the Summer Jam, Pip runs over.",
+     "bubbles": [
+      "PIP Can you teach me the double spin? PLEASE?",
+      "ARIA Me? Teach someone?"
+     ],
+     "shot": "galaxy-s8/082-ch9-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "Lesson 1. Pip tries the double spin and lands on the floor.",
+     "bubbles": [
+      "PIP I can't do it! I'm rubbish at this!"
+     ],
+     "shot": "galaxy-s8/083-ch9-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Aria remembers Day 1 of Training Season.",
+     "bubbles": [
+      "ARIA I said that too. You're not rubbish. You just can't do it YET.",
+      "PIP Yet?"
+     ],
+     "shot": "galaxy-s8/084-ch9-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "Aria breaks the move into little bits.",
+     "bubbles": [
+      "JAYDEN Step. Turn. Freeze. One bit at a time.",
+      "PIP Step… turn… wobble…"
+     ],
+     "shot": "galaxy-s8/085-ch9-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Pip gets frustrated again. Everyone gets heated sometimes.",
+     "bubbles": [
+      "ARIA Want a minute? Breathe with me. In… two… three.",
+      "PIP Out… two… three. Okay. Again."
+     ],
+     "shot": "galaxy-s8/086-ch9-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Pip comes back every day that week.",
+     "bubbles": [
+      "MUM You're a good teacher, Aria.",
+      "ARIA I had good teachers."
+     ],
+     "shot": "galaxy-s8/087-ch9-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Open stage night. Pip's turn.",
+     "bubbles": [
+      "MC SUNNY Give it up for… PIP!"
+     ],
+     "shot": "galaxy-s8/088-ch9-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "The double spin lands. A bit wobbly. All Pip's.",
+     "bubbles": [
+      "PIP I DID IT! What can I learn next?",
+      "ARIA Teaching it made me better at it too!"
+     ],
+     "shot": "galaxy-s8/089-ch9-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/9",
+   "done": {
+    "text": "Chapter 9 complete! Practice changed what they could do. That’s the story so far! Back to the story",
+    "shot": "galaxy-s8/090-ch9-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  }
+ ],
+ "missions": [
+  {
+   "mission": "snap",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [
+    "hot",
+    "repair",
+    "repair"
+   ],
+   "steps": [
+    {
+     "at": "choices",
+     "options": [
+      "minute: I need a minute.",
+      "hot: Kick the sneaker across the floor!",
+      "words: “Argh! My lace broke and I'm SO frustrated.”"
+     ],
+     "shot": "galaxy-s8/091-m-snap-hot-choice1.jpg",
+     "issues": [
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -8,
+        436,
+        375,
+        76
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -8,
+        436,
+        375,
+        76
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-other.k-hot[data-act=choose]",
+       "text": "Kick the sneaker across the floor!",
+       "rect": [
+        -5,
+        515,
+        370,
+        77
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-other.k-hot[data-act=choose]",
+       "text": "Kick the sneaker across the floor!",
+       "rect": [
+        -5,
+        515,
+        370,
+        77
+       ],
+       "extra": "cut by main.screen.mission"
+      }
+     ],
+     "errors": []
+    },
+    {
+     "at": "choices",
+     "options": [
+      "minute: I need a minute.",
+      "repair: Rewind! “Sorry, Kiko. That wasn't cool. Can I try again?”"
+     ],
+     "shot": "galaxy-s8/092-m-snap-hot-choice2.jpg",
+     "issues": [
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -6,
+        439,
+        373,
+        75
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -6,
+        439,
+        373,
+        75
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-repair.pop-in[data-act=choose]",
+       "text": "Rewind! “Sorry, Kiko. That wasn't cool. Can I try ",
+       "rect": [
+        -7,
+        516,
+        374,
+        103
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-repair.pop-in[data-act=choose]",
+       "text": "Rewind! “Sorry, Kiko. That wasn't cool. Can I try ",
+       "rect": [
+        -7,
+        516,
+        374,
+        103
+       ],
+       "extra": "cut by main.screen.mission"
+      }
+     ],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/093-m-snap-hot-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "phase": "results",
+   "kinds": [
+    "hot",
+    "repair",
+    "repair"
+   ],
+   "seconds": 9
+  },
+  {
+   "mission": "solo",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/094-m-solo-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "cap",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/095-m-cap-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "glitch",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/096-m-glitch-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "bumped",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/097-m-bumped-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "battle",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/098-m-battle-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "turn",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/099-m-turn-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "again",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/100-m-again-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "screen",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/101-m-screen-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "homework",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/102-m-homework-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "pancake",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/103-m-pancake-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "gameover",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/104-m-gameover-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "leftout",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/105-m-leftout-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "keepgoing",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/106-m-keepgoing-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "screen",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/107-m-screen-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "homework",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/108-m-homework-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "pancake",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/109-m-pancake-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "gameover",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/110-m-gameover-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "leftout",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/111-m-leftout-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "keepgoing",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/2ax7os1d1h6",
+     "shot": "galaxy-s8/112-m-keepgoing-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  }
+ ],
+ "sparks": [
+  {
+   "game": "spark",
+   "scenes": [
+    "The timer says screen time's over.",
+    "Jayden lost the card game again.",
+    "The wind blew away Dash's flyers.",
+    "Jayden's tower is taller than ever!",
+    "Nobody will pass Pip the ball.",
+    "Dad spilled cereal all over the floor.",
+    "You missed a step in the show.",
+    "Kiko's drawing ripped right in half.",
+    "Grandma finally landed the double spin!"
+   ],
+   "steps": [
+    {
+     "at": "The timer says screen time's over.",
+     "shot": "galaxy-s8/113-spark-1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Jayden lost the card game again.",
+     "shot": "galaxy-s8/114-spark-2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "The wind blew away Dash's flyers.",
+     "shot": "galaxy-s8/115-spark-3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Jayden's tower is taller than ever!",
+     "shot": "galaxy-s8/116-spark-4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Nobody will pass Pip the ball.",
+     "shot": "galaxy-s8/117-spark-5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Dad spilled cereal all over the floor.",
+     "shot": "galaxy-s8/118-spark-6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "You missed a step in the show.",
+     "shot": "galaxy-s8/119-spark-7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Kiko's drawing ripped right in half.",
+     "shot": "galaxy-s8/120-spark-8.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Grandma finally landed the double spin!",
+     "shot": "galaxy-s8/121-spark-9.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "galaxy-s8/122-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "phase": "ended"
+  }
+ ],
+ "seed": {
+  "ids": [
+   {
+    "id": "52xeqlebkbr",
+    "role": "hero",
+    "name": "Aria"
+   },
+   {
+    "id": "icpa8bibkbs",
+    "role": "sib",
+    "name": "Jayden"
+   },
+   {
+    "id": "z1icm5jbkbs",
+    "role": "p1",
+    "name": "Dad"
+   },
+   {
+    "id": "2xkzo0jbkbs",
+    "role": "p2",
+    "name": "Mum"
+   },
+   {
+    "id": "q3k0vxnbkbs",
+    "role": "gp",
+    "name": "Grandma"
+   }
+  ],
+  "track": "vyvqtrobkbt",
+  "missions": 14,
+  "chapters": 9
+ },
+ "gameList": [
+  {
+   "id": "beat",
+   "kind": "arcade",
+   "tiers": [
+    "chill",
+    "groove",
+    "hype"
+   ]
+  },
+  {
+   "id": "dash",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "spark",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "showdown",
+   "kind": "showdown",
+   "tiers": []
+  },
+  {
+   "id": "combo",
+   "kind": "coop",
+   "tiers": []
+  }
+ ]
+}

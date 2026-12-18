@@ -1,0 +1,1641 @@
+{
+ "device": "iPad Mini landscape",
+ "viewport": {
+  "width": 1024,
+  "height": 768
+ },
+ "engine": "webkit",
+ "pages": [
+  {
+   "route": "home",
+   "landed": "#/home",
+   "shot": "ipad-mini-landscape/010-home.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/3zqohh5bz49",
+   "landed": "#/player/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/011-player-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/d3g5f4cbz49",
+   "landed": "#/player/d3g5f4cbz49",
+   "shot": "ipad-mini-landscape/012-player-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "closet/3zqohh5bz49",
+   "landed": "#/closet/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/013-closet-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "moves/3zqohh5bz49",
+   "landed": "#/moves/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/014-moves-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "story",
+   "landed": "#/story",
+   "shot": "ipad-mini-landscape/015-story.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/1",
+   "landed": "#/chapter/1",
+   "shot": "ipad-mini-landscape/016-chapter-1.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/2",
+   "landed": "#/chapter/2",
+   "shot": "ipad-mini-landscape/017-chapter-2.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/3",
+   "landed": "#/chapter/3",
+   "shot": "ipad-mini-landscape/018-chapter-3.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/4",
+   "landed": "#/chapter/4",
+   "shot": "ipad-mini-landscape/019-chapter-4.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/5",
+   "landed": "#/story",
+   "shot": "ipad-mini-landscape/020-chapter-5.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/6",
+   "landed": "#/story",
+   "shot": "ipad-mini-landscape/021-chapter-6.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/7",
+   "landed": "#/story",
+   "shot": "ipad-mini-landscape/022-chapter-7.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/8",
+   "landed": "#/story",
+   "shot": "ipad-mini-landscape/023-chapter-8.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/9",
+   "landed": "#/story",
+   "shot": "ipad-mini-landscape/024-chapter-9.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/snap",
+   "landed": "#/mission/3zqohh5bz49/snap",
+   "shot": "ipad-mini-landscape/025-mission-hero-snap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/solo",
+   "landed": "#/mission/3zqohh5bz49/solo",
+   "shot": "ipad-mini-landscape/026-mission-hero-solo.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/cap",
+   "landed": "#/mission/3zqohh5bz49/cap",
+   "shot": "ipad-mini-landscape/027-mission-hero-cap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/glitch",
+   "landed": "#/mission/3zqohh5bz49/glitch",
+   "shot": "ipad-mini-landscape/028-mission-hero-glitch.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/bumped",
+   "landed": "#/mission/3zqohh5bz49/bumped",
+   "shot": "ipad-mini-landscape/029-mission-hero-bumped.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/battle",
+   "landed": "#/mission/3zqohh5bz49/battle",
+   "shot": "ipad-mini-landscape/030-mission-hero-battle.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/turn",
+   "landed": "#/mission/3zqohh5bz49/turn",
+   "shot": "ipad-mini-landscape/031-mission-hero-turn.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/again",
+   "landed": "#/mission/3zqohh5bz49/again",
+   "shot": "ipad-mini-landscape/032-mission-hero-again.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/screen",
+   "landed": "#/mission/3zqohh5bz49/screen",
+   "shot": "ipad-mini-landscape/033-mission-hero-screen.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/homework",
+   "landed": "#/mission/3zqohh5bz49/homework",
+   "shot": "ipad-mini-landscape/034-mission-hero-homework.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/pancake",
+   "landed": "#/mission/3zqohh5bz49/pancake",
+   "shot": "ipad-mini-landscape/035-mission-hero-pancake.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/gameover",
+   "landed": "#/mission/3zqohh5bz49/gameover",
+   "shot": "ipad-mini-landscape/036-mission-hero-gameover.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/leftout",
+   "landed": "#/mission/3zqohh5bz49/leftout",
+   "shot": "ipad-mini-landscape/037-mission-hero-leftout.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/3zqohh5bz49/keepgoing",
+   "landed": "#/mission/3zqohh5bz49/keepgoing",
+   "shot": "ipad-mini-landscape/038-mission-hero-keepgoing.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "practice/3zqohh5bz49",
+   "landed": "#/practice/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/039-practice-hero.jpg",
+   "issues": [],
+   "scope": "game-overlay",
+   "errors": []
+  },
+  {
+   "route": "wall",
+   "landed": "#/wall",
+   "shot": "ipad-mini-landscape/040-wall.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rewards/3zqohh5bz49",
+   "landed": "#/rewards/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/041-rewards-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rest/3zqohh5bz49",
+   "landed": "#/rest/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/042-rest-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/3zqohh5bz49",
+   "landed": "#/arcade/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/043-arcade-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/d3g5f4cbz49",
+   "landed": "#/arcade/d3g5f4cbz49",
+   "shot": "ipad-mini-landscape/044-arcade-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "calibrate/%2Farcade%2F3zqohh5bz49",
+   "landed": "#/calibrate/%2Farcade%2F3zqohh5bz49",
+   "shot": "ipad-mini-landscape/045-calibrate-2Farcade-2Fhero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/3zqohh5bz49",
+   "landed": "#/train/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/046-train-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/3zqohh5bz49/new",
+   "landed": "#/train/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/047-train-hero-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "track/943v32jbz4b",
+   "landed": "#/track/943v32jbz4b",
+   "shot": "ipad-mini-landscape/048-track-943v32jbz4b.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "thennow/3zqohh5bz49",
+   "landed": "#/thennow/3zqohh5bz49",
+   "shot": "ipad-mini-landscape/049-thennow-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio",
+   "landed": "#/studio",
+   "shot": "ipad-mini-landscape/050-studio.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/edit/new",
+   "landed": "#/studio/edit/new",
+   "shot": "ipad-mini-landscape/051-studio-edit-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent",
+   "landed": "#/parent/log",
+   "shot": "ipad-mini-landscape/052-parent.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/log",
+   "landed": "#/parent/log",
+   "shot": "ipad-mini-landscape/053-parent-log.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/rewards",
+   "landed": "#/parent/rewards",
+   "shot": "ipad-mini-landscape/054-parent-rewards.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/history",
+   "landed": "#/parent/history",
+   "shot": "ipad-mini-landscape/055-parent-history.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/challenge",
+   "landed": "#/parent/challenge",
+   "shot": "ipad-mini-landscape/056-parent-challenge.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/training",
+   "landed": "#/parent/training",
+   "shot": "ipad-mini-landscape/057-parent-training.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/settings",
+   "landed": "#/parent/settings",
+   "shot": "ipad-mini-landscape/058-parent-settings.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/play/tpl-wizard",
+   "landed": "#/studio/play/tpl-wizard",
+   "shot": "ipad-mini-landscape/059-studio-play.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "route": "studio/edit/tpl-wizard",
+   "landed": "#/studio/edit/tpl-wizard",
+   "shot": "ipad-mini-landscape/060-studio-edit.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "games": [
+  {
+   "game": "beat",
+   "tier": "chill",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini-landscape/122-beat-chill-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini-landscape/123-beat-chill-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini-landscape/124-beat-chill-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/125-beat-chill-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "groove",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini-landscape/126-beat-groove-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini-landscape/127-beat-groove-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini-landscape/128-beat-groove-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/129-beat-groove-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "hype",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini-landscape/130-beat-hype-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini-landscape/131-beat-hype-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini-landscape/132-beat-hype-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/133-beat-hype-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "dash",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini-landscape/134-dash-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini-landscape/135-dash-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini-landscape/136-dash-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/137-dash-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 33,
+   "again": 1
+  },
+  {
+   "game": "spark",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini-landscape/138-spark-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini-landscape/139-spark-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini-landscape/140-spark-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/141-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "tapFail": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 18,
+   "again": 1
+  },
+  {
+   "game": "showdown",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini-landscape/142-showdown-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini-landscape/143-showdown-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini-landscape/144-showdown-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/145-showdown-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 4,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 17,
+   "again": 0
+  },
+  {
+   "game": "combo",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini-landscape/146-combo-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini-landscape/147-combo-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini-landscape/148-combo-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/149-combo-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "pause-card",
+   "steps": [
+    {
+     "at": "paused",
+     "shot": "ipad-mini-landscape/150-pause-card.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ]
+  }
+ ],
+ "onboarding": [
+  {
+   "step": 0,
+   "shot": "ipad-mini-landscape/001-onboarding-0.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 1,
+   "shot": "ipad-mini-landscape/002-onboarding-1.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 2,
+   "shot": "ipad-mini-landscape/003-onboarding-2.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 3,
+   "shot": "ipad-mini-landscape/004-onboarding-3.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 4,
+   "shot": "ipad-mini-landscape/005-onboarding-4.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 5,
+   "shot": "ipad-mini-landscape/006-onboarding-5.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 6,
+   "shot": "ipad-mini-landscape/007-onboarding-6.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 7,
+   "shot": "ipad-mini-landscape/008-onboarding-7.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "overlay pin-overlay",
+   "errors": []
+  },
+  {
+   "step": 8,
+   "shot": "ipad-mini-landscape/009-onboarding-8.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  }
+ ],
+ "clicks": [],
+ "errors": [],
+ "story": [
+  {
+   "finished": 0,
+   "open": [
+    false,
+    false,
+    false
+   ],
+   "lockLines": [
+    "Finish a Training Track to unlock",
+    "Finish 2 more Training Tracks to unlock",
+    "Finish 3 more Training Tracks to unlock"
+   ],
+   "shot": "ipad-mini-landscape/061-story-tracks-0.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "finished": 1,
+   "open": [
+    true,
+    false,
+    false
+   ],
+   "lockLines": [
+    "Finish one more Training Track to unlock",
+    "Finish 2 more Training Tracks to unlock"
+   ],
+   "shot": "ipad-mini-landscape/062-story-tracks-1.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "finished": 3,
+   "open": [
+    true,
+    true,
+    true
+   ],
+   "lockLines": [],
+   "shot": "ipad-mini-landscape/063-story-tracks-3.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "chapters": [
+  {
+   "chapter": 7,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "A new flyer goes up: the Spring Jam. Three rounds. Judges pick each one.",
+     "bubbles": [
+      "ARIA New season, new moves. Let's train!"
+     ],
+     "shot": "ipad-mini-landscape/064-ch7-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "Day 1. The new move: a Spin Freeze with a DOUBLE spin.",
+     "bubbles": [
+      "ARIA I can't do it.",
+      "GRANDMA Not yet. That's what practice is for."
+     ],
+     "shot": "ipad-mini-landscape/065-ch7-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Training montage! The same tricky bit, again and again.",
+     "bubbles": [
+      "MUM Again! A little slower.",
+      "ARIA Wobble… wobble… better!"
+     ],
+     "shot": "ipad-mini-landscape/066-ch7-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "The Spring Jam. Round 1.",
+     "bubbles": [
+      "MC SUNNY The judges say… Round 1 goes to The Neon Owls!"
+     ],
+     "shot": "ipad-mini-landscape/067-ch7-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Backstage. Everyone is quiet.",
+     "bubbles": [
+      "ARIA We practised SO much.",
+      "DAD And it showed. The judges pick the round. What we practise is up to us."
+     ],
+     "shot": "ipad-mini-landscape/068-ch7-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Aria is captain today.",
+     "bubbles": [
+      "ARIA Okay, crew. What do we want to practise before the final round?",
+      "JAYDEN The double spin landing!"
+     ],
+     "shot": "ipad-mini-landscape/069-ch7-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Final round. The double spin lands. Clean.",
+     "bubbles": [],
+     "shot": "ipad-mini-landscape/070-ch7-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "The judges put The Groove Squad third. The clean double spin? That came from practice.",
+     "bubbles": [
+      "KIKO Your double spin got SO much better since Round 1!",
+      "ARIA Practice made it better. Same time tomorrow, crew?"
+     ],
+     "shot": "ipad-mini-landscape/071-ch7-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/7",
+   "done": {
+    "text": "Chapter 7 complete! The next chapter is ready too! Back to the story",
+    "shot": "ipad-mini-landscape/072-ch7-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  },
+  {
+   "chapter": 8,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "The crew starts a brand-new routine for the Summer Jam.",
+     "bubbles": [
+      "JAYDEN Let's show the families at the park on Saturday!",
+      "ARIA No way. It's not ready yet."
+     ],
+     "shot": "ipad-mini-landscape/073-ch8-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "That night, Aria practises. And practises. And practises.",
+     "bubbles": [
+      "ARIA If it's not perfect, I'm not showing anyone."
+     ],
+     "shot": "ipad-mini-landscape/074-ch8-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Someone hears the music and pops in.",
+     "bubbles": [
+      "DAD Can I see what you've got so far?",
+      "ARIA Only when it's finished!"
+     ],
+     "shot": "ipad-mini-landscape/075-ch8-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "",
+     "bubbles": [
+      "DAD Here's a secret. A routine is never finished. You show it so it can get better.",
+      "ARIA Even the Neon Owls show theirs unfinished?"
+     ],
+     "shot": "ipad-mini-landscape/076-ch8-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Saturday at the park. Families on picnic blankets.",
+     "bubbles": [
+      "KIKO Ours isn't ready either! We'll go after you.",
+      "ARIA Okay. Here goes, crew."
+     ],
+     "shot": "ipad-mini-landscape/077-ch8-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Halfway through, Aria misses a step.",
+     "bubbles": [
+      "ARIA Stop and start again from the top? Or keep going?"
+     ],
+     "shot": "ipad-mini-landscape/078-ch8-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Aria keeps going. Back on the beat by the next count.",
+     "bubbles": [],
+     "shot": "ipad-mini-landscape/079-ch8-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "Nobody minded the missed step. Everyone clapped anyway.",
+     "bubbles": [
+      "KIKO That spin in the middle gave me an idea for ours!",
+      "ARIA It wasn't ready. I showed it anyway. Now I know what to practise next!"
+     ],
+     "shot": "ipad-mini-landscape/080-ch8-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/8",
+   "done": {
+    "text": "Chapter 8 complete! The next chapter is ready too! Back to the story",
+    "shot": "ipad-mini-landscape/081-ch8-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  },
+  {
+   "chapter": 9,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "After the Summer Jam, Pip runs over.",
+     "bubbles": [
+      "PIP Can you teach me the double spin? PLEASE?",
+      "ARIA Me? Teach someone?"
+     ],
+     "shot": "ipad-mini-landscape/082-ch9-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "Lesson 1. Pip tries the double spin and lands on the floor.",
+     "bubbles": [
+      "PIP I can't do it! I'm rubbish at this!"
+     ],
+     "shot": "ipad-mini-landscape/083-ch9-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Aria remembers Day 1 of Training Season.",
+     "bubbles": [
+      "ARIA I said that too. You're not rubbish. You just can't do it YET.",
+      "PIP Yet?"
+     ],
+     "shot": "ipad-mini-landscape/084-ch9-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "Aria breaks the move into little bits.",
+     "bubbles": [
+      "JAYDEN Step. Turn. Freeze. One bit at a time.",
+      "PIP Step… turn… wobble…"
+     ],
+     "shot": "ipad-mini-landscape/085-ch9-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Pip gets frustrated again. Everyone gets heated sometimes.",
+     "bubbles": [
+      "ARIA Want a minute? Breathe with me. In… two… three.",
+      "PIP Out… two… three. Okay. Again."
+     ],
+     "shot": "ipad-mini-landscape/086-ch9-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Pip comes back every day that week.",
+     "bubbles": [
+      "MUM You're a good teacher, Aria.",
+      "ARIA I had good teachers."
+     ],
+     "shot": "ipad-mini-landscape/087-ch9-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Open stage night. Pip's turn.",
+     "bubbles": [
+      "MC SUNNY Give it up for… PIP!"
+     ],
+     "shot": "ipad-mini-landscape/088-ch9-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "The double spin lands. A bit wobbly. All Pip's.",
+     "bubbles": [
+      "PIP I DID IT! What can I learn next?",
+      "ARIA Teaching it made me better at it too!"
+     ],
+     "shot": "ipad-mini-landscape/089-ch9-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/9",
+   "done": {
+    "text": "Chapter 9 complete! Practice changed what they could do. That’s the story so far! Back to the story",
+    "shot": "ipad-mini-landscape/090-ch9-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  }
+ ],
+ "missions": [
+  {
+   "mission": "snap",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [
+    "hot",
+    "repair",
+    "repair"
+   ],
+   "steps": [
+    {
+     "at": "choices",
+     "options": [
+      "minute: I need a minute.",
+      "hot: Kick the sneaker across the floor!",
+      "words: “Argh! My lace broke and I'm SO frustrated.”"
+     ],
+     "shot": "ipad-mini-landscape/091-m-snap-hot-choice1.jpg",
+     "issues": [
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        589,
+        348,
+        440,
+        75
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        589,
+        348,
+        440,
+        75
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-other.k-hot[data-act=choose]",
+       "text": "Kick the sneaker across the floor!",
+       "rect": [
+        587,
+        426,
+        444,
+        81
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-other.k-hot[data-act=choose]",
+       "text": "Kick the sneaker across the floor!",
+       "rect": [
+        587,
+        426,
+        444,
+        81
+       ],
+       "extra": "cut by main.screen.mission"
+      }
+     ],
+     "errors": []
+    },
+    {
+     "at": "choices",
+     "options": [
+      "minute: I need a minute.",
+      "repair: Rewind! “Sorry, Kiko. That wasn't cool. Can I try again?”"
+     ],
+     "shot": "ipad-mini-landscape/092-m-snap-hot-choice2.jpg",
+     "issues": [
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        589,
+        356,
+        441,
+        75
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        589,
+        356,
+        441,
+        75
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-repair.pop-in[data-act=choose]",
+       "text": "Rewind! “Sorry, Kiko. That wasn't cool. Can I try ",
+       "rect": [
+        588,
+        433,
+        443,
+        81
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-repair.pop-in[data-act=choose]",
+       "text": "Rewind! “Sorry, Kiko. That wasn't cool. Can I try ",
+       "rect": [
+        588,
+        433,
+        443,
+        81
+       ],
+       "extra": "cut by main.screen.mission"
+      }
+     ],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/093-m-snap-hot-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "phase": "results",
+   "kinds": [
+    "hot",
+    "repair",
+    "repair"
+   ],
+   "seconds": 11
+  },
+  {
+   "mission": "solo",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/094-m-solo-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "cap",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/095-m-cap-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "glitch",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/096-m-glitch-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "bumped",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/097-m-bumped-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "battle",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/098-m-battle-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "turn",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/099-m-turn-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "again",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/100-m-again-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "screen",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/101-m-screen-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "homework",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/102-m-homework-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "pancake",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/103-m-pancake-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "gameover",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/104-m-gameover-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "leftout",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/105-m-leftout-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "keepgoing",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/106-m-keepgoing-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "screen",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/107-m-screen-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "homework",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/108-m-homework-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "pancake",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/109-m-pancake-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "gameover",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/110-m-gameover-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "leftout",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/111-m-leftout-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "keepgoing",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/vvfcicpdfur",
+     "shot": "ipad-mini-landscape/112-m-keepgoing-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  }
+ ],
+ "sparks": [
+  {
+   "game": "spark",
+   "scenes": [
+    "The timer says screen time's over.",
+    "Jayden lost the card game again.",
+    "The wind blew away Dash's flyers.",
+    "Jayden's tower is taller than ever!",
+    "Nobody will pass Pip the ball.",
+    "Dad spilled cereal all over the floor.",
+    "You missed a step in the show.",
+    "Kiko's drawing ripped right in half."
+   ],
+   "steps": [
+    {
+     "at": "The timer says screen time's over.",
+     "shot": "ipad-mini-landscape/113-spark-1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Jayden lost the card game again.",
+     "shot": "ipad-mini-landscape/114-spark-2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "The wind blew away Dash's flyers.",
+     "shot": "ipad-mini-landscape/115-spark-3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Jayden's tower is taller than ever!",
+     "shot": "ipad-mini-landscape/116-spark-4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Nobody will pass Pip the ball.",
+     "shot": "ipad-mini-landscape/117-spark-5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Dad spilled cereal all over the floor.",
+     "shot": "ipad-mini-landscape/118-spark-6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "You missed a step in the show.",
+     "shot": "ipad-mini-landscape/119-spark-7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Kiko's drawing ripped right in half.",
+     "shot": "ipad-mini-landscape/120-spark-8.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini-landscape/121-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "phase": "ended"
+  }
+ ],
+ "seed": {
+  "ids": [
+   {
+    "id": "3zqohh5bz49",
+    "role": "hero",
+    "name": "Aria"
+   },
+   {
+    "id": "d3g5f4cbz49",
+    "role": "sib",
+    "name": "Jayden"
+   },
+   {
+    "id": "0z35e95bz49",
+    "role": "p1",
+    "name": "Dad"
+   },
+   {
+    "id": "17etqo9bz49",
+    "role": "p2",
+    "name": "Mum"
+   },
+   {
+    "id": "h0hw8irbz49",
+    "role": "gp",
+    "name": "Grandma"
+   }
+  ],
+  "track": "943v32jbz4b",
+  "missions": 14,
+  "chapters": 9
+ },
+ "gameList": [
+  {
+   "id": "beat",
+   "kind": "arcade",
+   "tiers": [
+    "chill",
+    "groove",
+    "hype"
+   ]
+  },
+  {
+   "id": "dash",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "spark",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "showdown",
+   "kind": "showdown",
+   "tiers": []
+  },
+  {
+   "id": "combo",
+   "kind": "coop",
+   "tiers": []
+  }
+ ]
+}

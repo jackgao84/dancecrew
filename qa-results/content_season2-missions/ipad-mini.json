@@ -1,0 +1,3058 @@
+{
+ "device": "iPad Mini",
+ "viewport": {
+  "width": 768,
+  "height": 1024
+ },
+ "engine": "webkit",
+ "pages": [
+  {
+   "route": "home",
+   "landed": "#/home",
+   "shot": "ipad-mini/010-home.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/r486pxzbdg6",
+   "landed": "#/player/r486pxzbdg6",
+   "shot": "ipad-mini/011-player-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "player/2suux6ebdg6",
+   "landed": "#/player/2suux6ebdg6",
+   "shot": "ipad-mini/012-player-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "closet/r486pxzbdg6",
+   "landed": "#/closet/r486pxzbdg6",
+   "shot": "ipad-mini/013-closet-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "moves/r486pxzbdg6",
+   "landed": "#/moves/r486pxzbdg6",
+   "shot": "ipad-mini/014-moves-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "story",
+   "landed": "#/story",
+   "shot": "ipad-mini/015-story.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/1",
+   "landed": "#/chapter/1",
+   "shot": "ipad-mini/016-chapter-1.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/2",
+   "landed": "#/chapter/2",
+   "shot": "ipad-mini/017-chapter-2.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/3",
+   "landed": "#/chapter/3",
+   "shot": "ipad-mini/018-chapter-3.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/4",
+   "landed": "#/chapter/4",
+   "shot": "ipad-mini/019-chapter-4.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/5",
+   "landed": "#/story",
+   "shot": "ipad-mini/020-chapter-5.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/6",
+   "landed": "#/story",
+   "shot": "ipad-mini/021-chapter-6.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/7",
+   "landed": "#/story",
+   "shot": "ipad-mini/022-chapter-7.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/8",
+   "landed": "#/story",
+   "shot": "ipad-mini/023-chapter-8.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "chapter/9",
+   "landed": "#/story",
+   "shot": "ipad-mini/024-chapter-9.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/snap",
+   "landed": "#/mission/r486pxzbdg6/snap",
+   "shot": "ipad-mini/025-mission-hero-snap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/solo",
+   "landed": "#/mission/r486pxzbdg6/solo",
+   "shot": "ipad-mini/026-mission-hero-solo.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/cap",
+   "landed": "#/mission/r486pxzbdg6/cap",
+   "shot": "ipad-mini/027-mission-hero-cap.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/glitch",
+   "landed": "#/mission/r486pxzbdg6/glitch",
+   "shot": "ipad-mini/028-mission-hero-glitch.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/bumped",
+   "landed": "#/mission/r486pxzbdg6/bumped",
+   "shot": "ipad-mini/029-mission-hero-bumped.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/battle",
+   "landed": "#/mission/r486pxzbdg6/battle",
+   "shot": "ipad-mini/030-mission-hero-battle.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/turn",
+   "landed": "#/mission/r486pxzbdg6/turn",
+   "shot": "ipad-mini/031-mission-hero-turn.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/again",
+   "landed": "#/mission/r486pxzbdg6/again",
+   "shot": "ipad-mini/032-mission-hero-again.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/screen",
+   "landed": "#/mission/r486pxzbdg6/screen",
+   "shot": "ipad-mini/033-mission-hero-screen.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/homework",
+   "landed": "#/mission/r486pxzbdg6/homework",
+   "shot": "ipad-mini/034-mission-hero-homework.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/pancake",
+   "landed": "#/mission/r486pxzbdg6/pancake",
+   "shot": "ipad-mini/035-mission-hero-pancake.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/gameover",
+   "landed": "#/mission/r486pxzbdg6/gameover",
+   "shot": "ipad-mini/036-mission-hero-gameover.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/leftout",
+   "landed": "#/mission/r486pxzbdg6/leftout",
+   "shot": "ipad-mini/037-mission-hero-leftout.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "mission/r486pxzbdg6/keepgoing",
+   "landed": "#/mission/r486pxzbdg6/keepgoing",
+   "shot": "ipad-mini/038-mission-hero-keepgoing.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "practice/r486pxzbdg6",
+   "landed": "#/practice/r486pxzbdg6",
+   "shot": "ipad-mini/039-practice-hero.jpg",
+   "issues": [],
+   "scope": "game-overlay",
+   "errors": []
+  },
+  {
+   "route": "wall",
+   "landed": "#/wall",
+   "shot": "ipad-mini/040-wall.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rewards/r486pxzbdg6",
+   "landed": "#/rewards/r486pxzbdg6",
+   "shot": "ipad-mini/041-rewards-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "rest/r486pxzbdg6",
+   "landed": "#/rest/r486pxzbdg6",
+   "shot": "ipad-mini/042-rest-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/r486pxzbdg6",
+   "landed": "#/arcade/r486pxzbdg6",
+   "shot": "ipad-mini/043-arcade-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "arcade/2suux6ebdg6",
+   "landed": "#/arcade/2suux6ebdg6",
+   "shot": "ipad-mini/044-arcade-sib.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "calibrate/%2Farcade%2Fr486pxzbdg6",
+   "landed": "#/calibrate/%2Farcade%2Fr486pxzbdg6",
+   "shot": "ipad-mini/045-calibrate-2Farcade-2Fhero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/r486pxzbdg6",
+   "landed": "#/train/r486pxzbdg6",
+   "shot": "ipad-mini/046-train-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "train/r486pxzbdg6/new",
+   "landed": "#/train/r486pxzbdg6",
+   "shot": "ipad-mini/047-train-hero-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "track/aau4zy1bdg9",
+   "landed": "#/track/aau4zy1bdg9",
+   "shot": "ipad-mini/048-track-aau4zy1bdg9.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "thennow/r486pxzbdg6",
+   "landed": "#/thennow/r486pxzbdg6",
+   "shot": "ipad-mini/049-thennow-hero.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio",
+   "landed": "#/studio",
+   "shot": "ipad-mini/050-studio.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/edit/new",
+   "landed": "#/studio/edit/new",
+   "shot": "ipad-mini/051-studio-edit-new.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent",
+   "landed": "#/parent/log",
+   "shot": "ipad-mini/052-parent.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/log",
+   "landed": "#/parent/log",
+   "shot": "ipad-mini/053-parent-log.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/rewards",
+   "landed": "#/parent/rewards",
+   "shot": "ipad-mini/054-parent-rewards.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/history",
+   "landed": "#/parent/history",
+   "shot": "ipad-mini/055-parent-history.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/challenge",
+   "landed": "#/parent/challenge",
+   "shot": "ipad-mini/056-parent-challenge.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/training",
+   "landed": "#/parent/training",
+   "shot": "ipad-mini/057-parent-training.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "parent/settings",
+   "landed": "#/parent/settings",
+   "shot": "ipad-mini/058-parent-settings.jpg",
+   "issues": [],
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "route": "studio/play/tpl-wizard",
+   "landed": "#/studio/play/tpl-wizard",
+   "shot": "ipad-mini/059-studio-play.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "route": "studio/edit/tpl-wizard",
+   "landed": "#/studio/edit/tpl-wizard",
+   "shot": "ipad-mini/060-studio-edit.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "games": [
+  {
+   "game": "beat",
+   "tier": "chill",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini/122-beat-chill-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini/123-beat-chill-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini/124-beat-chill-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/125-beat-chill-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "groove",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini/126-beat-groove-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini/127-beat-groove-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini/128-beat-groove-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/129-beat-groove-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 24,
+   "again": 1
+  },
+  {
+   "game": "beat",
+   "tier": "hype",
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini/130-beat-hype-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini/131-beat-hype-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini/132-beat-hype-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/133-beat-hype-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 23,
+   "again": 1
+  },
+  {
+   "game": "dash",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini/134-dash-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini/135-dash-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini/136-dash-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/137-dash-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 32,
+   "again": 1
+  },
+  {
+   "game": "spark",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini/138-spark-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini/139-spark-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini/140-spark-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/141-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 1,
+   "tapFail": 1,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 20,
+   "again": 1
+  },
+  {
+   "game": "showdown",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini/142-showdown-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini/143-showdown-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini/144-showdown-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/145-showdown-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 4,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 19,
+   "again": 0
+  },
+  {
+   "game": "combo",
+   "tier": null,
+   "steps": [
+    {
+     "at": "intro",
+     "shot": "ipad-mini/146-combo-intro.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "playing",
+     "shot": "ipad-mini/147-combo-play.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "mid",
+     "shot": "ipad-mini/148-combo-mid.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/149-combo-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "controls": 0,
+   "autoplay": true,
+   "phase": "ended",
+   "seconds": 25,
+   "again": 1
+  },
+  {
+   "game": "pause-card",
+   "steps": [
+    {
+     "at": "paused",
+     "shot": "ipad-mini/150-pause-card.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ]
+  }
+ ],
+ "onboarding": [
+  {
+   "step": 0,
+   "shot": "ipad-mini/001-onboarding-0.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 1,
+   "shot": "ipad-mini/002-onboarding-1.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 2,
+   "shot": "ipad-mini/003-onboarding-2.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 3,
+   "shot": "ipad-mini/004-onboarding-3.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 4,
+   "shot": "ipad-mini/005-onboarding-4.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 5,
+   "shot": "ipad-mini/006-onboarding-5.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 6,
+   "shot": "ipad-mini/007-onboarding-6.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  },
+  {
+   "step": 7,
+   "shot": "ipad-mini/008-onboarding-7.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "overlay pin-overlay",
+   "errors": []
+  },
+  {
+   "step": 8,
+   "shot": "ipad-mini/009-onboarding-8.jpg",
+   "issues": [],
+   "title": "Dance Crew",
+   "hash": "",
+   "scope": "page",
+   "errors": []
+  }
+ ],
+ "clicks": [
+  {
+   "route": "player/v3bceink5fr",
+   "label": "arcade Arcade 10 tickets (+6 coming) · free war",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "player/v3bceink5fr",
+   "label": "arcade Arcade 10 tickets (+6 coming) · free war",
+   "landed": "#/player/v3bceink5fr",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.big-link.panel.orange-l[data-act=arcade]",
+     "text": "Arcade 10 tickets (+6 coming) · free warm-up! PLAY",
+     "rect": [
+      343,
+      880,
+      409,
+      120
+     ],
+     "extra": "under button.btn.small"
+    }
+   ],
+   "shot": "ipad-mini/151-click-player-hero-10.jpg"
+  },
+  {
+   "route": "moves/v3bceink5fr",
+   "label": "beat Play a beat",
+   "landed": "#/moves/v3bceink5fr",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.move-card.sky.on[data-act=pick]",
+     "text": "Glide Slide Beat Battle",
+     "rect": [
+      328,
+      822,
+      205,
+      238
+     ],
+     "extra": "under button.btn.small"
+    }
+   ],
+   "shot": "ipad-mini/152-click-moves-hero-1.jpg"
+  },
+  {
+   "route": "moves/v3bceink5fr",
+   "label": "battle In Beat Battle",
+   "landed": "#/moves/v3bceink5fr",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.move-card.sky.on[data-act=pick]",
+     "text": "Glide Slide Beat Battle",
+     "rect": [
+      328,
+      822,
+      205,
+      238
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-mini/153-click-moves-hero-2.jpg"
+  },
+  {
+   "route": "moves/v3bceink5fr",
+   "label": "pick Bounce Step",
+   "landed": "#/moves/v3bceink5fr",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.move-card.sky[data-act=pick]",
+     "text": "Glide Slide Beat Battle",
+     "rect": [
+      328,
+      822,
+      205,
+      238
+     ],
+     "extra": "under span.msg"
+    }
+   ],
+   "shot": "ipad-mini/154-click-moves-hero-3.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log First ask Did it the first time they wer",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white[data-act=exit]",
+     "text": "Lock & exit",
+     "rect": [
+      599,
+      20,
+      153,
+      48
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Log",
+     "rect": [
+      18,
+      98,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Training",
+     "rect": [
+      122,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Rewards",
+     "rect": [
+      226,
+      96,
+      99,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      333,
+      96,
+      110,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      451,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      555,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      659,
+      96,
+      97,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Aria 6 pts today",
+     "rect": [
+      16,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Jayden 1 pts today",
+     "rect": [
+      165,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Dad 0 pts today",
+     "rect": [
+      314,
+      239,
+      139,
+      136
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Mum 0 pts today",
+     "rect": [
+      464,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who.on[data-act=who]",
+     "text": "Grandma 1 pts today",
+     "rect": [
+      613,
+      242,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      16,
+      421,
+      736,
+      56
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      16,
+      545,
+      736,
+      56
+     ],
+     "extra": "under svg.av.mv-bounce"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      16,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      392,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      16,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      392,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      16,
+      899,
+      360,
+      123
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      475,
+      950,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate."
+    }
+   ],
+   "shot": "ipad-mini/155-click-parent-log-13.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Used my words Said how they felt instead",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white[data-act=exit]",
+     "text": "Lock & exit",
+     "rect": [
+      599,
+      20,
+      153,
+      48
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Log",
+     "rect": [
+      18,
+      98,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Training",
+     "rect": [
+      122,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Rewards",
+     "rect": [
+      226,
+      96,
+      99,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      333,
+      96,
+      110,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      451,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      555,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      659,
+      96,
+      97,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Aria 6 pts today",
+     "rect": [
+      16,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Jayden 1 pts today",
+     "rect": [
+      165,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Dad 0 pts today",
+     "rect": [
+      314,
+      239,
+      139,
+      136
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Mum 0 pts today",
+     "rect": [
+      464,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who.on[data-act=who]",
+     "text": "Grandma 2 pts today",
+     "rect": [
+      613,
+      242,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      16,
+      421,
+      736,
+      56
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      16,
+      545,
+      736,
+      56
+     ],
+     "extra": "under svg.av.mv-bounce"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      16,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      392,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      16,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      392,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      16,
+      899,
+      360,
+      123
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      475,
+      950,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate."
+    }
+   ],
+   "shot": "ipad-mini/156-click-parent-log-14.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Kind move Helped, shared or cheered some",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white[data-act=exit]",
+     "text": "Lock & exit",
+     "rect": [
+      599,
+      20,
+      153,
+      48
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Log",
+     "rect": [
+      18,
+      98,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Training",
+     "rect": [
+      122,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Rewards",
+     "rect": [
+      226,
+      96,
+      99,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      333,
+      96,
+      110,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      451,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      555,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      659,
+      96,
+      97,
+      74
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Aria 6 pts today",
+     "rect": [
+      16,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Jayden 1 pts today",
+     "rect": [
+      165,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Dad 0 pts today",
+     "rect": [
+      314,
+      239,
+      139,
+      136
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Mum 0 pts today",
+     "rect": [
+      464,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who.on[data-act=who]",
+     "text": "Grandma 3 pts today",
+     "rect": [
+      613,
+      242,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      16,
+      421,
+      736,
+      56
+     ],
+     "extra": "under circle"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      16,
+      545,
+      736,
+      56
+     ],
+     "extra": "under svg.av.mv-bounce"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      16,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      392,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      16,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      392,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      16,
+      899,
+      360,
+      123
+     ],
+     "extra": "under div.celebrate."
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      475,
+      950,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate."
+    }
+   ],
+   "shot": "ipad-mini/157-click-parent-log-15.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log Had a go first Tried it themselves befor",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "parent/log",
+   "label": "log Had a go first Tried it themselves befor",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white[data-act=exit]",
+     "text": "Lock & exit",
+     "rect": [
+      599,
+      20,
+      153,
+      48
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Log",
+     "rect": [
+      18,
+      98,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Training",
+     "rect": [
+      122,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Rewards",
+     "rect": [
+      226,
+      96,
+      99,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      333,
+      96,
+      110,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      451,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      555,
+      96,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      659,
+      96,
+      97,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Aria 6 pts today",
+     "rect": [
+      16,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Jayden 1 pts today",
+     "rect": [
+      165,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.cel-who"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Dad 0 pts today",
+     "rect": [
+      314,
+      239,
+      139,
+      136
+     ],
+     "extra": "under div.cel-who"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Mum 0 pts today",
+     "rect": [
+      464,
+      239,
+      139,
+      136
+     ],
+     "extra": "under span.tag.lv-tag"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who.on[data-act=who]",
+     "text": "Grandma 3 pts today",
+     "rect": [
+      613,
+      242,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      16,
+      421,
+      736,
+      56
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      16,
+      545,
+      736,
+      56
+     ],
+     "extra": "under rect"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      16,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      392,
+      659,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      16,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      392,
+      779,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      16,
+      899,
+      360,
+      123
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      475,
+      950,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate.levelup"
+    }
+   ],
+   "shot": "ipad-mini/158-click-parent-log-16.jpg"
+  },
+  {
+   "route": "parent/log",
+   "label": "log REWIND Owned a mistake and replayed it t",
+   "fail": "locator.click: Timeout 2000ms exceeded."
+  },
+  {
+   "route": "parent/log",
+   "label": "log REWIND Owned a mistake and replayed it t",
+   "landed": "#/parent/log",
+   "errors": [],
+   "issues": [
+    {
+     "kind": "control-covered",
+     "el": "button.ptab.on[data-act=tab]",
+     "text": "Log",
+     "rect": [
+      18,
+      -33,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Training",
+     "rect": [
+      122,
+      -35,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Rewards",
+     "rect": [
+      226,
+      -35,
+      99,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Challenge",
+     "rect": [
+      333,
+      -35,
+      110,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Crew",
+     "rect": [
+      451,
+      -35,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "History",
+     "rect": [
+      555,
+      -35,
+      96,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.ptab[data-act=tab]",
+     "text": "Settings",
+     "rect": [
+      659,
+      -35,
+      97,
+      74
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Aria 6 pts today",
+     "rect": [
+      16,
+      108,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Jayden 1 pts today",
+     "rect": [
+      165,
+      108,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Dad 0 pts today",
+     "rect": [
+      314,
+      108,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who[data-act=who]",
+     "text": "Mum 0 pts today",
+     "rect": [
+      464,
+      108,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.who.on[data-act=who]",
+     "text": "Grandma 3 pts today",
+     "rect": [
+      613,
+      111,
+      139,
+      136
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.note-in",
+     "text": "",
+     "rect": [
+      16,
+      290,
+      736,
+      56
+     ],
+     "extra": "under div.cel-who"
+    },
+    {
+     "kind": "control-covered",
+     "el": "input.field.practice-in",
+     "text": "",
+     "rect": [
+      16,
+      414,
+      736,
+      56
+     ],
+     "extra": "under path"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.sky[data-act=log]",
+     "text": "First ask Did it the first time they were asked",
+     "rect": [
+      16,
+      528,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.mint[data-act=log]",
+     "text": "Used my words Said how they felt instead of blowin",
+     "rect": [
+      392,
+      528,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.pink[data-act=log]",
+     "text": "Kind move Helped, shared or cheered someone on",
+     "rect": [
+      16,
+      648,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.orange[data-act=log]",
+     "text": "Had a go first Tried it themselves before asking f",
+     "rect": [
+      392,
+      648,
+      360,
+      104
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.type-btn.grape[data-act=log]",
+     "text": "REWIND Owned a mistake and replayed it the right w",
+     "rect": [
+      16,
+      768,
+      360,
+      123
+     ],
+     "extra": "under div.celebrate.levelup"
+    },
+    {
+     "kind": "control-covered",
+     "el": "button.btn.small.white",
+     "text": "Undo",
+     "rect": [
+      475,
+      950,
+      89,
+      44
+     ],
+     "extra": "under div.celebrate.levelup"
+    }
+   ],
+   "shot": "ipad-mini/159-click-parent-log-17.jpg"
+  }
+ ],
+ "errors": [],
+ "story": [
+  {
+   "finished": 0,
+   "open": [
+    false,
+    false,
+    false
+   ],
+   "lockLines": [
+    "Finish a Training Track to unlock",
+    "Finish 2 more Training Tracks to unlock",
+    "Finish 3 more Training Tracks to unlock"
+   ],
+   "shot": "ipad-mini/061-story-tracks-0.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "finished": 1,
+   "open": [
+    true,
+    false,
+    false
+   ],
+   "lockLines": [
+    "Finish one more Training Track to unlock",
+    "Finish 2 more Training Tracks to unlock"
+   ],
+   "shot": "ipad-mini/062-story-tracks-1.jpg",
+   "issues": [],
+   "errors": []
+  },
+  {
+   "finished": 3,
+   "open": [
+    true,
+    true,
+    true
+   ],
+   "lockLines": [],
+   "shot": "ipad-mini/063-story-tracks-3.jpg",
+   "issues": [],
+   "errors": []
+  }
+ ],
+ "chapters": [
+  {
+   "chapter": 7,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "A new flyer goes up: the Spring Jam. Three rounds. Judges pick each one.",
+     "bubbles": [
+      "ARIA New season, new moves. Let's train!"
+     ],
+     "shot": "ipad-mini/064-ch7-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "Day 1. The new move: a Spin Freeze with a DOUBLE spin.",
+     "bubbles": [
+      "ARIA I can't do it.",
+      "GRANDMA Not yet. That's what practice is for."
+     ],
+     "shot": "ipad-mini/065-ch7-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Training montage! The same tricky bit, again and again.",
+     "bubbles": [
+      "MUM Again! A little slower.",
+      "ARIA Wobble… wobble… better!"
+     ],
+     "shot": "ipad-mini/066-ch7-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "The Spring Jam. Round 1.",
+     "bubbles": [
+      "MC SUNNY The judges say… Round 1 goes to The Neon Owls!"
+     ],
+     "shot": "ipad-mini/067-ch7-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Backstage. Everyone is quiet.",
+     "bubbles": [
+      "ARIA We practised SO much.",
+      "DAD And it showed. The judges pick the round. What we practise is up to us."
+     ],
+     "shot": "ipad-mini/068-ch7-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Aria is captain today.",
+     "bubbles": [
+      "ARIA Okay, crew. What do we want to practise before the final round?",
+      "JAYDEN The double spin landing!"
+     ],
+     "shot": "ipad-mini/069-ch7-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Final round. The double spin lands. Clean.",
+     "bubbles": [],
+     "shot": "ipad-mini/070-ch7-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "The judges put The Groove Squad third. The clean double spin? That came from practice.",
+     "bubbles": [
+      "KIKO Your double spin got SO much better since Round 1!",
+      "ARIA Practice made it better. Same time tomorrow, crew?"
+     ],
+     "shot": "ipad-mini/071-ch7-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/7",
+   "done": {
+    "text": "Chapter 7 complete! The next chapter is ready too! Back to the story",
+    "shot": "ipad-mini/072-ch7-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  },
+  {
+   "chapter": 8,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "The crew starts a brand-new routine for the Summer Jam.",
+     "bubbles": [
+      "JAYDEN Let's show the families at the park on Saturday!",
+      "ARIA No way. It's not ready yet."
+     ],
+     "shot": "ipad-mini/073-ch8-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "That night, Aria practises. And practises. And practises.",
+     "bubbles": [
+      "ARIA If it's not perfect, I'm not showing anyone."
+     ],
+     "shot": "ipad-mini/074-ch8-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Someone hears the music and pops in.",
+     "bubbles": [
+      "DAD Can I see what you've got so far?",
+      "ARIA Only when it's finished!"
+     ],
+     "shot": "ipad-mini/075-ch8-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "",
+     "bubbles": [
+      "DAD Here's a secret. A routine is never finished. You show it so it can get better.",
+      "ARIA Even the Neon Owls show theirs unfinished?"
+     ],
+     "shot": "ipad-mini/076-ch8-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Saturday at the park. Families on picnic blankets.",
+     "bubbles": [
+      "KIKO Ours isn't ready either! We'll go after you.",
+      "ARIA Okay. Here goes, crew."
+     ],
+     "shot": "ipad-mini/077-ch8-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Halfway through, Aria misses a step.",
+     "bubbles": [
+      "ARIA Stop and start again from the top? Or keep going?"
+     ],
+     "shot": "ipad-mini/078-ch8-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Aria keeps going. Back on the beat by the next count.",
+     "bubbles": [],
+     "shot": "ipad-mini/079-ch8-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "Nobody minded the missed step. Everyone clapped anyway.",
+     "bubbles": [
+      "KIKO That spin in the middle gave me an idea for ours!",
+      "ARIA It wasn't ready. I showed it anyway. Now I know what to practise next!"
+     ],
+     "shot": "ipad-mini/080-ch8-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/8",
+   "done": {
+    "text": "Chapter 8 complete! The next chapter is ready too! Back to the story",
+    "shot": "ipad-mini/081-ch8-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  },
+  {
+   "chapter": 9,
+   "panels": [
+    {
+     "panel": 1,
+     "caption": "After the Summer Jam, Pip runs over.",
+     "bubbles": [
+      "PIP Can you teach me the double spin? PLEASE?",
+      "ARIA Me? Teach someone?"
+     ],
+     "shot": "ipad-mini/082-ch9-p1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 2,
+     "caption": "Lesson 1. Pip tries the double spin and lands on the floor.",
+     "bubbles": [
+      "PIP I can't do it! I'm rubbish at this!"
+     ],
+     "shot": "ipad-mini/083-ch9-p2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 3,
+     "caption": "Aria remembers Day 1 of Training Season.",
+     "bubbles": [
+      "ARIA I said that too. You're not rubbish. You just can't do it YET.",
+      "PIP Yet?"
+     ],
+     "shot": "ipad-mini/084-ch9-p3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 4,
+     "caption": "Aria breaks the move into little bits.",
+     "bubbles": [
+      "JAYDEN Step. Turn. Freeze. One bit at a time.",
+      "PIP Step… turn… wobble…"
+     ],
+     "shot": "ipad-mini/085-ch9-p4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 5,
+     "caption": "Pip gets frustrated again. Everyone gets heated sometimes.",
+     "bubbles": [
+      "ARIA Want a minute? Breathe with me. In… two… three.",
+      "PIP Out… two… three. Okay. Again."
+     ],
+     "shot": "ipad-mini/086-ch9-p5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 6,
+     "caption": "Pip comes back every day that week.",
+     "bubbles": [
+      "MUM You're a good teacher, Aria.",
+      "ARIA I had good teachers."
+     ],
+     "shot": "ipad-mini/087-ch9-p6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 7,
+     "caption": "Open stage night. Pip's turn.",
+     "bubbles": [
+      "MC SUNNY Give it up for… PIP!"
+     ],
+     "shot": "ipad-mini/088-ch9-p7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "panel": 8,
+     "caption": "The double spin lands. A bit wobbly. All Pip's.",
+     "bubbles": [
+      "PIP I DID IT! What can I learn next?",
+      "ARIA Teaching it made me better at it too!"
+     ],
+     "shot": "ipad-mini/089-ch9-p8.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "landed": "#/chapter/9",
+   "done": {
+    "text": "Chapter 9 complete! Practice changed what they could do. That’s the story so far! Back to the story",
+    "shot": "ipad-mini/090-ch9-done.jpg",
+    "issues": [],
+    "errors": []
+   }
+  }
+ ],
+ "missions": [
+  {
+   "mission": "snap",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [
+    "hot",
+    "repair",
+    "repair"
+   ],
+   "steps": [
+    {
+     "at": "choices",
+     "options": [
+      "minute: I need a minute.",
+      "hot: Kick the sneaker across the floor!",
+      "words: “Argh! My lace broke and I'm SO frustrated.”"
+     ],
+     "shot": "ipad-mini/091-m-snap-hot-choice1.jpg",
+     "issues": [
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -13,
+        626,
+        793,
+        78
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -13,
+        626,
+        793,
+        78
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-other.k-hot[data-act=choose]",
+       "text": "Kick the sneaker across the floor!",
+       "rect": [
+        -29,
+        706,
+        826,
+        81
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-other.k-hot[data-act=choose]",
+       "text": "Kick the sneaker across the floor!",
+       "rect": [
+        -29,
+        706,
+        826,
+        81
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "text-off-screen",
+       "el": "span.choice-text",
+       "text": "Kick the sneaker across the floor!",
+       "rect": [
+        50,
+        732,
+        725,
+        30
+       ],
+       "extra": ""
+      }
+     ],
+     "errors": []
+    },
+    {
+     "at": "choices",
+     "options": [
+      "repair: Rewind! “Sorry, Kiko. That wasn't cool. Can I try again?”",
+      "minute: I need a minute."
+     ],
+     "shot": "ipad-mini/092-m-snap-hot-choice2.jpg",
+     "issues": [
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-repair.pop-in[data-act=choose]",
+       "text": "Rewind! “Sorry, Kiko. That wasn't cool. Can I try ",
+       "rect": [
+        -8,
+        627,
+        784,
+        77
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-repair.pop-in[data-act=choose]",
+       "text": "Rewind! “Sorry, Kiko. That wasn't cool. Can I try ",
+       "rect": [
+        -8,
+        627,
+        784,
+        77
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "control-off-screen-sideways",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -26,
+        707,
+        821,
+        80
+       ],
+       "extra": ""
+      },
+      {
+       "kind": "control-clipped",
+       "el": "button.choice.k-minute.pop-in[data-act=choose]",
+       "text": "I need a minute.",
+       "rect": [
+        -26,
+        707,
+        821,
+        80
+       ],
+       "extra": "cut by main.screen.mission"
+      },
+      {
+       "kind": "text-off-screen",
+       "el": "span.choice-text",
+       "text": "I need a minute.",
+       "rect": [
+        52,
+        732,
+        720,
+        30
+       ],
+       "extra": ""
+      }
+     ],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/093-m-snap-hot-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "phase": "results",
+   "kinds": [
+    "hot",
+    "repair",
+    "repair"
+   ],
+   "seconds": 12
+  },
+  {
+   "mission": "solo",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/094-m-solo-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "cap",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/095-m-cap-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "glitch",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/096-m-glitch-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "bumped",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/097-m-bumped-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "battle",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/098-m-battle-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "turn",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/099-m-turn-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "again",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/100-m-again-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "screen",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/101-m-screen-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "homework",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/102-m-homework-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "pancake",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/103-m-pancake-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "gameover",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/104-m-gameover-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "leftout",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/105-m-leftout-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "keepgoing",
+   "prefs": "hot>repair>calm>words>minute",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/106-m-keepgoing-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "screen",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/107-m-screen-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "homework",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/108-m-homework-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "pancake",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/109-m-pancake-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "gameover",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/110-m-gameover-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "leftout",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/111-m-leftout-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  },
+  {
+   "mission": "keepgoing",
+   "prefs": "minute>words>calm>repair",
+   "path": [],
+   "steps": [
+    {
+     "at": "no start",
+     "landed": "#/player/objtpt6cvva",
+     "shot": "ipad-mini/112-m-keepgoing-nostart.jpg",
+     "errors": []
+    }
+   ],
+   "blocked": true
+  }
+ ],
+ "sparks": [
+  {
+   "game": "spark",
+   "scenes": [
+    "The timer says screen time's over.",
+    "Jayden lost the card game again.",
+    "The wind blew away Dash's flyers.",
+    "Jayden's tower is taller than ever!",
+    "Nobody will pass Pip the ball.",
+    "Dad spilled cereal all over the floor.",
+    "You missed a step in the show.",
+    "Kiko's drawing ripped right in half."
+   ],
+   "steps": [
+    {
+     "at": "The timer says screen time's over.",
+     "shot": "ipad-mini/113-spark-1.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Jayden lost the card game again.",
+     "shot": "ipad-mini/114-spark-2.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "The wind blew away Dash's flyers.",
+     "shot": "ipad-mini/115-spark-3.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Jayden's tower is taller than ever!",
+     "shot": "ipad-mini/116-spark-4.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Nobody will pass Pip the ball.",
+     "shot": "ipad-mini/117-spark-5.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Dad spilled cereal all over the floor.",
+     "shot": "ipad-mini/118-spark-6.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "You missed a step in the show.",
+     "shot": "ipad-mini/119-spark-7.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "Kiko's drawing ripped right in half.",
+     "shot": "ipad-mini/120-spark-8.jpg",
+     "issues": [],
+     "errors": []
+    },
+    {
+     "at": "end",
+     "shot": "ipad-mini/121-spark-end.jpg",
+     "issues": [],
+     "errors": []
+    }
+   ],
+   "phase": "ended"
+  }
+ ],
+ "seed": {
+  "ids": [
+   {
+    "id": "r486pxzbdg6",
+    "role": "hero",
+    "name": "Aria"
+   },
+   {
+    "id": "2suux6ebdg6",
+    "role": "sib",
+    "name": "Jayden"
+   },
+   {
+    "id": "aw1uh1fbdg6",
+    "role": "p1",
+    "name": "Dad"
+   },
+   {
+    "id": "i3qy2gubdg6",
+    "role": "p2",
+    "name": "Mum"
+   },
+   {
+    "id": "6u2y88lbdg6",
+    "role": "gp",
+    "name": "Grandma"
+   }
+  ],
+  "track": "aau4zy1bdg9",
+  "missions": 14,
+  "chapters": 9
+ },
+ "gameList": [
+  {
+   "id": "beat",
+   "kind": "arcade",
+   "tiers": [
+    "chill",
+    "groove",
+    "hype"
+   ]
+  },
+  {
+   "id": "dash",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "spark",
+   "kind": "arcade",
+   "tiers": []
+  },
+  {
+   "id": "showdown",
+   "kind": "showdown",
+   "tiers": []
+  },
+  {
+   "id": "combo",
+   "kind": "coop",
+   "tiers": []
+  }
+ ]
+}
