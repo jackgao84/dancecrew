@@ -19,7 +19,10 @@ export default function story(root) {
       const open = isOpen(n);
       const seen = s.storySeen.includes(n);
       const need = (R.CHAPTER_POT[i] ?? 0) - pot;
-      const lockText = ch.unlock === 'track' ? 'Finish a Training Track to unlock' : `${need.toLocaleString()} more crew XP`;
+      const tracksLeft = R.tracksNeeded(ch) - R.tracksFinished(s);
+      const lockText = ch.unlock === 'track'
+        ? (tracksLeft > 1 ? `Finish ${tracksLeft} more Training Tracks to unlock` : R.tracksFinished(s) ? 'Finish one more Training Track to unlock' : 'Finish a Training Track to unlock')
+        : `${need.toLocaleString()} more crew XP`;
       const season = ch.season && ch.season !== (content.story[i - 1]?.season || 1) ? `<h2 class="season-head">Season ${ch.season}</h2>` : '';
       return `${season}<button class="chapter-card ${open ? '' : 'locked'}" data-act="${open ? 'open' : 'locked'}" data-n="${n}" aria-label="Chapter ${n}: ${open ? esc(ch.title) : 'locked'}">
         <span class="cc-art">${sceneSVG(ch.panels[0].bg)}<span class="cc-num">${n}</span>${open ? '' : `<span class="cc-lock">${icon('lock')}</span>`}</span>

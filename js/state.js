@@ -665,6 +665,9 @@ const isDay = d => /^\d{4}-\d{2}-\d{2}$/.test(String(d || ''));
 const RATING = v => (v == null || v === '' ? null : Math.max(1, Math.min(5, Math.round(Number(v)) || 1)));
 const mediaSlot = (x, at = Date.now()) => (x ? { media: x.media || null, kind: x.kind === 'video' || x.kind === 'photo' ? x.kind : null, rating: RATING(x.rating), at: x.at || at } : null);
 export const TRACK_CHAPTER = 7; // the chapter the crew's first finished track opens (data/story.json, `unlock: "track"`)
+// Season 2: the chapter each finished track opens, by the crew's count of finished tracks. Keep in step
+// with `"tracks"` on the chapters in data/story.json.
+export const TRACK_CHAPTERS = { 1: TRACK_CHAPTER, 2: 8, 3: 9 };
 export const trackById = id => S.tracks.find(t => t.id === id) || null;
 
 /** Start a Training Track (Goal + Plan). One active track per player (config). */
@@ -794,14 +797,14 @@ export function checkIn(trackId, { working = null, how = null } = {}, now = Date
 
 /**
  * Finish a ready track: Check answers, a Then → Now card, a Training item (or a trophy once they
- * have all), a Crew Wall milestone, and — for the crew's first finished track — Chapter 7.
+ * have all), a Crew Wall milestone, and, for the crew's first three finished tracks, a Season 2 chapter.
  * Returns { track, card, item, trophy, chapter } or null when the track isn't ready, or has no
  * After yet (a clip, a photo or a grown-up's rating): a track never finishes with an empty Now.
  */
 export function finishTrack(trackId, { worked = null, change = '', canNow = '' } = {}, now = Date.now()) {
   const t0 = trackById(trackId);
   if (!t0 || !R.trackReady(t0, now) || !(t0.after?.media || t0.after?.rating)) return null;
-  const firstForCrew = !R.anyTrackDone(S);
+  const opens = TRACK_CHAPTERS[R.tracksFinished(S) + 1] || 0; // the chapter this finish opens, if any
   return mutate(s => {
     const t = s.tracks.find(x => x.id === trackId);
     const p = s.players.find(x => x.id === t.pid);
@@ -820,10 +823,10 @@ export function finishTrack(trackId, { worked = null, change = '', canNow = '' }
     const item = TRACK_ITEMS.find(i => !(p.rareItems || []).includes(i.id)) || null;
     if (item) { p.rareItems = [...(p.rareItems || []), item.id]; p.newItems.push(item.id); t.item = item.id; } else p.trackTrophies = (p.trackTrophies || 0) + 1;
     s.events.push({ id: uid(), ts: now, kind: 'track', pid: t.pid, goal: t.goal, item: item?.id || null });
-    if (firstForCrew) s.events.push({ id: uid(), ts: now, kind: 'chapter', chapter: TRACK_CHAPTER });
+    if (opens) s.events.push({ id: uid(), ts: now, kind: 'chapter', chapter: opens });
     s.v3.cardPrompt = false;
     trimHistory(s);
-    return { track: t, card, item, trophy: item ? 0 : p.trackTrophies, chapter: firstForCrew ? TRACK_CHAPTER : 0 };
+    return { track: t, card, item, trophy: item ? 0 : p.trackTrophies, chapter: opens };
   });
 }
 

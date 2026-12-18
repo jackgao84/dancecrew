@@ -1,5 +1,5 @@
 {
-  "_help": "Season 1 (chapters 1–6) unlocks from the Crew Pot (see CHAPTER_POT in js/rules.js). A chapter with \"unlock\": \"track\" (Season 2, chapter 7) opens when the crew finishes its first Training Track. Cast: hero, sib, p1, p2, gp (the crew, in setup order) and kiko, dash, pip, sunny. bg: studio, street, park, rain, stage, backstage, home, rooftop. expr: happy, grin, wow, focus, heated, calm, proud, sleepy, wink, worried. move: bounce, wave, pop, kick, robot, spin, glide, freeze, cheer. prop: flyer, boombox, lace, trophy, mic. x is 0-100 across the panel. Text can use {hero} {sib} {p1} {p2} {gp} {crew} {rival}.",
+  "_help": "Season 1 (chapters 1–6) unlocks from the Crew Pot (see CHAPTER_POT in js/rules.js). A chapter with \"unlock\": \"track\" (Season 2) opens when the crew has finished \"tracks\" Training Tracks between them (1 when left out): chapter 7 at 1, chapter 8 at 2, chapter 9 at 3. Keep TRACK_CHAPTERS in js/state.js in step. Cast: hero, sib, p1, p2, gp (the crew, in setup order) and kiko, dash, pip, sunny. bg: studio, street, park, rain, stage, backstage, home, rooftop. expr: happy, grin, wow, focus, heated, calm, proud, sleepy, wink, worried. move: bounce, wave, pop, kick, robot, spin, glide, freeze, cheer. prop: flyer, boombox, lace, trophy, mic. x is 0-100 across the panel. Text can use {hero} {sib} {p1} {p2} {gp} {crew} {rival}.",
   "chapters": [
     {
       "title": "The Flyer",
@@ -171,6 +171,73 @@
         { "bg": "stage", "caption": "The judges put {crew} third. The clean double spin? That came from practice.",
           "cast": [{ "who": "sunny", "x": 16, "expr": "proud" }, { "who": "kiko", "x": 40, "expr": "grin", "move": "cheer" }, { "who": "hero", "x": 66, "expr": "proud", "move": "cheer" }, { "who": "pip", "x": 88, "expr": "grin" }],
           "say": [{ "who": "kiko", "text": "Your double spin got SO much better since Round 1!" }, { "who": "hero", "text": "Practice made it better. Same time tomorrow, crew?" }] }
+      ]
+    },
+    {
+      "title": "Not Ready Yet",
+      "blurb": "The new routine isn't finished. Show it anyway.",
+      "unlock": "track",
+      "tracks": 2,
+      "season": 2,
+      "panels": [
+        { "bg": "studio", "caption": "The crew starts a brand-new routine for the Summer Jam.",
+          "cast": [{ "who": "hero", "x": 22, "expr": "focus" }, { "who": "sib", "x": 50, "expr": "grin", "move": "bounce" }, { "who": "p1", "x": 78, "expr": "happy" }],
+          "say": [{ "who": "sib", "text": "Let's show the families at the park on Saturday!" }, { "who": "hero", "text": "No way. It's not ready yet." }] },
+        { "bg": "home", "caption": "That night, {hero} practises. And practises. And practises.",
+          "cast": [{ "who": "hero", "x": 50, "expr": "worried", "move": "kick" }],
+          "say": [{ "who": "hero", "text": "If it's not perfect, I'm not showing anyone." }] },
+        { "bg": "home", "caption": "Someone hears the music and pops in.",
+          "cast": [{ "who": "hero", "x": 30, "expr": "worried" }, { "who": "p1", "x": 70, "expr": "calm" }],
+          "say": [{ "who": "p1", "text": "Can I see what you've got so far?" }, { "who": "hero", "text": "Only when it's finished!" }] },
+        { "bg": "home",
+          "cast": [{ "who": "hero", "x": 30, "expr": "wow" }, { "who": "p1", "x": 70, "expr": "wink" }],
+          "say": [{ "who": "p1", "text": "Here's a secret. A routine is never finished. You show it so it can get better." }, { "who": "hero", "text": "Even the Neon Owls show theirs unfinished?" }] },
+        { "bg": "park", "caption": "Saturday at the park. Families on picnic blankets.",
+          "cast": [{ "who": "kiko", "x": 22, "expr": "grin", "move": "wave" }, { "who": "hero", "x": 52, "expr": "focus" }, { "who": "sib", "x": 80, "expr": "happy" }],
+          "props": [{ "type": "boombox", "x": 70, "y": 60 }],
+          "say": [{ "who": "kiko", "text": "Ours isn't ready either! We'll go after you." }, { "who": "hero", "text": "Okay. Here goes, crew." }] },
+        { "bg": "park", "caption": "Halfway through, {hero} misses a step.",
+          "cast": [{ "who": "hero", "x": 50, "expr": "wow" }],
+          "say": [{ "who": "hero", "text": "Stop and start again from the top? Or keep going?" }] },
+        { "bg": "park", "caption": "{hero} keeps going. Back on the beat by the next count.",
+          "cast": [{ "who": "sib", "x": 16, "expr": "grin", "move": "pop" }, { "who": "p1", "x": 33, "expr": "grin", "move": "glide" }, { "who": "hero", "x": 50, "expr": "focus", "move": "kick" }, { "who": "p2", "x": 67, "expr": "grin", "move": "pop" }, { "who": "gp", "x": 84, "expr": "grin", "move": "glide" }] },
+        { "bg": "park", "caption": "Nobody minded the missed step. Everyone clapped anyway.",
+          "cast": [{ "who": "kiko", "x": 18, "expr": "grin", "move": "cheer" }, { "who": "hero", "x": 50, "expr": "proud", "move": "cheer" }, { "who": "pip", "x": 82, "expr": "wow" }],
+          "say": [{ "who": "kiko", "text": "That spin in the middle gave me an idea for ours!" }, { "who": "hero", "text": "It wasn't ready. I showed it anyway. Now I know what to practise next!" }] }
+      ]
+    },
+    {
+      "title": "Pass It On",
+      "blurb": "Pip wants to learn the double spin. Time to teach.",
+      "unlock": "track",
+      "tracks": 3,
+      "season": 2,
+      "panels": [
+        { "bg": "park", "caption": "After the Summer Jam, Pip runs over.",
+          "cast": [{ "who": "pip", "x": 30, "expr": "grin", "move": "bounce" }, { "who": "hero", "x": 70, "expr": "wow" }],
+          "say": [{ "who": "pip", "text": "Can you teach me the double spin? PLEASE?" }, { "who": "hero", "text": "Me? Teach someone?" }] },
+        { "bg": "studio", "caption": "Lesson 1. Pip tries the double spin and lands on the floor.",
+          "cast": [{ "who": "pip", "x": 36, "expr": "heated" }, { "who": "hero", "x": 70, "expr": "calm" }],
+          "say": [{ "who": "pip", "text": "I can't do it! I'm rubbish at this!" }] },
+        { "bg": "studio", "caption": "{hero} remembers Day 1 of Training Season.",
+          "cast": [{ "who": "hero", "x": 30, "expr": "focus" }, { "who": "pip", "x": 70, "expr": "worried" }],
+          "say": [{ "who": "hero", "text": "I said that too. You're not rubbish. You just can't do it YET." }, { "who": "pip", "text": "Yet?" }] },
+        { "bg": "studio", "caption": "{hero} breaks the move into little bits.",
+          "cast": [{ "who": "sib", "x": 20, "expr": "happy", "move": "kick" }, { "who": "hero", "x": 50, "expr": "focus", "move": "spin" }, { "who": "pip", "x": 80, "expr": "focus" }],
+          "say": [{ "who": "sib", "text": "Step. Turn. Freeze. One bit at a time." }, { "who": "pip", "text": "Step… turn… wobble…" }] },
+        { "bg": "studio", "caption": "Pip gets frustrated again. Everyone gets heated sometimes.",
+          "cast": [{ "who": "pip", "x": 34, "expr": "heated" }, { "who": "hero", "x": 68, "expr": "calm" }],
+          "say": [{ "who": "hero", "text": "Want a minute? Breathe with me. In… two… three." }, { "who": "pip", "text": "Out… two… three. Okay. Again." }] },
+        { "bg": "rooftop", "caption": "Pip comes back every day that week.",
+          "cast": [{ "who": "pip", "x": 26, "expr": "focus", "move": "spin" }, { "who": "hero", "x": 56, "expr": "grin" }, { "who": "p2", "x": 84, "expr": "happy" }],
+          "say": [{ "who": "p2", "text": "You're a good teacher, {hero}." }, { "who": "hero", "text": "I had good teachers." }] },
+        { "bg": "stage", "caption": "Open stage night. Pip's turn.",
+          "cast": [{ "who": "sunny", "x": 24, "expr": "grin" }, { "who": "pip", "x": 58, "expr": "focus" }],
+          "props": [{ "type": "mic", "x": 32, "y": 52 }],
+          "say": [{ "who": "sunny", "text": "Give it up for… PIP!" }] },
+        { "bg": "stage", "caption": "The double spin lands. A bit wobbly. All Pip's.",
+          "cast": [{ "who": "sib", "x": 14, "expr": "grin", "move": "cheer" }, { "who": "hero", "x": 36, "expr": "proud", "move": "cheer" }, { "who": "pip", "x": 60, "expr": "proud", "move": "spin" }, { "who": "kiko", "x": 84, "expr": "wow", "move": "cheer" }],
+          "say": [{ "who": "pip", "text": "I DID IT! What can I learn next?" }, { "who": "hero", "text": "Teaching it made me better at it too!" }] }
       ]
     }
   ]
