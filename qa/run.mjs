@@ -1,5 +1,5 @@
 // Plays Dance Crew on one emulated device and writes report.json plus screenshots.
-// run 8: Season 2 chapters 7 to 9, all missions played to the end, the new Spot the Spark scenes
+// run 9: Season 2 chapters 7 to 9, all missions played to the end, the new Spot the Spark scenes
 // Usage: node run.mjs "<Playwright device name>" <out dir>
 import { chromium, webkit, devices } from 'playwright';
 import fs from 'node:fs';
