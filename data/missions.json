@@ -272,6 +272,210 @@
         "endR": { "lines": [{ "who": "a1", "text": "Anytime. Now teach ME!" }, { "who": "narrator", "text": "Try twenty-one: perfect." }], "heat": 0, "expr": { "me": "proud", "a1": "grin", "dash": "grin" }, "move": "freeze", "end": true, "repair": true },
         "endC": { "lines": [{ "who": "narrator", "text": "{me} lands the move. Tricky moves just need more tries." }], "heat": 0, "expr": { "me": "grin", "a1": "grin", "dash": "happy" }, "move": "freeze", "end": true, "repair": false }
       }
+    },
+    {
+      "id": "screen",
+      "title": "Screen Time's Up",
+      "blurb": "The timer goes off right before the last level.",
+      "bg": "home",
+      "cast": ["me", "a1", "a2"],
+      "start": "n1",
+      "nodes": {
+        "n1": { "lines": [{ "who": "narrator", "text": "{me} is ONE level away from beating the game." }, { "who": "a2", "text": "Go, go, go! You've nearly got it!" }], "heat": 15, "expr": { "me": "focus", "a2": "grin" }, "next": "n2" },
+        "n2": { "lines": [{ "who": "narrator", "text": "BEEP BEEP BEEP. The screen-time timer goes off." }, { "who": "a1", "text": "Time's up, {me}. Tablet off, please." }], "heat": 30, "tense": true, "expr": { "me": "wow", "a1": "calm" },
+          "choices": [
+            { "text": "Throw the tablet on the sofa: “NOT FAIR!”", "kind": "hot", "to": "hot1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" },
+            { "text": "“I'm so close to the end! Can I save it first?”", "kind": "words", "to": "save" }
+          ] },
+        "hot1": { "lines": [{ "who": "a1", "text": "Whoa. That tablet's not for throwing." }, { "who": "narrator", "text": "Everyone gets heated sometimes. Stopping is hard." }], "heat": 15, "tense": true, "expr": { "me": "heated", "a1": "worried" },
+          "choices": [
+            { "text": "Rewind! “Sorry. I was SO close. Can I save it first?”", "kind": "repair", "to": "rep1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" }
+          ] },
+        "rep1": { "lines": [{ "who": "a1", "text": "Thanks for the rewind. Yes, save it." }], "heat": -10, "expr": { "me": "calm", "a1": "happy" }, "next": "save" },
+        "min1": { "lines": [{ "who": "narrator", "text": "{me} puts the tablet down and does five big balloon breaths." }, { "who": "narrator", "text": "Fill up… and let it go. The Heat Meter cools down." }], "heat": 0, "expr": { "me": "calm" },
+          "choices": [
+            { "text": "“I was nearly at the end. Can I save it first?”", "kind": "words", "to": "save" }
+          ] },
+        "save": { "lines": [{ "who": "narrator", "text": "Tap. Saved! The last level will still be there tomorrow." }, { "who": "a2", "text": "Want to dance instead? I'll put a song on!" }], "heat": -10, "expr": { "me": "grin", "a2": "grin", "a1": "happy" },
+          "choices": [
+            { "text": "“Thanks, {a1}. Sorry I got cross about the timer.”", "kind": "repair", "to": "endR" },
+            { "text": "“Okay! Tablet off, music on!”", "kind": "calm", "to": "endC" }
+          ] },
+        "endR": { "lines": [{ "who": "a1", "text": "Thanks, {me}. Stopping when it's hard is a big move." }, { "who": "narrator", "text": "Tomorrow, {me} beats the last level first try." }], "heat": 0, "expr": { "me": "proud", "a1": "grin", "a2": "grin" }, "move": "bounce", "end": true, "repair": true },
+        "endC": { "lines": [{ "who": "narrator", "text": "Tablet off, music on. {me} dances it out." }, { "who": "a2", "text": "Nice moves!" }], "heat": 0, "expr": { "me": "grin", "a2": "grin" }, "move": "bounce", "end": true, "repair": false }
+      }
+    },
+    {
+      "id": "homework",
+      "title": "Tricky Homework",
+      "blurb": "One maths question just won't come out right.",
+      "bg": "home",
+      "cast": ["me", "a1", "a2"],
+      "start": "n1",
+      "nodes": {
+        "n1": { "lines": [{ "who": "narrator", "text": "Homework time. Nine questions done. One to go." }, { "who": "a1", "text": "Nearly finished, {me}!" }], "heat": 15, "expr": { "me": "focus", "a1": "happy" }, "next": "n2" },
+        "n2": { "lines": [{ "who": "narrator", "text": "{me} tries the last question. Wrong. Tries again. Wrong AGAIN." }, { "who": "narrator", "text": "The rubber has rubbed a hole in the page." }], "heat": 30, "tense": true, "expr": { "me": "worried", "a1": "focus" },
+          "choices": [
+            { "text": "Scrunch the page up: “This is STUPID!”", "kind": "hot", "to": "hot1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" },
+            { "text": "“I'm stuck and it's making me frustrated. Can someone help?”", "kind": "words", "to": "help" }
+          ] },
+        "hot1": { "lines": [{ "who": "a1", "text": "Hey! That's your whole page of work." }, { "who": "narrator", "text": "Everyone gets heated sometimes. Being stuck is hard." }], "heat": 15, "tense": true, "expr": { "me": "heated", "a1": "wow" },
+          "choices": [
+            { "text": "Rewind! Smooth the page out: “Sorry. I'm just really stuck.”", "kind": "repair", "to": "rep1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" }
+          ] },
+        "rep1": { "lines": [{ "who": "a1", "text": "It happens. Nine out of ten is already great." }], "heat": -10, "expr": { "me": "calm", "a1": "happy" }, "next": "help" },
+        "min1": { "lines": [{ "who": "narrator", "text": "{me} gets a glass of water and shakes out both arms." }, { "who": "narrator", "text": "Shake, shake, shake… and still. Better." }], "heat": 0, "expr": { "me": "calm" },
+          "choices": [
+            { "text": "“I'm stuck on this one. Can someone help?”", "kind": "words", "to": "help" }
+          ] },
+        "help": { "lines": [{ "who": "a2", "text": "Let's read it again, slowly. What's it really asking?" }, { "who": "narrator", "text": "Oh! It's a take-away, not an add. Now it works!" }], "heat": -10, "expr": { "me": "wow", "a2": "wink", "a1": "happy" },
+          "choices": [
+            { "text": "“Thanks, {a2}. Sorry I got grumpy.”", "kind": "repair", "to": "endR" },
+            { "text": "“Done! All ten!”", "kind": "calm", "to": "endC" }
+          ] },
+        "endR": { "lines": [{ "who": "a2", "text": "Anytime. You did the hard bit yourself." }, { "who": "narrator", "text": "Homework done. Time for dance practice!" }], "heat": 0, "expr": { "me": "proud", "a2": "grin", "a1": "grin" }, "move": "cheer", "end": true, "repair": true },
+        "endC": { "lines": [{ "who": "narrator", "text": "{me} writes the answer in big, neat numbers." }, { "who": "a1", "text": "All ten! Nice work." }], "heat": 0, "expr": { "me": "grin", "a1": "grin" }, "move": "cheer", "end": true, "repair": false }
+      }
+    },
+    {
+      "id": "pancake",
+      "title": "The Last Pancake",
+      "blurb": "One pancake left, and two hungry dancers.",
+      "bg": "home",
+      "cast": ["me", "a1", "a2"],
+      "start": "n1",
+      "nodes": {
+        "n1": { "lines": [{ "who": "narrator", "text": "Saturday breakfast after practice. Pancakes!" }, { "who": "a1", "text": "These are the BEST pancakes." }], "heat": 10, "expr": { "me": "grin", "a1": "grin" }, "next": "n2" },
+        "n2": { "lines": [{ "who": "narrator", "text": "One pancake left. {me} and {a1} reach for it at the same time." }, { "who": "a1", "text": "I saw it first!" }], "heat": 30, "tense": true, "expr": { "me": "wow", "a1": "focus" },
+          "choices": [
+            { "text": "Snatch the plate: “It's MINE!”", "kind": "hot", "to": "hot1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" },
+            { "text": "“I really want it too. Can we work it out?”", "kind": "words", "to": "share" }
+          ] },
+        "hot1": { "lines": [{ "who": "a1", "text": "Hey! I wanted it too!" }, { "who": "narrator", "text": "Everyone gets heated sometimes. Especially when they're hungry." }], "heat": 15, "tense": true, "expr": { "me": "heated", "a1": "heated" },
+          "choices": [
+            { "text": "Rewind! Put the plate back: “Sorry for grabbing. Let's sort it out.”", "kind": "repair", "to": "rep1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" }
+          ] },
+        "rep1": { "lines": [{ "who": "a1", "text": "Okay. Sorry I shouted too." }], "heat": -10, "expr": { "me": "calm", "a1": "calm" }, "next": "share" },
+        "min1": { "lines": [{ "who": "narrator", "text": "{me} sits back and counts slowly to ten." }, { "who": "narrator", "text": "…eight… nine… ten. Ahh." }], "heat": 0, "expr": { "me": "calm" },
+          "choices": [
+            { "text": "“We both want it. Can we work it out?”", "kind": "words", "to": "share" }
+          ] },
+        "share": { "lines": [{ "who": "a2", "text": "Here's a trick: one of you cuts, the other picks first." }, { "who": "narrator", "text": "{me} cuts it right down the middle. Perfect halves." }], "heat": -10, "expr": { "me": "focus", "a2": "wink", "a1": "happy" },
+          "choices": [
+            { "text": "“Sorry I grabbed, {a1}. You pick first.”", "kind": "repair", "to": "endR" },
+            { "text": "“Half each! Deal!”", "kind": "calm", "to": "endC" }
+          ] },
+        "endR": { "lines": [{ "who": "a1", "text": "Thanks! Next time, you pick first." }, { "who": "narrator", "text": "Two happy dancers. Zero pancakes left." }], "heat": 0, "expr": { "me": "proud", "a1": "grin", "a2": "grin" }, "move": "bounce", "end": true, "repair": true },
+        "endC": { "lines": [{ "who": "narrator", "text": "Half a pancake each. Somehow it tastes even better." }, { "who": "a1", "text": "Fair's fair!" }], "heat": 0, "expr": { "me": "grin", "a1": "grin" }, "move": "bounce", "end": true, "repair": false }
+      }
+    },
+    {
+      "id": "gameover",
+      "title": "Game Over",
+      "blurb": "You lose the card game, and someone does a victory dance.",
+      "bg": "home",
+      "cast": ["me", "a1", "a2"],
+      "start": "n1",
+      "nodes": {
+        "n1": { "lines": [{ "who": "narrator", "text": "Family games night! It's {me} against {a1} in the last round." }, { "who": "a2", "text": "Final card… who's going to win?" }], "heat": 15, "expr": { "me": "focus", "a1": "focus", "a2": "wow" }, "next": "n2" },
+        "n2": { "lines": [{ "who": "narrator", "text": "{a1} plays the winning card." }, { "who": "a1", "text": "YES! I WIN! Victory dance!" }], "heat": 30, "tense": true, "expr": { "me": "worried", "a1": "grin" },
+          "choices": [
+            { "text": "Swipe the cards off the table: “This game is RUBBISH!”", "kind": "hot", "to": "hot1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" },
+            { "text": "“I really wanted to win. I'm disappointed.”", "kind": "words", "to": "gg" }
+          ] },
+        "hot1": { "lines": [{ "who": "a1", "text": "Hey, the cards are everywhere now!" }, { "who": "narrator", "text": "Everyone gets heated sometimes. Losing is hard." }], "heat": 15, "tense": true, "expr": { "me": "heated", "a1": "wow" },
+          "choices": [
+            { "text": "Rewind! Pick the cards up: “Sorry. I just really wanted to win.”", "kind": "repair", "to": "rep1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" }
+          ] },
+        "rep1": { "lines": [{ "who": "a1", "text": "That's okay. My victory dance was a bit much." }], "heat": -10, "expr": { "me": "calm", "a1": "worried" }, "next": "gg" },
+        "min1": { "lines": [{ "who": "narrator", "text": "{me} steps away from the table and stretches up tall, three times." }, { "who": "narrator", "text": "Up… and down. The Heat Meter cools down." }], "heat": 0, "expr": { "me": "calm" },
+          "choices": [
+            { "text": "“I really wanted to win. I'm disappointed.”", "kind": "words", "to": "gg" }
+          ] },
+        "gg": { "lines": [{ "who": "a1", "text": "You nearly had me! That last round was close." }, { "who": "a2", "text": "Rematch tomorrow? The loser picks the game." }], "heat": -10, "expr": { "me": "happy", "a1": "grin", "a2": "wink" },
+          "choices": [
+            { "text": "“Good game, {a1}. Sorry I got cross.”", "kind": "repair", "to": "endR" },
+            { "text": "“Rematch tomorrow. I'm picking the game!”", "kind": "calm", "to": "endC" }
+          ] },
+        "endR": { "lines": [{ "who": "a1", "text": "Good game, {me}. Want to learn my victory dance?" }, { "who": "narrator", "text": "Two players. One victory dance. Lots of laughing." }], "heat": 0, "expr": { "me": "proud", "a1": "grin", "a2": "grin" }, "move": "pop", "end": true, "repair": true },
+        "endC": { "lines": [{ "who": "narrator", "text": "{me} shuffles the cards for tomorrow's rematch." }, { "who": "a2", "text": "That's the spirit!" }], "heat": 0, "expr": { "me": "grin", "a2": "grin" }, "move": "pop", "end": true, "repair": false }
+      }
+    },
+    {
+      "id": "leftout",
+      "title": "Left Out",
+      "blurb": "Two friends start a game that's only for two.",
+      "bg": "park",
+      "cast": ["me", "a1", "kiko"],
+      "start": "n1",
+      "nodes": {
+        "n1": { "lines": [{ "who": "narrator", "text": "Break time at the Park Jam." }, { "who": "kiko", "text": "{a1}, want to do our clapping game?" }], "heat": 10, "expr": { "me": "happy", "a1": "grin", "kiko": "grin" }, "next": "n2" },
+        "n2": { "lines": [{ "who": "a1", "text": "Yes! Sorry, {me}, it only works with two." }, { "who": "narrator", "text": "{me} watches from the bench. Clap, clap, clap." }], "heat": 30, "tense": true, "expr": { "me": "worried", "a1": "grin", "kiko": "grin" },
+          "choices": [
+            { "text": "Stomp off: “FINE. I didn't want to play anyway!”", "kind": "hot", "to": "hot1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" },
+            { "text": "“I feel left out. Can I play too?”", "kind": "words", "to": "join" }
+          ] },
+        "hot1": { "lines": [{ "who": "kiko", "text": "Oh! We didn't mean to leave you out." }, { "who": "narrator", "text": "Everyone gets heated sometimes. Feeling left out hurts." }], "heat": 15, "tense": true, "expr": { "me": "heated", "kiko": "worried", "a1": "wow" },
+          "choices": [
+            { "text": "Rewind! Come back: “Sorry I stomped off. I just felt left out.”", "kind": "repair", "to": "rep1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" }
+          ] },
+        "rep1": { "lines": [{ "who": "a1", "text": "Sorry, {me}. We should have asked you." }], "heat": -10, "expr": { "me": "calm", "a1": "worried" }, "next": "join" },
+        "min1": { "lines": [{ "who": "narrator", "text": "{me} sits under a tree and takes three slow breaths." }, { "who": "narrator", "text": "In… and out. The Heat Meter cools down." }], "heat": 0, "expr": { "me": "calm" },
+          "choices": [
+            { "text": "“I feel left out. Can I play too?”", "kind": "words", "to": "join" }
+          ] },
+        "join": { "lines": [{ "who": "kiko", "text": "Ooh, let's make it a three-person clapping game!" }, { "who": "narrator", "text": "Clap, clap, SPIN, clap. It's even better with three." }], "heat": -10, "expr": { "me": "grin", "kiko": "grin", "a1": "happy" },
+          "choices": [
+            { "text": "“Thanks for letting me in. Sorry I got upset.”", "kind": "repair", "to": "endR" },
+            { "text": "“Again! Faster this time!”", "kind": "calm", "to": "endC" }
+          ] },
+        "endR": { "lines": [{ "who": "kiko", "text": "Thanks for telling us. Now it's a crew game!" }, { "who": "narrator", "text": "Three friends. One brand-new game." }], "heat": 0, "expr": { "me": "proud", "kiko": "grin", "a1": "grin" }, "move": "wave", "end": true, "repair": true },
+        "endC": { "lines": [{ "who": "narrator", "text": "Faster and faster, until everyone falls over laughing." }, { "who": "a1", "text": "Best game ever!" }], "heat": 0, "expr": { "me": "grin", "a1": "grin", "kiko": "grin" }, "move": "wave", "end": true, "repair": false }
+      }
+    },
+    {
+      "id": "keepgoing",
+      "title": "Keep Going",
+      "blurb": "You show the crew your routine and miss a step.",
+      "bg": "studio",
+      "cast": ["me", "a1", "a2"],
+      "start": "n1",
+      "nodes": {
+        "n1": { "lines": [{ "who": "narrator", "text": "{me} has been working on a new routine all week." }, { "who": "a1", "text": "Show us! Show us!" }], "heat": 15, "expr": { "me": "focus", "a1": "grin" }, "next": "n2" },
+        "n2": { "lines": [{ "who": "narrator", "text": "The music starts. Step, step, turn… OOPS! {me} misses a step." }, { "who": "a2", "text": "Keep going, you've got it!" }], "heat": 30, "tense": true, "expr": { "me": "wow", "a2": "happy" },
+          "choices": [
+            { "text": "Stop the music: “It's RUINED! I'm starting again from the top!”", "kind": "hot", "to": "hot1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" },
+            { "text": "“I missed a step and I feel embarrassed.”", "kind": "words", "to": "keep" }
+          ] },
+        "hot1": { "lines": [{ "who": "a1", "text": "But it looked great! We didn't even notice." }, { "who": "narrator", "text": "Everyone gets heated sometimes. Mistakes feel bigger when they're your own." }], "heat": 15, "tense": true, "expr": { "me": "heated", "a1": "wow" },
+          "choices": [
+            { "text": "Rewind! “Sorry I stopped it. Can I carry on from the middle?”", "kind": "repair", "to": "rep1" },
+            { "text": "I need a minute.", "kind": "minute", "to": "min1" }
+          ] },
+        "rep1": { "lines": [{ "who": "a2", "text": "Yes! Pick it up from the turn." }], "heat": -10, "expr": { "me": "calm", "a2": "happy" }, "next": "keep" },
+        "min1": { "lines": [{ "who": "narrator", "text": "{me} turns away, shakes out both hands and takes a big breath." }, { "who": "narrator", "text": "One missed step is just one step." }], "heat": 0, "expr": { "me": "calm" },
+          "choices": [
+            { "text": "“I missed a step and I feel embarrassed.”", "kind": "words", "to": "keep" }
+          ] },
+        "keep": { "lines": [{ "who": "a2", "text": "Dancer secret: keep going, and the beat catches you." }, { "who": "narrator", "text": "{me} jumps back in on the next count. Turn, pop, FREEZE!" }], "heat": -10, "expr": { "me": "grin", "a2": "wink", "a1": "wow" },
+          "choices": [
+            { "text": "“Thanks for cheering me on. Sorry I got cross.”", "kind": "repair", "to": "endR" },
+            { "text": "“I did the whole thing!”", "kind": "calm", "to": "endC" }
+          ] },
+        "endR": { "lines": [{ "who": "a1", "text": "Anytime. That freeze at the end was awesome!" }, { "who": "narrator", "text": "Now {me} knows exactly which step to practise." }], "heat": 0, "expr": { "me": "proud", "a1": "grin", "a2": "grin" }, "move": "freeze", "end": true, "repair": true },
+        "endC": { "lines": [{ "who": "narrator", "text": "{me} finishes the routine, missed step and all." }, { "who": "a1", "text": "Encore!" }], "heat": 0, "expr": { "me": "grin", "a1": "grin" }, "move": "freeze", "end": true, "repair": false }
+      }
     }
   ]
 }

@@ -20,6 +20,16 @@
     { "id": "move", "decoy": true, "who": "pip", "bg": "studio", "text": "{name} just nailed the new move!", "cues": ["hop", "notes", "glow"], "lead": 1.3, "calm": "Did you see that?!" },
     { "id": "goal", "decoy": true, "who": "dash", "bg": "park", "prop": "ball", "side": "left", "text": "{name} scored the winning goal!", "cues": ["cheer", "hop", "glow"], "lead": 1.4, "calm": "Best. Goal. Ever!" },
     { "id": "song", "decoy": true, "who": "me", "bg": "stage", "text": "Your favourite song just came on!", "cues": ["notes", "hop", "cheer"], "lead": 1.2, "calm": "Turn it up!" },
-    { "id": "beat", "decoy": true, "who": "kiko", "bg": "rooftop", "prop": "boombox", "side": "right", "text": "{name} found the perfect beat.", "cues": ["notes", "glow", "hop"], "lead": 1.5, "calm": "This one's for the Showcase!" }
+    { "id": "beat", "decoy": true, "who": "kiko", "bg": "rooftop", "prop": "boombox", "side": "right", "text": "{name} found the perfect beat.", "cues": ["notes", "glow", "hop"], "lead": 1.5, "calm": "This one's for the Showcase!" },
+    { "id": "timer", "who": "me", "bg": "home", "prop": "tablet", "side": "left", "text": "The timer says screen time's over.", "cues": ["fists", "cheeks", "stomp", "steam"], "lead": 1.5, "calm": "Saving it. Back tomorrow!" },
+    { "id": "cards", "who": "kid", "bg": "home", "text": "{name} lost the card game again.", "cues": ["cheeks", "fists", "stomp", "steam"], "lead": 1.4, "pace": 1.05, "calm": "Good game. Rematch tomorrow?" },
+    { "id": "spill", "who": "crew", "bg": "home", "prop": "cereal", "side": "left", "text": "{name} spilled cereal all over the floor.", "cues": ["cheeks", "stomp", "fists", "steam"], "lead": 1.6, "calm": "Oops. Where's the dustpan?" },
+    { "id": "pass", "who": "pip", "bg": "park", "prop": "ball", "side": "right", "text": "Nobody will pass {name} the ball.", "cues": ["fists", "cheeks", "stomp", "steam"], "lead": 1.3, "pace": 0.95, "calm": "I'll ask: can I join in?" },
+    { "id": "rip", "who": "kiko", "bg": "home", "prop": "drawing", "side": "right", "text": "{name}'s drawing ripped right in half.", "cues": ["cheeks", "fists", "stomp", "steam"], "lead": 1.5, "calm": "Tape fixes a lot of things." },
+    { "id": "flyers", "who": "dash", "bg": "street", "prop": "flyer", "side": "left", "text": "The wind blew away {name}'s flyers.", "cues": ["fists", "stomp", "cheeks", "steam"], "lead": 1.7, "pace": 1.1, "calm": "Let's chase them together!" },
+    { "id": "missed", "who": "me", "bg": "stage", "prop": "mic", "side": "right", "text": "You missed a step in the show.", "cues": ["cheeks", "fists", "stomp", "steam"], "lead": 1.4, "pace": 0.95, "calm": "Keep going. It's just one step." },
+    { "id": "tall", "decoy": true, "who": "kid", "bg": "home", "prop": "blocks", "side": "left", "text": "{name}'s tower is taller than ever!", "cues": ["hop", "glow", "cheer"], "lead": 1.4, "calm": "It's taller than me!" },
+    { "id": "spin", "decoy": true, "who": "crew", "bg": "studio", "text": "{name} finally landed the double spin!", "cues": ["hop", "cheer", "glow"], "lead": 1.3, "calm": "All that practice did it!" },
+    { "id": "rainbow", "decoy": true, "who": "grownup", "bg": "park", "text": "{name} spotted a giant rainbow!", "cues": ["glow", "hop", "notes"], "lead": 1.5, "calm": "Quick, everyone look up!" }
   ]
 }

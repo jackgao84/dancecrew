@@ -50,7 +50,7 @@ export default function chapter(root, nStr, mode) {
     const done = el(`<div class="chapter-done panel yellow pop-in">
       <h2>Chapter ${n} complete!</h2>
       ${content.story[n] ? `<p>${R.chapterOpen(State.get(), n + 1, content.story) ? 'The next chapter is ready too!'
-        : content.story[n].unlock === 'track' ? 'Season 1 is done. What a crew! Season 2 opens when someone in the crew finishes a Training Track.'
+        : content.story[n].unlock === 'track' ? (ch.season === 2 ? 'The next chapter opens when someone in the crew finishes another Training Track.' : 'Season 1 is done. What a crew! Season 2 opens when someone in the crew finishes a Training Track.')
           : 'Keep earning real-life XP as a crew to unlock the next chapter.'}</p>`
         : `<p>${ch.season === 2 ? 'Practice changed what they could do. That’s the story so far!' : 'Season 1 is done. What a crew!'}</p>`}
       <button class="btn pink" data-act="exit">${firstRun ? `${icon('home')} Let's go!` : `${icon('book')} Back to the story`}</button>

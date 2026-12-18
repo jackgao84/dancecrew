@@ -198,7 +198,7 @@ export default function trackPage(root, trackId) {
         if (!res) { paint(); return; }
         await FX.celebrateTrack(p, State.trackById(trackId), res);
         paint();
-        if (res.chapter && content.story[res.chapter - 1]) FX.celebrateChapter(res.chapter, content.story[res.chapter - 1]?.title || '', 'The crew’s first Training Track unlocked it.');
+        if (res.chapter && content.story[res.chapter - 1]) FX.celebrateChapter(res.chapter, content.story[res.chapter - 1]?.title || '', res.chapter === 7 ? 'The crew’s first Training Track unlocked it.' : 'Another finished Training Track unlocked it.');
         // The Then vs Now replay: the clips play together once the celebration closes.
         const tn = screen.querySelector('.thennow');
         tn?.scrollIntoView({ block: 'center', behavior: reducedMotion() ? 'auto' : 'smooth' });

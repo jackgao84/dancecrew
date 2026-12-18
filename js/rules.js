@@ -318,6 +318,10 @@ export function trackReady(t, now = Date.now()) {
 export const activeTracks = (state, pid) => (state.tracks || []).filter(t => t.pid === pid && !t.done);
 export const doneTracks = (state, pid) => (state.tracks || []).filter(t => t.pid === pid && t.done);
 export const anyTrackDone = state => (state.tracks || []).some(t => t.done);
+/** Training Tracks the whole crew has finished (Season 2 chapters open at 1, 2, 3…). */
+export const tracksFinished = state => (state.tracks || []).filter(t => t.done).length;
+/** How many finished tracks a track chapter needs (`"tracks"` in data/story.json, 1 when left out). */
+export const tracksNeeded = ch => Math.max(1, Number(ch?.tracks) || 1);
 
 /** This week (Mon–Sun) on one track, for the "This week: 2 of 3" line. */
 export function trackWeek(t, now = Date.now()) {
@@ -331,12 +335,13 @@ export function trackWeek(t, now = Date.now()) {
 const RESULT_WORDS = /\b(win|wins|winning|won|beat|beats|beating|first|1st|second|2nd|third|3rd|place|trophy|trophies|medal|gold|champion|champ|best in|better than|faster than|top)\b/i;
 export const goalNudge = text => RESULT_WORDS.test(String(text || ''));
 
-// ---- chapters: Season 1 opens from the Crew Pot; chapter 7 opens with the crew's first finished track
+// ---- chapters: Season 1 opens from the Crew Pot; Season 2 opens one chapter per finished track
+//      (chapter 7 with the crew's first, 8 with its second, 9 with its third)
 /** Is chapter n (1-based) open? `chapters` is the story list (content.story). */
 export function chapterOpen(state, n, chapters) {
   const ch = chapters?.[n - 1];
   if (!ch) return false;
-  if (ch.unlock === 'track') return anyTrackDone(state);
+  if (ch.unlock === 'track') return tracksFinished(state) >= tracksNeeded(ch);
   return n <= chaptersUnlocked(crewPot(state));
 }
 export const chaptersOpen = (state, chapters) => (chapters || []).filter((_, i) => chapterOpen(state, i + 1, chapters)).length;
