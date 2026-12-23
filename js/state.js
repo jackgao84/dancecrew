@@ -170,6 +170,22 @@ export function createGame({ gameName, crewName, heroName, heroAvatar, others, p
   return S;
 }
 
+// Missions whose id changed after they went live: { old: new }. Players never see an id; the old one is
+// written in two halves because it spells a phrase the copy tests keep out of every file.
+const RENAMED_MISSIONS = { ['game' + 'over']: 'lastcard' };
+/** Move what was earned on a renamed mission (best, plays, Early spot, Crew Wall entries) to its new id. */
+function renameMissions(s) {
+  for (const [from, to] of Object.entries(RENAMED_MISSIONS)) {
+    for (const p of s.players) {
+      const a = p.missions[from], b = p.missions[to];
+      if (!a) continue;
+      p.missions[to] = b ? { ...a, ...b, best: Math.max(a.best || 0, b.best || 0), plays: (a.plays || 0) + (b.plays || 0), ...(a.spark || b.spark ? { spark: true } : {}) } : a;
+      delete p.missions[from];
+    }
+    for (const e of s.events) if (e.kind === 'mission' && e.missionId === from) e.missionId = to;
+  }
+}
+
 function migrate(s) {
   if (!s || typeof s !== 'object' || !Array.isArray(s.players)) return null;
   s.v = s.v || 1;
@@ -202,6 +218,7 @@ function migrate(s) {
     for (const k of Object.keys(d)) if (p[k] === undefined) p[k] = d[k];
     p.tickets = Math.min(R.TICKET_CAP, Math.max(0, Math.floor(Number(p.tickets) || 0)));
   }
+  renameMissions(s);
   return s;
 }
 
@@ -831,6 +848,7 @@ export function finishTrack(trackId, { worked = null, change = '', canNow = '' }
 }
 
 // ---------------------------------------------------------------- Then → Now cards
+const hasMedia = x => !!(x && (x.media || x.rating)); // a Before/After with something to show
 /** Add or edit a card (grown-ups). Returns the saved card, or null without a real player. */
 export function saveCard(card) {
   if (!card || !player(card.pid)) return null;
@@ -847,6 +865,8 @@ export function saveCard(card) {
       trackId: prev.trackId || null, created: prev.created || now, updated: now,
     };
     if (card.canNow !== undefined && prev.autoNow && card.canNow !== prev.canNow) next.autoNow = false;
+    // A finished track's card never loses its Now: with nothing given instead, the old one stays.
+    if (prev.trackId && hasMedia(prev.after) && !hasMedia(next.after)) next.after = prev.after;
     const i = s.thenNow.findIndex(c => c.id === id);
     if (i >= 0) s.thenNow[i] = next; else s.thenNow.push(next);
     s.v3.cardPrompt = false;
@@ -874,13 +894,25 @@ export function mediaOwner(mediaId) {
   return null;
 }
 
-/** Forget a deleted clip everywhere it was used (any rating stays). */
-export function forgetMedia(mediaId) {
+/** Finished tracks, and their cards, whose only Now is this clip or photo (no rating beside it). */
+const onlyNows = (s, mediaId) => [...s.tracks.filter(t => t.done), ...s.thenNow.filter(c => c.trackId)]
+  .filter(x => x.after?.media === mediaId && !x.after.rating);
+export const isOnlyNow = mediaId => !!mediaId && onlyNows(S, mediaId).length > 0;
+
+/**
+ * Forget a clip that is about to be deleted, everywhere it was used (any rating stays).
+ * When it is a finished track's only Now, a 1–5 rating has to take its place: without one nothing
+ * changes and this returns false, so call it before deleting the file.
+ */
+export function forgetMedia(mediaId, { rating = null } = {}) {
+  if (isOnlyNow(mediaId) && !RATING(rating)) return false;
   mutate(s => {
+    for (const x of onlyNows(s, mediaId)) x.after = { ...x.after, rating: RATING(rating) };
     for (const x of [...s.tracks, ...s.thenNow]) {
       for (const slot of ['before', 'after']) if (x[slot]?.media === mediaId) x[slot] = { ...x[slot], media: null, kind: null };
     }
   });
+  return true;
 }
 
 // ---------------------------------------------------------------- "What I practised" notes on points

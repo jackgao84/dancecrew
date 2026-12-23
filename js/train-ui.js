@@ -56,6 +56,11 @@ export const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
  */
 export async function askRating({ title = 'How well can they do it now?', who = '' } = {}) {
   if (!(await requirePin({ fresh: true, once: true }))) return null;
+  return ratePicker({ title, who });
+}
+
+/** The 1–5 picker alone. No PIN of its own: only for screens already behind it (parent mode, the card editor). */
+export function ratePicker({ title, who = '' }) {
   return new Promise(resolve => {
     const m = modal(`<h2>${esc(title)}</h2>${who ? `<p class="muted">${esc(who)}</p>` : ''}
       <div class="rate-grid">${SKILL_WORDS.map((w, i) => `<button class="rate-btn" data-r="${i + 1}">${skillMeter(i + 1, 'Rating')}</button>`).join('')}</div>

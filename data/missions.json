@@ -316,7 +316,7 @@
       "start": "n1",
       "nodes": {
         "n1": { "lines": [{ "who": "narrator", "text": "Homework time. Nine questions done. One to go." }, { "who": "a1", "text": "Nearly finished, {me}!" }], "heat": 15, "expr": { "me": "focus", "a1": "happy" }, "next": "n2" },
-        "n2": { "lines": [{ "who": "narrator", "text": "{me} tries the last question. Wrong. Tries again. Wrong AGAIN." }, { "who": "narrator", "text": "The rubber has rubbed a hole in the page." }], "heat": 30, "tense": true, "expr": { "me": "worried", "a1": "focus" },
+        "n2": { "lines": [{ "who": "narrator", "text": "{me} tries the last question. Nope. Tries again. Nope AGAIN." }, { "who": "narrator", "text": "The rubber has rubbed a hole in the page." }], "heat": 30, "tense": true, "expr": { "me": "worried", "a1": "focus" },
           "choices": [
             { "text": "Scrunch the page up: “This is STUPID!”", "kind": "hot", "to": "hot1" },
             { "text": "I need a minute.", "kind": "minute", "to": "min1" },
@@ -376,9 +376,9 @@
       }
     },
     {
-      "id": "gameover",
-      "title": "Game Over",
-      "blurb": "You lose the card game, and someone does a victory dance.",
+      "id": "lastcard",
+      "title": "The Last Card",
+      "blurb": "Someone else wins the card game, and does a victory dance.",
       "bg": "home",
       "cast": ["me", "a1", "a2"],
       "start": "n1",

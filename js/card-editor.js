@@ -10,6 +10,8 @@ import { avatarSVG } from './avatar.js';
 import { esc, icon, modal, confirmBox, toast } from './ui.js';
 import { captureBlock } from './capture.js';
 import { thenNowHTML, mountThenNow } from './thennow-view.js';
+import { ratePicker } from './train-ui.js';
+import { t } from './i18n.js';
 
 /**
  * Open the editor. opts: { card (to edit) | null, pid (fixed player) | null }.
@@ -63,7 +65,9 @@ export function editCard({ card = null, pid = null } = {}) {
       slotOff[slot]?.();
       const box = m.el.querySelector(`.ce-slot[data-slot=${slot}]`);
       const prev = box.querySelector('.ce-prev');
-      prev.innerHTML = draft[slot]?.media ? thenNowHTML({ [slot]: draft[slot], compact: true }) + `<button class="linkish" data-a="clear" data-slot="${slot}">Remove this clip</button>` : '';
+      const cur = draft[slot];
+      prev.innerHTML = (cur?.media || cur?.rating ? thenNowHTML({ [slot]: cur, compact: true }) : '')
+        + (cur?.media ? `<button class="linkish" data-a="clear" data-slot="${slot}">Remove this clip</button>` : '');
       const unmount = mountThenNow(prev);
       const offCap = captureBlock(box.querySelector('.ce-cap'), {
         owner: { cardId: card?.id || null, slot },
@@ -95,8 +99,15 @@ export function editCard({ card = null, pid = null } = {}) {
       if (a === 'clear') {
         const slot = e.target.closest('[data-slot]').dataset.slot;
         const id = draft[slot]?.media;
+        let rating = draft[slot]?.rating || null;
+        // A finished track's card keeps a Now: removing its only clip asks for a 1–5 rating instead
+        // (no second PIN: this editor is already behind it).
+        if (slot === 'after' && draft.trackId && !rating) {
+          rating = await ratePicker({ title: t('rateInstead'), who: draft.couldnt });
+          if (!rating) { toast('Nothing was removed.'); return; }
+        }
         if (id && fresh.has(id)) { Media.deleteMedia(id).catch(() => {}); fresh.delete(id); }
-        draft[slot] = draft[slot]?.rating ? { ...draft[slot], media: null, kind: null } : null;
+        draft[slot] = rating ? { ...draft[slot], media: null, kind: null, rating } : null;
         paintSlot(slot);
       }
       if (a === 'cancel') m.close();

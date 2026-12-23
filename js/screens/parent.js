@@ -13,6 +13,7 @@ import { t, lang } from '../i18n.js';
 import { TRACK, NOTES } from '../v3-config.js';
 import * as Media from '../media.js';
 import { editCard } from '../card-editor.js';
+import { ratePicker } from '../train-ui.js';
 import { cardHTML, showCard } from './thennow.js';
 import { requirePin, parentUnlocked, touchParent, choosePin, lockParent } from './pin.js';
 import { villageHome, pack, offerFile, PackError } from '../village-pack.js';
@@ -387,9 +388,12 @@ function renderSettings(body) {
   const off = actions(body, {
     exportClips: () => exportClips(),
     delClip: async b => {
-      if (!(await confirmBox({ title: esc(t('deleteClip')) + '?', text: esc(t('deleteClipQ')), yes: t('deleteClip'), no: t('cancel'), yesCls: 'pink' }))) return;
-      await Media.deleteMedia(b.dataset.id).catch(() => {});
-      State.forgetMedia(b.dataset.id);
+      const id = b.dataset.id;
+      const onlyNow = State.isOnlyNow(id); // a finished track keeps a Now: a rating takes the clip's place
+      if (!(await confirmBox({ title: esc(t('deleteClip')) + '?', text: esc(t(onlyNow ? 'deleteNowQ' : 'deleteClipQ')), yes: t(onlyNow ? 'deleteNowYes' : 'deleteClip'), no: t('cancel'), yesCls: 'pink' }))) return;
+      const rating = onlyNow ? await ratePicker({ title: t('rateInstead'), who: State.mediaOwner(id)?.what || '' }) : null;
+      if (!State.forgetMedia(id, { rating })) { toast(esc(t('clipKept'))); return; }
+      await Media.deleteMedia(id).catch(() => {});
       toast(esc(t('clipDeleted')));
       fillClips();
     },
