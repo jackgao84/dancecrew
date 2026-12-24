@@ -237,12 +237,14 @@
   .ap-ic { align-self: center; }
   .ap-best { min-width: 70px; }
 }
-/* Where the card sits in the page grid (.pp-grid lives in app.css; this file loads after it):
-   under the hero on wide screens with the side column spanning both rows; full width on a portrait iPad. */
-@media (min-width: 641px) and (max-width: 899px) { .pp-grid > .pp-progress { grid-column: 1 / -1; } }
-@media (min-width: 900px) {
-  .pp-grid { grid-template-rows: auto 1fr; }
+/* Where the cards sit in the page grid (.pp-grid lives in app.css; this file loads after it). Two columns
+   (iPad): "This week" under the dancer, the side column beside both; "My Arcade progress" under that on
+   wide screens and full width on a portrait iPad. Phones keep the page order: things to do come first. */
+@media (min-width: 641px) {
+  .pp-grid { grid-template-rows: auto auto 1fr; }
   .pp-grid > .pp-hero { grid-row: 1; grid-column: 1; }
-  .pp-grid > .pp-side { grid-row: 1 / span 2; grid-column: 2; }
-  .pp-grid > .pp-progress { grid-row: 2; grid-column: 1; }
+  .pp-grid > .pp-week { grid-row: 2; grid-column: 1; }
+  .pp-grid > .pp-side { grid-row: 1 / span 3; grid-column: 2; }
+  .pp-grid > .pp-progress { grid-row: 3; grid-column: 1; }
 }
+@media (min-width: 641px) and (max-width: 899px) { .pp-grid > .pp-progress { grid-row: 4; grid-column: 1 / -1; } }

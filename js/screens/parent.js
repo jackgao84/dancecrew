@@ -74,8 +74,11 @@ function renderLog(body) {
         <span class="who-av">${avatarSVG(p.avatar, { crop: 'head' })}</span>
         <b>${esc(p.name)}</b><small>${esc(t('ptsToday', { n: R.pointsOn(s, p.id, today) }))}</small>
       </button>`).join('')}</div>
+    <button class="linkish add-note" data-act="addNote" aria-expanded="false" aria-controls="log-notes">${icon('pencil', null, 'inline-ic')} <span>${esc(t('addNote'))}</span></button>
+    <div class="log-notes" id="log-notes" hidden>
     <label class="note-row"><span>${esc(t('noteLabel'))}</span><input class="field note-in" maxlength="140" placeholder="${esc(t('notePh'))}" autocomplete="off"></label>
     <label class="note-row practice-row"><span>${icon('sprout', null, 'inline-ic')} ${esc(t('practiceLabel'))}</span><input class="field practice-in" maxlength="${NOTES.practiceMax}" placeholder="${esc(t('practicePh'))}" autocomplete="off"></label>
+    </div>
     <h2>${esc(t('whatHappened'))}</h2>
     <div class="type-grid">${types.map(ty => `
       <button class="type-btn ${TYPE_COLOR[ty]}" data-act="log" data-type="${ty}">
@@ -86,8 +89,17 @@ function renderLog(body) {
     <p class="muted small center">${esc(t('undoHint'))}</p>`;
   const note = body.querySelector('.note-in');
   const practice = body.querySelector('.practice-in');
+  // Logging is two taps (who, then what). Both optional notes wait behind one link. Closing keeps what was
+  // typed, and the link then says a note is ready, so nothing is ever attached unseen.
+  const noteBox = body.querySelector('.log-notes'), noteLink = body.querySelector('.add-note');
+  const showNotes = open => {
+    noteBox.hidden = !open;
+    noteLink.setAttribute('aria-expanded', open);
+    noteLink.querySelector('span').textContent = t(open ? 'hideNote' : note.value.trim() || practice.value.trim() ? 'noteReady' : 'addNote');
+  };
 
   return actions(body, {
+    addNote: () => { const open = noteBox.hidden; showNotes(open); if (open) note.focus(); },
     training: () => go('#/parent/training'),
     firstCard: async () => { const c = await editCard({}); if (c) go('#/parent/log'); },
     laterCard: () => { State.dismissCardPrompt(); go('#/parent/log'); },
@@ -107,6 +119,7 @@ function renderLog(body) {
       if (res.challengeDone) FX.showcase(State.get().players, { sub: `+${State.get().challenge.bonus} XP to the Crew Pot` });
       note.value = '';
       practice.value = '';
+      showNotes(false);
       showUndo(res.entry, p.name, () => go('#/parent/log'));
       // refresh the "pts today" counters
       const who = body.querySelector(`.who[data-id="${p.id}"] small`);

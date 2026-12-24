@@ -162,7 +162,7 @@ export function runRound(root, opts) {
     if (!g.ok) { phase = 'blocked'; show(reasonCard(g.reason, { back: 'quit', extra: capExtra(g.reason) })); return; }
     const hasAdult = partner && (R.isAdult(player) || R.isAdult(partner));
     const kids = partner ? [player, partner].filter(p => !R.isAdult(p)) : [];
-    const cost = kind === 'practice' ? 'Practice session — free today' : PAY_LABEL[g.pay] + (g.payer && partner && g.pay !== 'adult' ? ` (${State.player(g.payer).name})` : '');
+    const cost = kind === 'practice' ? 'Dance break: free today' : PAY_LABEL[g.pay] + (g.payer && partner && g.pay !== 'adult' ? ` (${State.player(g.payer).name})` : '');
     show(`<div class="intro-card panel white pop-in">
       <span class="intro-ic ${esc(game.color || 'yellow')}">${icon(game.icon || 'star')}</span>
       <h2>${esc(game.title)}</h2>

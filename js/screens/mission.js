@@ -513,7 +513,7 @@ export default function mission(root, pid, missionId) {
     const buddy = lookup('a1') || lookup('a2');
     const recap = RT.recap(run).map(r => `<li class="rc-${r.key}">${icon(r.icon)}<span>${esc(r.text)}</span></li>`).join('');
     const nextBtn = t.practiceReady
-      ? `<button class="btn mint" data-act="practice">${icon('boombox')} Practice time!</button>`
+      ? `<button class="btn mint" data-act="practice">${icon('boombox')} Dance break!</button>`
       : t.resting ? `<button class="btn grape" data-act="rest">${icon('moon')} Done for today</button>`
       : `<button class="btn pink" data-act="done">${icon('check')} Done</button>`;
     dlg.innerHTML = `<div class="results panel yellow pop-in">
@@ -523,7 +523,7 @@ export default function mission(root, pid, missionId) {
       <p>${esc(SCORE[score].line)}</p>
       ${recap ? `<ul class="recap">${recap}</ul>` : ''}
       ${buddy ? `<div class="crew-say"><span class="cl-av">${avatarSVG(buddy.avatar, { crop: 'head', expr: 'grin' })}</span><p><b>${esc(buddy.name)}:</b> “${esc(RT.crewLine(run, endNode))}”</p></div>` : ''}
-      ${!t.goalMet ? `<p class="small"><b>Next:</b> earn 3 real-life points today to unlock your Practice Session.</p>` : ''}
+      ${!t.goalMet ? `<p class="small"><b>Next:</b> earn 3 real-life points today to unlock your dance break.</p>` : ''}
       <div class="row">${nextBtn}</div>
     </div>`;
     if (score >= 2) later(0.3, () => { burst('me', FUN, 30, 'star'); });

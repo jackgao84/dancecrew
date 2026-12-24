@@ -17,7 +17,7 @@ export default function rest(root, pid) {
     </div>
     <div class="panel white rest-card">
       <h1>Great session, ${esc(p.name)}!</h1>
-      <p>Today’s mission and practice are done. Real-life good moves still count all day — every one earns XP and a ticket.</p>
+      <p>Today’s mission and dance break are done. Real-life good moves still count all day — every one earns XP and a ticket.</p>
       <p><b>${R.windDownActive(s) ? 'The Arcade opens again in the morning.' : p.tickets && (R.isAdult(p) || R.playSecondsLeft(s, p) >= 30) ? `The Arcade is open — you have ${p.tickets} ticket${p.tickets === 1 ? '' : 's'}.` : 'Come back tomorrow for a new mission.'}</b></p>
       <div class="row"><button class="btn pink" data-act="player">${icon('back')} My page</button><button class="btn white" data-act="home">${icon('home')} Home</button></div>
     </div>

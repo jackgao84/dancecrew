@@ -612,7 +612,7 @@ textarea.field { resize: vertical; min-height: 80px; }
 .pip { width: 48px; height: 48px; border-radius: 50%; border: var(--line) dashed var(--ink); background: var(--white); display: grid; place-items: center; }
 .pip.on { border-style: solid; background: var(--yellow); animation: pop-in .4s cubic-bezier(.3, 1.8, .5, 1) both; }
 .pip svg.ic { width: 32px; height: 32px; }
-.goal p { flex-basis: 100%; }
+.goal p { flex: 1 1 200px; }
 .task {
   display: flex; align-items: center; gap: 12px; width: 100%; text-align: left;
   background: var(--white); border: var(--line) solid var(--ink); border-radius: 24px; box-shadow: 0 5px 0 var(--ink);
@@ -636,9 +636,12 @@ textarea.field { resize: vertical; min-height: 80px; }
 .week-dots .wd.goal i { background: var(--yellow); }
 .week-dots .wd i svg.ic { width: 70%; height: 70%; }
 .week-dots .wd.today b { background: var(--ink); color: var(--white); border-radius: 99px; padding: 0 8px; }
-.pp-links { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.pp-links .big-link { flex-direction: column; text-align: center; position: relative; }
-.pp-links .big-link .tag.new { position: absolute; top: -12px; right: 10px; }
+/* The Arcade on its own row, then three small tiles. */
+.pp-links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.pp-links .big-link { flex-direction: column; justify-content: center; gap: 4px; text-align: center; position: relative; min-height: 96px; padding: 10px 6px; }
+.pp-links .big-link > svg.ic { width: 44px; height: 44px; }
+.pp-links .big-link b { font-size: 19px; line-height: 1.15; }
+.pp-links .big-link .tag.new { position: absolute; top: -14px; right: -6px; font-size: 14px; }
 .panel.grape .big-link small, .big-link.grape small { color: var(--white); }
 
 /* =========================================================
@@ -693,6 +696,9 @@ textarea.field { resize: vertical; min-height: 80px; }
 .who.on { background: var(--yellow); transform: translateY(3px); box-shadow: 0 2px 0 var(--ink); outline: 4px solid var(--pink); outline-offset: 2px; }
 .who-av { width: 62px; height: 62px; border-radius: 50%; overflow: hidden; background: var(--sky-l); border: 3px solid var(--ink); display: block; flex: none; }
 .note-row { display: flex; flex-direction: column; gap: 6px; font-weight: 800; }
+.note-row > span { display: flex; align-items: center; gap: 6px; }
+.add-note { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; font-size: 17px; padding: 8px 4px; }
+.log-notes { display: flex; flex-direction: column; gap: 12px; }
 .type-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .type-btn {
   position: relative; display: flex; align-items: center; gap: 14px; text-align: left;

@@ -98,12 +98,12 @@ export default function player(root, pid) {
     ? `<button class="task done" data-act="doneToday">${icon('check')}<span><b>Today’s mission</b><small>Done — nice work!</small></span></button>`
     : `<button class="task ready" data-act="mission">${icon('flame')}<span><b>Today’s mission</b><small>${nm ? esc(nm.title) : 'Replay a favourite'}</small></span>${nm ? '<span class="tag new">NEW</span>' : ''}</button>`;
   const practiceBtn = td.practiceDone
-    ? `<button class="task done" data-act="doneToday">${icon('check')}<span><b>Practice session</b><small>${td.practiceSaved ? 'Done! Today’s is saved for tomorrow' : 'Done for today'}</small></span></button>`
+    ? `<button class="task done" data-act="doneToday">${icon('check')}<span><b>Dance break</b><small>${td.practiceSaved ? 'Done! Today’s is saved for tomorrow' : 'Done for today'}</small></span></button>`
     : td.practiceSaved
-      ? `<button class="task saved" data-act="practiceSaved">${icon('moon')}<span><b>Practice session</b><small>Earned! Saved for tomorrow</small></span></button>`
+      ? `<button class="task saved" data-act="practiceSaved">${icon('moon')}<span><b>Dance break</b><small>Earned! Saved for tomorrow</small></span></button>`
     : td.practiceReady
-      ? `<button class="task ready" data-act="practice">${icon('boombox')}<span><b>Practice session</b><small>Unlocked! Let’s groove</small></span><span class="tag new">GO</span></button>`
-      : `<button class="task locked" data-act="practiceLocked">${icon('lock')}<span><b>Practice session</b><small>Unlocks at 3 real-life points today</small></span></button>`;
+      ? `<button class="task ready" data-act="practice">${icon('boombox')}<span><b>Dance break</b><small>Unlocked! Let’s groove</small></span><span class="tag new">GO</span></button>`
+      : `<button class="task locked" data-act="practiceLocked">${icon('lock')}<span><b>Dance break</b><small>Unlocks at 3 real-life points today</small></span></button>`;
   const pending = R.pendingTickets(s, p.id);
   const capped = !R.isAdult(p) && R.playSecondsLeft(s, p) < 30;
   const arcadeOpen = !R.windDownActive(s) && !capped;
@@ -119,7 +119,7 @@ export default function player(root, pid) {
     </header>
 
     ${!p.designed ? `<button class="banner panel pink" data-act="closet">${icon('shirt')}<b>Design your look!</b><span>Tap here to make your dancer</span></button>` : ''}
-    ${td.resting ? `<button class="banner panel grape" data-act="rest">${icon('moon')}<b>Today’s crew session is done!</b><span>Mission and practice — great work.</span></button>` : ''}
+    ${td.resting ? `<button class="banner panel grape" data-act="rest">${icon('moon')}<b>Today’s crew session is done!</b><span>Mission and dance break: great work.</span></button>` : ''}
 
     <div class="pp-grid">
       <section class="pp-hero panel sky-l">
@@ -146,19 +146,19 @@ export default function player(root, pid) {
 
       ${trainPanel(p)}
 
+      <section class="pp-links">
+        <button class="big-link panel orange-l arcade-link" data-act="arcade">${icon('boombox')}<span><b>Arcade</b><small>${esc(arcadeSub)}</small></span>${p.warmupDay !== td.day && arcadeOpen ? '<span class="tag new">PLAY</span>' : ''}</button>
+        <button class="big-link panel pink" data-act="closet">${icon('shirt')}<b>Closet</b>${p.newItems.length ? '<span class="tag new">NEW</span>' : ''}</button>
+        <button class="big-link panel grape" data-act="moves">${icon('note', '#FFD23F')}<b>Moves</b></button>
+        <button class="big-link panel yellow thennow-link" data-act="thennow">${icon('thennow')}<b>Then → Now</b></button>
+      </section>
+      </div>
+
       <section class="pp-week panel mint-l">
         <h2>This week</h2>
         <div class="week-dots">${wk.perDay.map((pts, i) => `<span class="wd ${pts >= 3 ? 'goal' : pts > 0 ? 'some' : ''} ${i === todayIdx ? 'today' : ''}"><b>${DOW[i]}</b><i>${pts >= 3 ? icon('star') : pts || ''}</i></span>`).join('')}</div>
         <p class="small"><b>${wk.total} points</b> this week · ${wk.goalDays} goal day${wk.goalDays === 1 ? '' : 's'}. Every week is a fresh start!</p>
       </section>
-
-      <section class="pp-links">
-        <button class="big-link panel pink" data-act="closet">${icon('shirt')}<span><b>Closet</b><small>${p.newItems.length ? p.newItems.length + ' new!' : 'Change your look'}</small></span>${p.newItems.length ? '<span class="tag new">NEW</span>' : ''}</button>
-        <button class="big-link panel grape" data-act="moves">${icon('note', '#FFD23F')}<span><b>Moves</b><small>${moves.length} of 8 unlocked</small></span></button>
-        <button class="big-link panel yellow thennow-link" data-act="thennow">${icon('thennow')}<span><b>Then → Now</b><small>What practice changed</small></span></button>
-        <button class="big-link panel orange-l arcade-link" data-act="arcade">${icon('boombox')}<span><b>Arcade</b><small>${esc(arcadeSub)}</small></span>${p.warmupDay !== td.day && arcadeOpen ? '<span class="tag new">PLAY</span>' : ''}</button>
-      </section>
-      </div>
       ${progressSection(p)}
     </div>
   </main>`);

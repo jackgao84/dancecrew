@@ -967,7 +967,7 @@ function createBeatBattle(host, ctx) {
     ctx.end({
       ...res,
       moveUses: { ...moveHits },
-      title: ctx.kind === 'practice' ? 'Practice session complete!' : undefined,
+      title: ctx.kind === 'practice' ? 'Dance break complete!' : undefined,
       extra: chips.length ? `<div class="bb-end">${chips.join('')}</div>` : '',
     });
   }

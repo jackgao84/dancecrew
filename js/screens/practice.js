@@ -1,4 +1,4 @@
-// Practice Session (#/practice/<pid>): the v1 daily reward, now a round of Beat Battle in the
+// Dance break (#/practice/<pid>; "practice" in the code): the v1 daily reward, now a round of Beat Battle in the
 // round shell. Free once a day after 3 real-life points; the round gate handles carry-over and
 // wind-down, and practice never uses a ticket.
 import * as State from '../state.js';
@@ -15,6 +15,6 @@ export default function practice(root, pid) {
   };
   return runRound(root, {
     game: beat, player: p, kind: 'practice', onExit: exit,
-    introLine: 'Practice time! Tap, hold and flick to the beat.',
+    introLine: 'Dance break! Tap, hold and flick to the beat.',
   });
 }
