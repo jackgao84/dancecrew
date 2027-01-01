@@ -1,5 +1,7 @@
 // Shared helpers for the iPad checks: error capture, a seeded family, layout checks.
 import { expect } from '@playwright/test';
+import fs from 'node:fs';
+import path from 'node:path';
 
 export const QS = '?mute&seed=7&speed=3';
 
@@ -72,7 +74,7 @@ export function CHECK(minTap) {
     const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
     if (cy > 0 && cy < vh && cx > 0 && cx < vw) {
       const top = document.elementFromPoint(cx, cy);
-      if (top && !el.contains(top) && !top.contains(el) && getComputedStyle(top).pointerEvents !== 'none' && !top.closest('label')?.contains(el)) {
+      if (top && !el.contains(top) && !top.contains(el) && getComputedStyle(top).pointerEvents !== 'none' && !top.closest('.toast')) { // a toast is brief and moves on
         const tcls = String(top.className?.baseVal ?? top.className).split(/\s+/).slice(0, 2).join('.');
         say('control-covered', el, 'under ' + top.tagName.toLowerCase() + (tcls ? '.' + tcls : ''));
       }
@@ -110,6 +112,7 @@ export class Sweep {
     this.page = page; this.info = testInfo; this.errs = watch(page); this.hard = []; this.soft = []; this.visited = [];
   }
   async look(where, { minTap = 40 } = {}) {
+    await calm(this.page);
     let c;
     try { c = await this.page.evaluate(CHECK, minTap); } catch (e) { c = { issues: [{ kind: 'check-failed', el: '', text: e.message.slice(0, 160), rect: [] }], hash: '' }; }
     const seen = new Set();
@@ -136,14 +139,29 @@ export class Sweep {
   async finish(where = 'end') {
     const errors = this.takeErrors(where);
     this.errorsAll = (this.errorsAll || []).concat(errors);
-    await this.info.attach('sweep.json', { body: JSON.stringify({ hard: this.hard, soft: this.soft, errors: this.errorsAll, visited: this.visited }, null, 1), contentType: 'application/json' });
+    const body = JSON.stringify({ test: this.info.title, project: this.info.project.name, hard: this.hard, soft: this.soft, errors: this.errorsAll, visited: this.visited, log: this.log || [] }, null, 1);
+    const dir = path.join(this.info.config.rootDir, '..', 'results', 'sweep');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, `${this.info.project.name}--${this.info.title.replace(/[^a-z0-9]+/gi, '-').slice(0, 60)}.json`), body);
     expect.soft(this.errorsAll, 'no uncaught or console errors, no failed loads').toEqual([]);
     expect.soft(this.hard, 'no sideways scroll, nothing cut off, covered or off screen').toEqual([]);
   }
+  note(line) { (this.log ||= []).push(line); }
   collect(where) { this.errorsAll = (this.errorsAll || []).concat(this.takeErrors(where)); }
 }
 
 export const settle = (page, ms = 900) => page.waitForTimeout(ms);
+
+/** Waits for pop-in animations, toasts and celebrations to finish, so only what stays on screen is checked. */
+export async function calm(page) {
+  await page.evaluate(async () => {
+    const until = Date.now() + 6000;
+    const busy = () => document.querySelector('.celebrate');
+    while (busy() && Date.now() < until) await new Promise(r => setTimeout(r, 200));
+    const anims = document.getAnimations().filter(a => { const t = a.effect?.getComputedTiming?.(); return t && Number.isFinite(t.endTime) && a.playState === 'running'; });
+    await Promise.race([Promise.all(anims.map(a => a.finished.catch(() => {}))), new Promise(r => setTimeout(r, 2000))]);
+  }).catch(() => {});
+}
 export async function go(page, hash, ms = 1100) {
   await page.evaluate(h => { location.hash = '#/' + h; }, hash);
   await settle(page, ms);

@@ -37,18 +37,22 @@ jobs:
       - name: Play through
         working-directory: .github/ipad-checks
         run: npx playwright test --project=${{ matrix.project }}
-      - name: Summary of layout notes and issues
+      - name: Summary (issues fail the test; notes are for a person to judge)
         if: always()
         working-directory: .github/ipad-checks
         run: |
           node -e '
-            const r = require("./results/report.json");
-            const walk = s => [...(s.specs||[]).flatMap(sp => sp.tests.map(t => ({ title: sp.title, status: t.results.at(-1)?.status, out: (t.results.at(-1)?.stdout||[]).map(x=>x.text||"").join("") }))), ...(s.suites||[]).flatMap(walk)];
-            const all = r.suites.flatMap(walk);
-            for (const t of all) console.log((t.status==="passed"?"PASS ":"FAIL ") + t.title);
-            const lines = all.flatMap(t => t.out.split("\n")).filter(l => /^(ISSUE|ERROR) /.test(l));
-            console.log("\n" + lines.length + " issue/error lines"); console.log([...new Set(lines)].join("\n"));
-          ' || true
+            const fs = require("fs"), dir = "results/sweep";
+            const files = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
+            for (const f of files) {
+              const r = JSON.parse(fs.readFileSync(dir + "/" + f, "utf8"));
+              console.log("TEST " + r.project + " | " + r.test + " | hard " + r.hard.length + " | errors " + r.errors.length + " | notes " + r.soft.length);
+              for (const l of r.log) console.log("LOG " + r.project + " | " + l);
+              for (const l of r.errors) console.log("ERROR " + l);
+              for (const l of r.hard) console.log("ISSUE " + l);
+              for (const l of r.soft) console.log("NOTE " + l);
+            }
+          '
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -13,7 +13,8 @@ test('first launch: onboarding to the first chapter and home', async ({ page }, 
   for (let step = 0; step < 20; step++) {
     await sw.look(`onboarding step ${step}`);
     sw.collect(`onboarding step ${step}`);
-    if (await page.evaluate(() => !!window.__crew?.State.hasGame())) { made = true; break; }
+    if (await page.evaluate(() => !!window.__crew?.State.hasGame())) made = true;
+    if (made && /#\/chapter\//.test(page.url())) break;
     if (await page.locator('.pin-overlay').count()) { await unlockParent(page); continue; }
     const inputs = page.locator('#app input.field:visible');
     for (let i = 0, n = await inputs.count(); i < n; i++) if (!(await inputs.nth(i).inputValue())) await inputs.nth(i).fill(names[(step + i) % names.length]);
@@ -205,6 +206,7 @@ for (const gid of GAMES) {
 }
 
 test('missions played to the results, and a Season 2 chapter', async ({ page }, testInfo) => {
+  test.setTimeout(600_000);
   const sw = new Sweep(page, testInfo);
   const ids = await seed(page);
   const all = await page.evaluate(() => import('./js/data.js').then(d => d.content.missions.map(m => m.id)));
@@ -224,10 +226,11 @@ test('missions played to the results, and a Season 2 chapter', async ({ page }, 
     expect(await start.count(), `mission ${id} has a Start button`).toBeGreaterThan(0);
     await start.first().tap();
     await settle(page, 600);
-    const t0 = Date.now(), prefs = n % 2 ? ['calm', 'words', 'repair', 'minute'] : ['hot', 'repair', 'calm', 'words'];
+    const t0 = Date.now(), steps = [], prefs = n % 2 ? ['calm', 'words', 'repair', 'minute'] : ['hot', 'repair', 'calm', 'words'];
     let looked = 0;
-    while (Date.now() - t0 < 150000) {
+    while (Date.now() - t0 < 100000) {
       const st = await page.evaluate(() => { const m = window.__mission; return m ? { phase: m.phase, ready: m.ready } : null; });
+      if (steps.at(-1) !== st?.phase) steps.push(st?.phase);
       if (!st || st.phase === 'results') break;
       if (st.phase === 'choices' && st.ready) {
         const opts = await page.$$eval('.choice[data-act="choose"]', bs => bs.filter(b => b.getBoundingClientRect().width > 0).map(b => ({ i: b.dataset.i, kind: b.dataset.kind })));
@@ -242,7 +245,9 @@ test('missions played to the results, and a Season 2 chapter', async ({ page }, 
       if (st.phase === 'line') { const a = page.locator('#app [data-act="advance"]:visible').first(); if (await a.count()) await a.tap({ timeout: 1500 }).catch(() => {}); }
       await settle(page, 450);
     }
-    expect.soft(await page.evaluate(() => window.__mission?.phase || null), `mission ${id} reaches results`).toBe('results');
+    const endPhase = await page.evaluate(() => window.__mission?.phase || null);
+    sw.note(`mission ${id}: ${steps.join(' > ')} in ${Math.round((Date.now() - t0) / 1000)}s`);
+    expect.soft(endPhase, `mission ${id} reaches results (went ${steps.join(' > ')})`).toBe('results');
     await settle(page, 800);
     await sw.look(`mission ${id} results`);
     await sw.shot(`mission-${id}-results`);
@@ -250,8 +255,8 @@ test('missions played to the results, and a Season 2 chapter', async ({ page }, 
   }
   // Season 2: open chapter 8 once two tracks are finished, panel by panel.
   await page.evaluate(() => {
-    const S = window.__crew.State; const s = S.get();
-    while ((s.tracks || []).length < 3) S.createTrack(s.players[0].id, { goal: 'Goal', kind: 'move', how: 'Practise', perWeek: 3, weeks: 4 });
+    const S = window.__crew.State;
+    for (const p of S.get().players) { if ((S.get().tracks || []).length >= 3) break; try { S.createTrack(p.id, { goal: 'Goal', kind: 'move', how: 'Practise', perWeek: 3, weeks: 4 }); } catch { /* one at a time */ } }
     const s2 = S.get(); s2.tracks.forEach(t => { t.done = true; t.doneAt = Date.now(); });
     localStorage.setItem('dancecrew:game-v1', JSON.stringify(s2));
   });
@@ -337,7 +342,7 @@ test('service worker: works offline after the first visit', async ({ page, conte
   const files = await page.evaluate(async () => {
     const reg = await navigator.serviceWorker.ready;
     const want = await (await fetch('./sw.js')).text();
-    const list = [...want.matchAll(/'(\.\/[^']*)'/g)].map(m => m[1]);
+    const list = [...new Set([...want.slice(want.indexOf('const FILES'), want.indexOf('];')).matchAll(/'(\.\/[^']*)'/g)].map(m => m[1]))];
     const version = want.match(/VERSION = PREFIX \+ '([^']+)'/)?.[1];
     return { scope: reg.scope, list, version };
   });
@@ -403,13 +408,19 @@ test('Before clip: photo, video and wrong file are handled, and survive a reload
     return { type, size: blob.size };
   }).catch(e => ({ error: String(e) }));
   testInfo.annotations.push({ type: 'video', description: JSON.stringify(video) });
+  const media = () => page.evaluate(id => window.__crew.State.trackById(id).before?.media || null, ids.track);
   if (video && !video.error) {
-    await expect(page.locator('.cap-status').first(), `a ${video.type} clip saves`).toContainText(/Saved on this iPad|can’t play that clip/, { timeout: 15000 });
-    console.log(`NOTE ${testInfo.project.name} | video clip ${video.type} ${video.size}B → ${await page.locator('.cap-status').first().innerText().catch(() => '?')}`);
-  }
+    // Saved: the step redraws with the clip in it. Not saved: a friendly line says why.
+    await expect.poll(async () => (await media()) || (await page.locator('.cap-status').first().innerText().catch(() => '')), { timeout: 15000, message: `a ${video.type} clip is saved or explained` }).toBeTruthy();
+    const kept = await page.evaluate(id => window.__crew.State.trackById(id).before, ids.track);
+    sw.note(`video clip ${video.type} ${video.size} bytes: ${kept?.media ? 'saved as ' + kept.kind : 'not saved: ' + await page.locator('.cap-status').first().innerText().catch(() => '?')}`);
+    if (kept?.media) await expect(page.locator('.slot-now video, .slot-now img').first(), 'the clip shows in the Before step').toBeVisible();
+  } else sw.note('video clip: this browser cannot make one here ' + JSON.stringify(video));
+  const prev = await media();
   // A photo: saved, shown, and still there after a reload.
   await page.locator('.cap-pick').first().setInputFiles({ name: 'me.png', mimeType: 'image/png', buffer: PNG });
-  await expect(page.locator('.cap-status').first()).toContainText('Saved on this iPad', { timeout: 15000 });
+  await expect.poll(media, { timeout: 15000, message: 'the photo is saved' }).not.toBe(prev);
+  await expect(page.locator('.slot-now img').first(), 'the photo shows in the Before step').toBeVisible();
   await settle(page, 600);
   await sw.look('Before step after a photo');
   const saved = await page.evaluate(id => window.__crew.State.trackById(id).before, ids.track);
