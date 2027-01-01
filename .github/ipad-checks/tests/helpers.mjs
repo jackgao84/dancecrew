@@ -164,7 +164,7 @@ export async function calm(page) {
     const busy = () => document.querySelector('.celebrate');
     while (busy() && Date.now() < until) {
       await new Promise(r => setTimeout(r, 200));
-      if (busy() && Date.now() - since > 3500) { busy().dispatchEvent(new MouseEvent('click', { bubbles: true })); busy().dispatchEvent(new PointerEvent('pointerup', { bubbles: true })); since = Date.now(); }
+      if (busy() && Date.now() - since > 3500) { (busy().querySelector('[data-close]') || busy()).dispatchEvent(new MouseEvent('click', { bubbles: true })); since = Date.now(); }
     }
     const anims = document.getAnimations().filter(a => { const t = a.effect?.getComputedTiming?.(); return t && Number.isFinite(t.endTime) && a.playState === 'running'; });
     await Promise.race([Promise.all(anims.map(a => a.finished.catch(() => {}))), new Promise(r => setTimeout(r, 2000))]);
