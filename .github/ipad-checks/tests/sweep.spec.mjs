@@ -1,0 +1,426 @@
+// Plays Dance Crew at iPad size the way a child would, and checks each screen for errors and layout problems.
+import { test, expect } from '@playwright/test';
+import { Sweep, seed, go, settle, unlockParent, QS } from './helpers.mjs';
+
+test.describe.configure({ mode: 'default' });
+
+test('first launch: onboarding to the first chapter and home', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  await page.goto(QS);
+  await settle(page, 1500);
+  const names = ['The Dance Crew', 'The Groove Squad', 'Aria', 'Jayden', 'Dad', 'Mum', 'Grandma'];
+  let made = false;
+  for (let step = 0; step < 20; step++) {
+    await sw.look(`onboarding step ${step}`);
+    sw.collect(`onboarding step ${step}`);
+    if (await page.evaluate(() => !!window.__crew?.State.hasGame())) { made = true; break; }
+    if (await page.locator('.pin-overlay').count()) { await unlockParent(page); continue; }
+    const inputs = page.locator('#app input.field:visible');
+    for (let i = 0, n = await inputs.count(); i < n; i++) if (!(await inputs.nth(i).inputValue())) await inputs.nth(i).fill(names[(step + i) % names.length]);
+    const btn = page.locator('#app [data-act="next"]:visible, #app [data-act="pin"]:visible, #app [data-act="go"]:visible').last();
+    if (!(await btn.count())) break;
+    await expect(btn, `a next button on onboarding step ${step}`).toBeEnabled();
+    await btn.tap();
+    await settle(page);
+  }
+  expect(made, 'onboarding creates the family').toBe(true);
+  await settle(page, 1200);
+  expect(page.url()).toContain('#/chapter/1');
+  // Tap through the first chapter comic.
+  for (let i = 0; i < 16; i++) {
+    const nx = page.locator('#app .comic-nav [data-act="next"]:visible');
+    if (!(await nx.count())) break;
+    await sw.look(`chapter 1 panel ${i + 1}`);
+    await nx.first().tap();
+    await settle(page, 700);
+  }
+  await sw.look('chapter 1 end');
+  await sw.shot('chapter-1-end');
+  // Reload: the family is still there and home opens.
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
+  await go(page, 'home');
+  await expect(page.locator('#app [data-act="player"]').first()).toBeVisible();
+  expect(await page.locator('#app [data-act="player"]').count()).toBe(5);
+  await sw.look('home after onboarding');
+  await sw.shot('home');
+  await sw.finish();
+});
+
+test('home: every tile a child can tap', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  await go(page, 'home');
+  await sw.look('home');
+  await sw.shot('home');
+  const acts = await page.$$eval('#app [data-act]', bs => bs.filter(b => b.getBoundingClientRect().width > 0).map((b, i) => ({ i, act: b.dataset.act, id: b.dataset.id || '' })));
+  for (const a of acts) {
+    if (a.act === 'village' || a.act === 'sound') continue; // village leaves the app; sound is a toggle
+    await go(page, 'home', 600);
+    const sel = `#app [data-act="${a.act}"]${a.id ? `[data-id="${a.id}"]` : ''}`;
+    await page.locator(sel).first().tap();
+    await settle(page, 1000);
+    if (a.act === 'parent') await unlockParent(page);
+    await sw.look(`home → ${a.act}${a.id === ids.hero ? ' (Aria)' : a.id === ids.sib ? ' (Jayden)' : a.id ? ' (grown-up)' : ''}`);
+    sw.collect(`home → ${a.act}`);
+  }
+  // Aria's page: every link on it.
+  await go(page, `player/${ids.hero}`);
+  await sw.shot('player-page');
+  const pacts = await page.$$eval('#app [data-act]', bs => [...new Set(bs.filter(b => b.getBoundingClientRect().width > 0).map(b => b.dataset.act))]);
+  for (const act of pacts) {
+    if (['home'].includes(act)) continue;
+    await go(page, `player/${ids.hero}`, 700);
+    const b = page.locator(`#app [data-act="${act}"]:visible`).first();
+    if (!(await b.count())) continue;
+    await b.tap();
+    await settle(page, 1000);
+    await unlockParent(page);
+    await sw.look(`Aria's page → ${act}`);
+    await page.keyboard.press('Escape').catch(() => {});
+    sw.collect(`Aria's page → ${act}`);
+  }
+  await sw.finish();
+});
+
+test('every screen by address, with a lived-in family', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  const content = await page.evaluate(async () => {
+    const m = await (await fetch('./data/missions.json')).json();
+    const st = await (await fetch('./data/story.json')).json();
+    return { missions: (m.missions || []).map(x => x.id).filter(Boolean), chapters: (st.chapters || []).length };
+  });
+  expect(content.missions.length, 'missions.json has missions').toBeGreaterThan(5);
+  expect(content.chapters, 'story.json has Season 1 and 2 chapters').toBeGreaterThanOrEqual(9);
+  const routes = [
+    'home', `player/${ids.hero}`, `player/${ids.sib}`, `closet/${ids.hero}`, `moves/${ids.hero}`, 'story',
+    ...Array.from({ length: content.chapters }, (_, i) => `chapter/${i + 1}`),
+    ...content.missions.map(id => `mission/${ids.hero}/${id}`),
+    `practice/${ids.hero}`, 'wall', `rewards/${ids.hero}`, `rest/${ids.hero}`, `arcade/${ids.hero}`, `arcade/${ids.sib}`,
+    `calibrate/${encodeURIComponent('/arcade/' + ids.hero)}`, `train/${ids.hero}`, `train/${ids.hero}/new`,
+    ...(ids.track ? [`track/${ids.track}`] : []), `thennow/${ids.hero}`, 'studio', 'studio/edit/new',
+  ];
+  for (const r of routes) {
+    const label = r.replace(ids.hero, 'Aria').replace(ids.sib, 'Jayden').replace(ids.track || '~', 'track');
+    await go(page, r);
+    await sw.look(label);
+    sw.collect(label);
+  }
+  const stories = await page.evaluate(() => (window.__crew.State.get().studio?.stories || []).map(s => s.id));
+  expect(stories.length, 'the Story Studio starter story is there').toBeGreaterThan(0);
+  for (const r of [`studio/play/${stories[0]}`, `studio/edit/${stories[0]}`]) { await go(page, r); await sw.look(r.split('/').slice(0, 2).join(' ')); sw.collect(r); }
+  await sw.finish();
+});
+
+test('parent mode and settings', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  await seed(page);
+  await go(page, 'home');
+  await page.locator('#app [data-act="parent"]').first().tap();
+  await settle(page, 800);
+  await sw.look('PIN pad');
+  await unlockParent(page);
+  await expect(page).toHaveURL(/#\/parent/);
+  for (const r of ['parent', 'parent/log', 'parent/rewards', 'parent/history', 'parent/challenge', 'parent/training', 'parent/settings']) {
+    await go(page, r);
+    await unlockParent(page);
+    await sw.look(r);
+    sw.collect(r);
+  }
+  await sw.shot('settings');
+  // The Add a note link opens and closes.
+  await go(page, 'parent/log');
+  const addNote = page.locator('#app [data-act="addNote"]');
+  if (await addNote.count()) { await addNote.tap(); await settle(page, 500); await sw.look('parent/log with note open'); }
+  await sw.finish();
+});
+
+const GAMES = ['beat', 'dash', 'spark', 'showdown', 'combo'];
+for (const gid of GAMES) {
+  test(`arcade game: ${gid}, tapped then played to the end`, async ({ page }, testInfo) => {
+    const sw = new Sweep(page, testInfo);
+    const ids = await seed(page);
+    const g = await page.evaluate(async id => { const r = await import('./js/games/registry.js'); const g = r.gameById(id); return g && { ready: !!g.ready, kind: g.kind, tiers: (g.tiers || []).map(t => t.id) }; }, gid);
+    expect(g, `${gid} is in the registry`).toBeTruthy();
+    test.skip(!g.ready, `${gid} is not switched on`);
+    const tiers = g.tiers.length ? g.tiers : [null];
+    for (const tier of tiers) {
+      const tag = gid + (tier ? ` (${tier})` : '');
+      // Go the way a child does: Aria's Arcade, then the game's tile.
+      await go(page, `arcade/${ids.hero}`);
+      const route = g.kind === 'coop' ? `play/${gid}/${ids.hero}/${ids.sib}` : `play/${gid}/${ids.hero}`;
+      await go(page, route, 1300);
+      if (tier) { const t = page.locator(`[data-act="tier"][data-tier="${tier}"]`); if (await t.count()) { await t.tap(); await settle(page, 400); } }
+      await sw.look(`${tag} start card`);
+      const start = page.locator('[data-act="start"]');
+      const blocked = await page.evaluate(() => document.querySelector('.reason-card')?.dataset.reason || '');
+      expect(await start.count(), `${tag} has a Let's go button (blocked: ${blocked})`).toBeGreaterThan(0);
+      await start.first().tap();
+      await page.waitForFunction(() => window.__game?.phase === 'playing', null, { timeout: 15000 });
+      await settle(page, 1500);
+      await sw.look(`${tag} playing`);
+      await sw.shot(`${tag}-playing`);
+      // Taps like a child: the game's own buttons, then the middle of the stage.
+      for (let i = 0; i < 8; i++) {
+        const b = page.locator('.game-host button:visible, .game-host [data-act]:visible, .game-host [role=button]:visible');
+        const n = await b.count();
+        if (n) await b.nth(i % n).tap({ timeout: 1500 }).catch(() => {});
+        else {
+          const box = await page.locator('.game-host').boundingBox();
+          if (box) await page.touchscreen.tap(box.x + box.width * (0.3 + 0.1 * (i % 5)), box.y + box.height * 0.6);
+        }
+        await settle(page, 300);
+        if (await page.evaluate(() => window.__game?.phase !== 'playing')) break;
+      }
+      const t0 = Date.now();
+      let mid = false;
+      while (Date.now() - t0 < 150000) {
+        const ph = await page.evaluate(() => window.__game?.phase);
+        if (ph === 'ended' || ph === 'left' || !ph) break;
+        if (!mid && Date.now() - t0 > 5000) { mid = true; await sw.look(`${tag} mid-round`); }
+        await page.evaluate(() => window.__game?.autoplay?.());
+        await settle(page, 1200);
+      }
+      const phase = await page.evaluate(() => window.__game?.phase);
+      expect.soft(phase, `${tag} round reaches its end card`).toBe('ended');
+      await settle(page, 800);
+      await sw.look(`${tag} end card`);
+      await sw.shot(`${tag}-end`);
+      if (phase === 'ended') await expect.soft(page.locator('[data-act="again"], [data-act="quit"], [data-act="arcade"]').first(), `${tag} end card has a way on`).toBeVisible();
+      sw.collect(tag);
+    }
+    // Pausing mid-round shows the pause card.
+    await go(page, `arcade/${ids.hero}`);
+    await go(page, g.kind === 'coop' ? `play/${gid}/${ids.hero}/${ids.sib}` : `play/${gid}/${ids.hero}`, 1200);
+    const start = page.locator('[data-act="start"]');
+    if (await start.count()) {
+      await start.first().tap();
+      await settle(page, 1500);
+      const leave = page.locator('[data-act="leave"]:visible');
+      if (await leave.count()) { await leave.first().tap(); await settle(page, 700); await sw.look(`${gid} pause card`); }
+    }
+    await sw.finish();
+  });
+}
+
+test('missions played to the results, and a Season 2 chapter', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  const all = await page.evaluate(() => import('./js/data.js').then(d => d.content.missions.map(m => m.id)));
+  const pick = [...new Set([all[0], 'keepgoing', 'lastcard', all[all.length - 1]])].filter(id => all.includes(id));
+  for (const [n, id] of pick.entries()) {
+    await go(page, 'home', 400);
+    await page.evaluate(() => { for (const p of window.__crew.State.get().players) p.missionDay = null; });
+    // The first one the way a child gets there: Aria's page, Today's mission.
+    if (n === 0) {
+      await go(page, `player/${ids.hero}`);
+      await page.locator('#app [data-act="mission"]').first().tap();
+      await settle(page, 1200);
+      await sw.look('today’s mission (from Aria’s page)');
+    }
+    await go(page, `mission/${ids.hero}/${id}`, 1200);
+    const start = page.locator('#app [data-act="start"]:visible');
+    expect(await start.count(), `mission ${id} has a Start button`).toBeGreaterThan(0);
+    await start.first().tap();
+    await settle(page, 600);
+    const t0 = Date.now(), prefs = n % 2 ? ['calm', 'words', 'repair', 'minute'] : ['hot', 'repair', 'calm', 'words'];
+    let looked = 0;
+    while (Date.now() - t0 < 150000) {
+      const st = await page.evaluate(() => { const m = window.__mission; return m ? { phase: m.phase, ready: m.ready } : null; });
+      if (!st || st.phase === 'results') break;
+      if (st.phase === 'choices' && st.ready) {
+        const opts = await page.$$eval('.choice[data-act="choose"]', bs => bs.filter(b => b.getBoundingClientRect().width > 0).map(b => ({ i: b.dataset.i, kind: b.dataset.kind })));
+        if (opts.length) {
+          if (looked++ < 2) await sw.look(`mission ${id} choices`);
+          const o = prefs.map(k => opts.find(x => x.kind === k)).find(Boolean) || opts[0];
+          await page.locator(`.choice[data-act="choose"][data-i="${o.i}"]`).first().tap({ timeout: 2000 }).catch(() => {});
+          await settle(page, 600);
+          continue;
+        }
+      }
+      if (st.phase === 'line') { const a = page.locator('#app [data-act="advance"]:visible').first(); if (await a.count()) await a.tap({ timeout: 1500 }).catch(() => {}); }
+      await settle(page, 450);
+    }
+    expect.soft(await page.evaluate(() => window.__mission?.phase || null), `mission ${id} reaches results`).toBe('results');
+    await settle(page, 800);
+    await sw.look(`mission ${id} results`);
+    await sw.shot(`mission-${id}-results`);
+    sw.collect(`mission ${id}`);
+  }
+  // Season 2: open chapter 8 once two tracks are finished, panel by panel.
+  await page.evaluate(() => {
+    const S = window.__crew.State; const s = S.get();
+    while ((s.tracks || []).length < 3) S.createTrack(s.players[0].id, { goal: 'Goal', kind: 'move', how: 'Practise', perWeek: 3, weeks: 4 });
+    const s2 = S.get(); s2.tracks.forEach(t => { t.done = true; t.doneAt = Date.now(); });
+    localStorage.setItem('dancecrew:game-v1', JSON.stringify(s2));
+  });
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
+  await go(page, 'story');
+  await sw.look('story list, Season 2 open');
+  const open = await page.evaluate(async () => { const R = await import('./js/rules.js'); const { content } = await import('./js/data.js'); return [7, 8, 9].map(k => R.chapterOpen(window.__crew.State.get(), k, content.story)); });
+  expect.soft(open, 'chapters 7 to 9 open after three finished tracks').toEqual([true, true, true]);
+  await go(page, 'chapter/8', 1200);
+  for (let i = 0; i < 16; i++) {
+    const nx = page.locator('#app .comic-nav [data-act="next"]:visible');
+    if (!(await nx.count())) break;
+    await sw.look(`chapter 8 panel ${i + 1}`);
+    await nx.first().tap();
+    await settle(page, 700);
+  }
+  await sw.look('chapter 8 end');
+  await sw.shot('chapter-8-end');
+  await sw.finish();
+});
+
+test('progress is saved and survives a reload', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  const before = await page.evaluate(id => { const p = window.__crew.State.player(id); return { xp: p.xp, log: window.__crew.State.get().log.length }; }, ids.sib);
+  // A grown-up logs a good move for Jayden in Parent mode.
+  await go(page, 'home');
+  await page.locator('#app [data-act="parent"]').first().tap();
+  await settle(page, 700);
+  await unlockParent(page);
+  await go(page, 'parent/log');
+  await unlockParent(page);
+  await page.locator(`#app .who[data-id="${ids.sib}"]`).first().tap();
+  await settle(page, 300);
+  await page.locator('#app [data-act="log"]').first().tap();
+  await settle(page, 1500);
+  await sw.look('after logging a point');
+  const after = await page.evaluate(id => { const p = window.__crew.State.player(id); return { xp: p.xp, log: window.__crew.State.get().log.length }; }, ids.sib);
+  expect(after.log, 'the point is logged').toBe(before.log + 1);
+  expect(after.xp).toBeGreaterThan(before.xp);
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
+  const reloaded = await page.evaluate(id => { const p = window.__crew.State.player(id); return { xp: p.xp, log: window.__crew.State.get().log.length }; }, ids.sib);
+  expect(reloaded, 'the logged point is still there after a reload').toEqual(after);
+  // Only this app's prefixed keys are used (the origin is shared with other apps).
+  const keys = await page.evaluate(() => Object.keys(localStorage));
+  expect(keys.filter(k => !k.startsWith('dancecrew:')), 'no unprefixed storage keys').toEqual([]);
+  await sw.finish();
+});
+
+test('manifest and icons load', async ({ page, request }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  await page.goto(QS);
+  await page.waitForFunction(() => window.__crew, null, { timeout: 20000 });
+  const links = await page.evaluate(() => ({
+    manifest: document.querySelector('link[rel=manifest]')?.href,
+    touch: document.querySelector('link[rel=apple-touch-icon]')?.href,
+    icon: document.querySelector('link[rel=icon]')?.href,
+  }));
+  const res = await request.get(links.manifest);
+  expect(res.status()).toBe(200);
+  const m = await res.json();
+  expect(m.display).toBe('standalone');
+  expect(new URL(m.start_url, links.manifest).href).toBe(new URL('./', links.manifest).href);
+  const sizes = {};
+  for (const ic of m.icons) {
+    const url = new URL(ic.src, links.manifest).href;
+    const r = await request.get(url);
+    expect(r.status(), url).toBe(200);
+    const body = await r.body();
+    if (ic.type === 'image/png') { expect(body.subarray(1, 4).toString()).toBe('PNG'); sizes[ic.src] = `${body.readUInt32BE(16)}x${body.readUInt32BE(20)}`; expect(sizes[ic.src], ic.src).toBe(ic.sizes); }
+  }
+  for (const u of [links.touch, links.icon]) expect((await request.get(u)).status(), u).toBe(200);
+  const touch = await (await request.get(links.touch)).body();
+  expect(touch.readUInt32BE(16), 'apple-touch-icon is at least 180px').toBeGreaterThanOrEqual(180);
+  await sw.finish();
+});
+
+test('service worker: works offline after the first visit', async ({ page, context }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page, { query: '?sw=1&mute&seed=7' });
+  const files = await page.evaluate(async () => {
+    const reg = await navigator.serviceWorker.ready;
+    const want = await (await fetch('./sw.js')).text();
+    const list = [...want.matchAll(/'(\.\/[^']*)'/g)].map(m => m[1]);
+    const version = want.match(/VERSION = PREFIX \+ '([^']+)'/)?.[1];
+    return { scope: reg.scope, list, version };
+  });
+  expect(files.scope).toMatch(/\/dancecrew\/$/);
+  await expect.poll(() => page.evaluate(async () => { const ks = await caches.keys(); const k = ks.find(x => x.startsWith('dancecrew-')); return k ? (await (await caches.open(k)).keys()).length : 0; }), { timeout: 30000, message: 'every file is in the offline cache' }).toBeGreaterThanOrEqual(files.list.length);
+  // Every file the game loads is in sw.js's list (otherwise it breaks offline).
+  const loaded = await page.evaluate(() => performance.getEntriesByType('resource').map(e => e.name).filter(u => u.includes('/dancecrew/') && !u.includes('sw.js')).map(u => './' + new URL(u).pathname.replace(/^\/dancecrew\//, '')));
+  const missing = [...new Set(loaded)].filter(u => !files.list.includes(u) && u !== './');
+  expect(missing, 'files the game loaded that sw.js does not cache').toEqual([]);
+  // Reload so the page is controlled, then go offline.
+  await page.reload();
+  await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15000 });
+  page.__offline = true;
+  await context.setOffline(true);
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 20000 });
+  await go(page, 'home');
+  await expect(page.locator('#app [data-act="player"]').first()).toBeVisible();
+  await go(page, `play/beat/${ids.hero}`, 1500);
+  await expect(page.locator('[data-act="start"]').first(), 'a game opens offline').toBeVisible();
+  await go(page, `mission/${ids.hero}`, 1500);
+  await sw.look('mission offline');
+  const n = await page.evaluate(() => import('./js/data.js').then(d => d.content.missions.length));
+  expect(n, 'missions load offline').toBeGreaterThan(5);
+  await context.setOffline(false);
+  // Offline page errors are expected only for the background refresh; none should be uncaught.
+  const errs = sw.takeErrors('offline').filter(e => /uncaught/.test(e));
+  expect(errs).toEqual([]);
+  await sw.finish();
+});
+
+// A 1x1 PNG.
+const PNG = Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==', 'base64');
+
+test('Before clip: photo, video and wrong file are handled, and survive a reload', async ({ page, browserName }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  await go(page, `track/${ids.track}`);
+  await page.locator('#app [data-act="before"]').first().tap();
+  await settle(page, 900);
+  await sw.look('Before step');
+  const rec = page.locator('.cap-record').first();
+  expect(await rec.getAttribute('capture'), 'Record now opens the camera').not.toBeNull();
+  expect(await rec.getAttribute('accept')).toContain('video/*');
+  // Wrong kind of file: a friendly message, nothing saved.
+  await page.locator('.cap-pick').first().setInputFiles({ name: 'notes.txt', mimeType: 'text/plain', buffer: Buffer.from('hello') });
+  await expect(page.locator('.cap-status').first()).toContainText('isn’t a video or a photo');
+  // A video, when this browser can make one (MediaRecorder on a canvas).
+  const video = await page.evaluate(async () => {
+    if (typeof MediaRecorder === 'undefined' || !HTMLCanvasElement.prototype.captureStream) return null;
+    const c = document.createElement('canvas'); c.width = 64; c.height = 64; const g = c.getContext('2d');
+    const stream = c.captureStream(15);
+    const type = ['video/webm', 'video/mp4'].find(t => MediaRecorder.isTypeSupported(t));
+    if (!type) return null;
+    const mr = new MediaRecorder(stream, { mimeType: type });
+    const parts = []; mr.ondataavailable = e => parts.push(e.data);
+    let f = 0; const iv = setInterval(() => { g.fillStyle = `hsl(${(f++ * 30) % 360},80%,50%)`; g.fillRect(0, 0, 64, 64); }, 60);
+    mr.start(200); await new Promise(r => setTimeout(r, 1800)); mr.stop(); await new Promise(r => { mr.onstop = r; }); clearInterval(iv);
+    const blob = new Blob(parts, { type });
+    const input = document.querySelector('.cap-pick');
+    const dt = new DataTransfer(); dt.items.add(new File([blob], 'clip.' + type.split('/')[1], { type }));
+    input.files = dt.files; input.dispatchEvent(new Event('change', { bubbles: true }));
+    return { type, size: blob.size };
+  }).catch(e => ({ error: String(e) }));
+  testInfo.annotations.push({ type: 'video', description: JSON.stringify(video) });
+  if (video && !video.error) {
+    await expect(page.locator('.cap-status').first(), `a ${video.type} clip saves`).toContainText(/Saved on this iPad|can’t play that clip/, { timeout: 15000 });
+    console.log(`NOTE ${testInfo.project.name} | video clip ${video.type} ${video.size}B → ${await page.locator('.cap-status').first().innerText().catch(() => '?')}`);
+  }
+  // A photo: saved, shown, and still there after a reload.
+  await page.locator('.cap-pick').first().setInputFiles({ name: 'me.png', mimeType: 'image/png', buffer: PNG });
+  await expect(page.locator('.cap-status').first()).toContainText('Saved on this iPad', { timeout: 15000 });
+  await settle(page, 600);
+  await sw.look('Before step after a photo');
+  const saved = await page.evaluate(id => window.__crew.State.trackById(id).before, ids.track);
+  expect(saved?.media, 'the track points at the saved photo').toBeTruthy();
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
+  await go(page, `track/${ids.track}`, 1500);
+  const found = await page.evaluate(async id => { const M = await import('./js/media.js'); const m = await M.getMedia(id); return m ? { kind: m.kind, size: m.size } : null; }, saved.media);
+  expect(found, 'the photo is still in IndexedDB after a reload').toEqual({ kind: 'photo', size: PNG.length });
+  await expect(page.locator('#app img, #app video').first(), 'the Before shows on the track page').toBeVisible();
+  await sw.look('track page with a Before');
+  await sw.shot('track-before');
+  await sw.finish();
+});

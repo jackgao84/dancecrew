@@ -1,0 +1,8 @@
+{
+  "name": "dancecrew-ipad-checks",
+  "private": true,
+  "description": "iPad-size browser checks for Dance Crew. Runs in GitHub Actions only; not part of the game.",
+  "type": "module",
+  "scripts": { "test": "playwright test" },
+  "devDependencies": { "@playwright/test": "1.63.0" }
+}
