@@ -1,5 +1,8 @@
 // Plays Dance Crew at iPad size the way a child would, and checks each screen for errors and layout problems.
 import { test, expect } from '@playwright/test';
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
 import { Sweep, seed, go, settle, unlockParent, QS } from './helpers.mjs';
 
 test.describe.configure({ mode: 'default' });
@@ -336,42 +339,68 @@ test('manifest and icons load', async ({ page, request }, testInfo) => {
   await sw.finish();
 });
 
-test('service worker: works offline after the first visit', async ({ page, context }, testInfo) => {
-  const sw = new Sweep(page, testInfo);
-  const ids = await seed(page, { query: '?sw=1&mute&seed=7' });
-  const files = await page.evaluate(async () => {
-    const reg = await navigator.serviceWorker.ready;
-    const want = await (await fetch('./sw.js')).text();
-    const list = [...new Set([...want.slice(want.indexOf('const FILES'), want.indexOf('];')).matchAll(/'(\.\/[^']*)'/g)].map(m => m[1]))];
-    const version = want.match(/VERSION = PREFIX \+ '([^']+)'/)?.[1];
-    return { scope: reg.scope, list, version };
+// A little static server the test can switch off, so "offline" is real (WebKit can't emulate offline with a service worker).
+function staticServer(root) {
+  const types = { '.html': 'text/html', '.js': 'text/javascript', '.mjs': 'text/javascript', '.css': 'text/css', '.json': 'application/json',
+    '.webmanifest': 'application/manifest+json', '.png': 'image/png', '.svg': 'image/svg+xml' };
+  const server = http.createServer((req, res) => {
+    const u = decodeURIComponent(new URL(req.url, 'http://x').pathname);
+    let f = path.join(root, u);
+    if (!f.startsWith(root)) { res.writeHead(403); return res.end(); }
+    if (fs.existsSync(f) && fs.statSync(f).isDirectory()) {
+      if (!u.endsWith('/')) { res.writeHead(301, { Location: u + '/' }); return res.end(); }
+      f = path.join(f, 'index.html');
+    }
+    if (!fs.existsSync(f)) { res.writeHead(404); return res.end('not found'); }
+    res.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
+    fs.createReadStream(f).pipe(res);
   });
-  expect(files.scope).toMatch(/\/dancecrew\/$/);
-  await expect.poll(() => page.evaluate(async () => { const ks = await caches.keys(); const k = ks.find(x => x.startsWith('dancecrew-')); return k ? (await (await caches.open(k)).keys()).length : 0; }), { timeout: 30000, message: 'every file is in the offline cache' }).toBeGreaterThanOrEqual(files.list.length);
-  // Every file the game loads is in sw.js's list (otherwise it breaks offline).
-  const loaded = await page.evaluate(() => performance.getEntriesByType('resource').map(e => e.name).filter(u => u.includes('/dancecrew/') && !u.includes('sw.js')).map(u => './' + new URL(u).pathname.replace(/^\/dancecrew\//, '')));
-  const missing = [...new Set(loaded)].filter(u => !files.list.includes(u) && u !== './');
-  expect(missing, 'files the game loaded that sw.js does not cache').toEqual([]);
-  // Reload so the page is controlled, then go offline.
-  await page.reload();
-  await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15000 });
-  page.__offline = true;
-  await context.setOffline(true);
-  await page.reload();
-  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 20000 });
-  await go(page, 'home');
-  await expect(page.locator('#app [data-act="player"]').first()).toBeVisible();
-  await go(page, `play/beat/${ids.hero}`, 1500);
-  await expect(page.locator('[data-act="start"]').first(), 'a game opens offline').toBeVisible();
-  await go(page, `mission/${ids.hero}`, 1500);
-  await sw.look('mission offline');
-  const n = await page.evaluate(() => import('./js/data.js').then(d => d.content.missions.length));
-  expect(n, 'missions load offline').toBeGreaterThan(5);
-  await context.setOffline(false);
-  // Offline page errors are expected only for the background refresh; none should be uncaught.
-  const errs = sw.takeErrors('offline').filter(e => /uncaught/.test(e));
-  expect(errs).toEqual([]);
-  await sw.finish();
+  return new Promise(r => server.listen(0, '127.0.0.1', () => r(server)));
+}
+
+test('service worker: works offline after the first visit', async ({ page }, testInfo) => {
+  const site = process.env.SITE_DIR;
+  test.skip(!site, 'SITE_DIR is not set');
+  const server = await staticServer(path.resolve(site));
+  const base = `http://127.0.0.1:${server.address().port}/dancecrew/`;
+  const sw = new Sweep(page, testInfo);
+  try {
+    await page.goto(base + '?sw=1&mute&seed=7');
+    await page.waitForFunction(() => window.__crew, null, { timeout: 20000 });
+    const ids = await seed(page, { query: base + '?sw=1&mute&seed=7' });
+    const files = await page.evaluate(async () => {
+      const reg = await navigator.serviceWorker.ready;
+      const want = await (await fetch('./sw.js')).text();
+      const list = [...new Set([...want.slice(want.indexOf('const FILES'), want.indexOf('];')).matchAll(/'(\.\/[^']*)'/g)].map(m => m[1]))];
+      return { scope: reg.scope, list };
+    });
+    expect(files.scope).toMatch(/\/dancecrew\/$/);
+    await expect.poll(() => page.evaluate(async () => { const ks = await caches.keys(); const k = ks.find(x => x.startsWith('dancecrew-')); return k ? (await (await caches.open(k)).keys()).length : 0; }), { timeout: 30000, message: 'every file is in the offline cache' }).toBeGreaterThanOrEqual(files.list.length);
+    // Every file the game loaded is in sw.js's list (otherwise that part breaks offline).
+    const loaded = await page.evaluate(() => performance.getEntriesByType('resource').map(e => e.name).filter(u => u.includes('/dancecrew/') && !u.includes('sw.js')).map(u => './' + new URL(u).pathname.replace(/^\/dancecrew\//, '')));
+    const missing = [...new Set(loaded)].filter(u => !files.list.includes(u) && u !== './');
+    expect(missing, 'files the game loaded that sw.js does not cache').toEqual([]);
+    await page.reload();
+    await page.waitForFunction(() => !!navigator.serviceWorker.controller, null, { timeout: 15000 });
+    // Switch the "internet" off.
+    page.__offline = true;
+    server.closeAllConnections?.();
+    await new Promise(r => server.close(r));
+    await page.reload();
+    await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 20000 });
+    await go(page, 'home');
+    await expect(page.locator('#app [data-act="player"]').first(), 'home opens offline').toBeVisible();
+    await sw.look('home offline');
+    await go(page, `play/beat/${ids.hero}`, 1500);
+    await expect(page.locator('[data-act="start"]').first(), 'a game opens offline').toBeVisible();
+    await go(page, `chapter/2`, 1500);
+    await sw.look('chapter offline');
+    const n = await page.evaluate(() => import('./js/data.js').then(d => d.content.missions.length));
+    expect(n, 'missions load offline').toBeGreaterThan(5);
+    // Offline, only the background refresh may fail to load; nothing may throw.
+    sw.errs.splice(0, sw.errs.length, ...sw.errs.filter(e => !/^(failed|console: Failed to load|console: .*(network|offline|Could not connect|Load failed))/i.test(e)));
+    await sw.finish();
+  } finally { server.close(); }
 });
 
 // A 1x1 PNG.
@@ -411,7 +440,7 @@ test('Before clip: photo, video and wrong file are handled, and survive a reload
   const media = () => page.evaluate(id => window.__crew.State.trackById(id).before?.media || null, ids.track);
   if (video && !video.error) {
     // Saved: the step redraws with the clip in it. Not saved: a friendly line says why.
-    await expect.poll(async () => (await media()) || (await page.locator('.cap-status').first().innerText().catch(() => '')), { timeout: 15000, message: `a ${video.type} clip is saved or explained` }).toBeTruthy();
+    await expect.poll(async () => !!(await media()) || /can’t|didn’t|too big|full|isn’t/.test(await page.locator('.cap-status').first().innerText().catch(() => '')), { timeout: 20000, message: `a ${video.type} clip is saved or explained` }).toBe(true);
     const kept = await page.evaluate(id => window.__crew.State.trackById(id).before, ids.track);
     sw.note(`video clip ${video.type} ${video.size} bytes: ${kept?.media ? 'saved as ' + kept.kind : 'not saved: ' + await page.locator('.cap-status').first().innerText().catch(() => '?')}`);
     if (kept?.media) await expect(page.locator('.slot-now video, .slot-now img').first(), 'the clip shows in the Before step').toBeVisible();
@@ -433,5 +462,88 @@ test('Before clip: photo, video and wrong file are handled, and survive a reload
   await expect(page.locator('#app img, #app video').first(), 'the Before shows on the track page').toBeVisible();
   await sw.look('track page with a Before');
   await sw.shot('track-before');
+  await sw.finish();
+});
+
+test('long names (as long as the boxes allow) still fit', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page, { names: { game: 'Super Mega Dance Party Time', crew: 'The Extraordinary Groovers X', people: ['Anastasia-Rose Smith', 'Maximilian Alexander', 'Bartholomew Jones', 'Mum', 'Great-Grandma Eloise'] } });
+  for (const r of ['home', `player/${ids.hero}`, `player/${ids.sib}`, 'story', 'chapter/1', `mission/${ids.hero}`, 'wall', `arcade/${ids.hero}`, `rewards/${ids.hero}`, `train/${ids.hero}`, `track/${ids.track}`, `thennow/${ids.hero}`, `closet/${ids.hero}`, `play/showdown/${ids.hero}/${ids.sib}`, `play/beat/${ids.hero}`]) {
+    await go(page, r);
+    await sw.look(r.replace(ids.hero, 'hero').replace(ids.sib, 'sib').replace(ids.track, 'track'));
+    sw.collect(r);
+  }
+  await page.locator('#app').evaluate(() => { location.hash = '#/parent/log'; });
+  await settle(page, 900);
+  await unlockParent(page);
+  await sw.look('parent/log');
+  await sw.finish();
+});
+
+test('turning the iPad round mid-game, mid-mission and mid-chapter', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  const vp = page.viewportSize();
+  const turned = { width: vp.height, height: vp.width };
+  const turn = async (size, where) => { await page.setViewportSize(size); await settle(page, 900); await sw.look(where); sw.collect(where); };
+  for (const gid of ['beat', 'dash', 'spark', 'combo']) {
+    await go(page, `play/${gid}/${ids.hero}`, 1300);
+    await turn(turned, `${gid} start card, turned`);
+    await turn(vp, `${gid} start card, back`);
+    await page.locator('[data-act="start"]').first().tap();
+    await page.waitForFunction(() => window.__game?.phase === 'playing', null, { timeout: 15000 });
+    await settle(page, 1200);
+    await turn(turned, `${gid} playing, turned`);
+    await page.evaluate(() => window.__game?.autoplay?.());
+    await settle(page, 1500);
+    expect.soft(await page.evaluate(() => window.__game?.phase), `${gid} keeps playing after turning`).toMatch(/playing|ended/);
+    await turn(vp, `${gid} playing, back`);
+    await go(page, `arcade/${ids.hero}`, 600);
+  }
+  await page.evaluate(() => { for (const p of window.__crew.State.get().players) p.missionDay = null; });
+  await go(page, `mission/${ids.hero}/snap`, 1200);
+  await page.locator('#app [data-act="start"]:visible').first().tap();
+  await settle(page, 1500);
+  await turn(turned, 'mission, turned');
+  await turn(vp, 'mission, back');
+  await go(page, 'chapter/3', 1200);
+  await turn(turned, 'chapter, turned');
+  await turn(vp, 'chapter, back');
+  await sw.finish();
+});
+
+// Tap every control once on the main screens (not the ones that delete or leave).
+const DENY = /erase|delete|remove|reset|import|export|wipe|forget|undo|leave|quit|back|lock|exit|village|share|saveFile|pack/i;
+test('tap every control once on the main screens', async ({ page }, testInfo) => {
+  test.setTimeout(600_000);
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  const routes = ['home', `player/${ids.hero}`, `closet/${ids.hero}`, `moves/${ids.hero}`, 'story', 'wall', `rewards/${ids.hero}`,
+    `arcade/${ids.hero}`, `train/${ids.hero}`, `train/${ids.hero}/new`, `track/${ids.track}`, `thennow/${ids.hero}`, 'studio', 'studio/edit/new', 'parent/settings', 'parent/training', 'parent/rewards', 'parent/log'];
+  let tapped = 0;
+  for (const r of routes) {
+    const label = r.replace(ids.hero, 'Aria').replace(ids.track, 'track');
+    for (let i = 0; i < 30; i++) {
+      await page.evaluate(h => { if (location.hash !== '#/' + h) location.hash = '#/' + h; else window.__crew.render(); }, r);
+      await settle(page, 500);
+      if (r.startsWith('parent')) await unlockParent(page);
+      const ctl = page.locator('#app button:visible, #app [data-act]:visible, #app a[href]:visible');
+      const n = await ctl.count();
+      if (i >= n) break;
+      const el = ctl.nth(i);
+      const name = (((await el.getAttribute('data-act')) || '') + ' ' + ((await el.innerText().catch(() => '')) || '')).replace(/\s+/g, ' ').trim().slice(0, 40);
+      if (DENY.test(name)) continue;
+      sw.collect(`${label} before tap`);
+      await el.tap({ timeout: 2000 }).catch(() => {});
+      tapped++;
+      await settle(page, 600);
+      await unlockParent(page);
+      await sw.look(`${label} → ${name}`);
+      sw.collect(`${label} → ${name}`);
+      await page.keyboard.press('Escape').catch(() => {});
+      await page.evaluate(() => document.querySelectorAll('.overlay').forEach(o => o.remove()));
+    }
+  }
+  sw.note(`tapped ${tapped} controls`);
   await sw.finish();
 });

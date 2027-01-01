@@ -80,6 +80,9 @@ export function CHECK(minTap) {
       }
     }
     const tag = el.tagName.toLowerCase();
+    // iPad Safari zooms the page in when a text box under 16px gets focus.
+    if (['input', 'textarea', 'select'].includes(tag) && !/^(checkbox|radio|range|file|button|submit|color)$/.test(el.type || '') && parseFloat(getComputedStyle(el).fontSize) < 16)
+      say('zooms-on-focus', el, getComputedStyle(el).fontSize);
     if ((r.width < minTap || r.height < minTap) && !['input', 'textarea', 'select'].includes(tag) && !el.classList.contains('linkish'))
       say('small-tap-target', el, `${Math.round(r.width)}x${Math.round(r.height)}`);
   }
@@ -111,7 +114,7 @@ export class Sweep {
   constructor(page, testInfo) {
     this.page = page; this.info = testInfo; this.errs = watch(page); this.hard = []; this.soft = []; this.visited = [];
   }
-  async look(where, { minTap = 40 } = {}) {
+  async look(where, { minTap = 44 } = {}) {
     await calm(this.page);
     let c;
     try { c = await this.page.evaluate(CHECK, minTap); } catch (e) { c = { issues: [{ kind: 'check-failed', el: '', text: e.message.slice(0, 160), rect: [] }], hash: '' }; }
@@ -168,14 +171,15 @@ export async function go(page, hash, ms = 1100) {
 }
 
 /** A family of five with some history, like the real iPad after a few weeks. */
-export async function seed(page, { query = QS } = {}) {
+export async function seed(page, { query = QS, names = null } = {}) {
   await page.goto(query);
   await page.waitForFunction(() => window.__crew, null, { timeout: 20000 });
-  const info = await page.evaluate(async () => {
+  const info = await page.evaluate(async names => {
     const S = window.__crew.State;
     const R = await import('./js/rules.js');
-    S.createGame({ gameName: 'Dance Crew', crewName: 'The Groove Squad', heroName: 'Aria', heroAvatar: null,
-      others: [{ name: 'Jayden' }, { name: 'Dad' }, { name: 'Mum' }, { name: 'Grandma' }], pin: '1234' });
+    const n = names || { game: 'Dance Crew', crew: 'The Groove Squad', people: ['Aria', 'Jayden', 'Dad', 'Mum', 'Grandma'] };
+    S.createGame({ gameName: n.game, crewName: n.crew, heroName: n.people[0], heroAvatar: null,
+      others: n.people.slice(1).map(name => ({ name })), pin: '1234' });
     const s = S.get();
     const [hero, sib] = s.players;
     for (const t of ['firstAsk', 'words', 'kind', 'rewind', 'tryFirst']) S.addEntry(hero.id, t, 'test note');
@@ -190,7 +194,7 @@ export async function seed(page, { query = QS } = {}) {
     localStorage.setItem('dancecrew:game-v1', JSON.stringify(s2));
     localStorage.setItem('dancecrew:calibration', JSON.stringify({ offset: 0, at: Date.now() }));
     return { hero: hero.id, sib: sib.id, track: tr?.id || null };
-  });
+  }, names);
   await page.reload();
   await page.waitForFunction(() => window.__crew && window.__crew.State.hasGame(), null, { timeout: 20000 });
   await settle(page, 800);
