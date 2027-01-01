@@ -560,7 +560,8 @@ test('flows a child finishes: a new Training Track, a Story Studio story, a new 
   // 1. Jayden starts a Training Track with the wizard.
   await go(page, `train/${ids.sib}/new`);
   for (let step = 0; step < 12 && !/#\/track\//.test(page.url()); step++) {
-    await sw.look(`new track step ${step + 1}`);
+    const c = await sw.look(`new track step ${step + 1}`);
+    if (c.issues.some(i => i.kind === 'page-scrolls-sideways')) { await settle(page, 2500); await sw.look(`new track step ${step + 1}, 2.5 s later`); }
     const boxes = page.locator('#app input.field:visible, #app textarea.field:visible');
     for (let i = 0, n = await boxes.count(); i < n; i++) if (!(await boxes.nth(i).inputValue())) await boxes.nth(i).fill(i ? 'Five goes after school' : 'Handstand');
     const kind = page.locator('#app [data-act="kind"]:visible');
@@ -575,7 +576,7 @@ test('flows a child finishes: a new Training Track, a Story Studio story, a new 
   const made = await page.evaluate(id => (window.__crew.State.get().tracks || []).filter(t => t.pid === id).map(t => t.goal), ids.sib);
   expect.soft(made, 'Jayden has the new track').toContain('Handstand');
   await sw.look('new track page');
-  sw.note(`new track ends on ${await page.evaluate(() => location.hash.replace(/[a-z0-9]{8,}/g, 'id'))}`);
+  sw.note(`new track ends on ${await page.evaluate(() => location.hash.replace(/[a-z0-9]{8,}/g, 'id'))}: ${await page.evaluate(() => document.querySelector('#app')?.innerText.replace(/\s+/g, ' ').slice(0, 200))}`);
   // 2. Aria writes a story in the Story Studio, tries it, saves it.
   await go(page, 'studio/edit/new');
   await page.locator('#app [data-act="author"]').first().tap();

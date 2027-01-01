@@ -34,14 +34,13 @@ export function CHECK(minTap) {
   const docW = document.documentElement.scrollWidth;
   if (docW > vw + 1) {
     issues.push({ kind: 'page-scrolls-sideways', el: 'html', text: '', rect: [0, 0, docW, 0], extra: `${docW}px wide in a ${vw}px screen` });
-    const over = el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.right > vw + 1; };
-    let n = 0;
-    for (const el of document.body.querySelectorAll('*')) {
-      if (n >= 6 || !over(el)) continue;
-      let clipped = false;
-      for (let a = el.parentElement; a && a !== document.body; a = a.parentElement) { if (getComputedStyle(a).overflowX !== 'visible') { clipped = true; break; } }
-      if (clipped || [...el.children].some(over)) continue;
-      say('widener', el, `w=${Math.round(el.getBoundingClientRect().width)}`); n++;
+    // Name the deepest elements that reach past the right edge, and whether they are moving.
+    const out = [...document.body.querySelectorAll('*')].filter(el => { const r = el.getBoundingClientRect(); return r.width > 0 && r.right > vw + 1; });
+    const leaves = out.filter(el => !out.some(o => o !== el && el.contains(o)));
+    for (const el of leaves.slice(0, 6)) {
+      const cs = getComputedStyle(el);
+      const chain = []; for (let a = el; a && a !== document.body && chain.length < 4; a = a.parentElement) chain.push(a.tagName.toLowerCase() + (typeof a.className === 'string' && a.className ? '.' + a.className.trim().split(/\s+/).slice(0, 2).join('.') : ''));
+      say('widener', el, `right=${Math.round(el.getBoundingClientRect().right)} w=${Math.round(el.getBoundingClientRect().width)} transform=${cs.transform} anim=${el.getAnimations().map(a => a.animationName || a.constructor.name + ':' + a.playState).join(',')} in ${chain.join(' < ')}`);
     }
   }
   const overlays = [...document.querySelectorAll('.overlay')].filter(o => !o.classList.contains('leaving') && shown(o));

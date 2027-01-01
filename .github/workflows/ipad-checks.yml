@@ -6,6 +6,8 @@ on:
     branches: [ipad-checks, 'ipad-checks-*']
   pull_request:
   workflow_dispatch:
+    inputs:
+      grep: { description: 'Only run tests whose title matches', required: false, default: '' }
 permissions:
   contents: read
 concurrency:
@@ -36,8 +38,8 @@ jobs:
           for i in $(seq 1 20); do curl -sf http://127.0.0.1:4181/dancecrew/index.html > /dev/null && break; sleep 0.5; done
       - name: Play through
         working-directory: .github/ipad-checks
-        env: { SITE_DIR: "${{ runner.temp }}/site" }
-        run: npx playwright test --project=${{ matrix.project }}
+        env: { SITE_DIR: "${{ runner.temp }}/site", GREP: "${{ github.event.inputs.grep }}" }
+        run: npx playwright test --project=${{ matrix.project }} ${GREP:+--grep "$GREP"}
       - name: Summary (issues fail the test; notes are for a person to judge)
         if: always()
         working-directory: .github/ipad-checks
