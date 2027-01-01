@@ -487,8 +487,9 @@ test('turning the iPad round mid-game, mid-mission and mid-chapter', async ({ pa
   const vp = page.viewportSize();
   const turned = { width: vp.height, height: vp.width };
   const turn = async (size, where) => { await page.setViewportSize(size); await settle(page, 900); await sw.look(where); sw.collect(where); };
-  for (const gid of ['beat', 'dash', 'spark', 'combo']) {
-    await go(page, `play/${gid}/${ids.hero}`, 1300);
+  for (const gid of ['beat', 'dash', 'spark', 'showdown', 'combo']) {
+    const coop = await page.evaluate(async id => (await import('./js/games/registry.js')).gameById(id)?.kind === 'coop', gid);
+    await go(page, coop ? `play/${gid}/${ids.hero}/${ids.sib}` : `play/${gid}/${ids.hero}`, 1300);
     await turn(turned, `${gid} start card, turned`);
     await turn(vp, `${gid} start card, back`);
     const card = await page.evaluate(() => { const o = document.querySelector('.game-overlay'); return { phase: window.__game?.phase, reason: o?.querySelector('.reason-card')?.dataset.reason || '', text: (o?.innerText || '').replace(/\s+/g, ' ').slice(0, 160), hash: location.hash }; });
