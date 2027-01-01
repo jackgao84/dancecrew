@@ -642,7 +642,7 @@ test('first time on this iPad: tune the beat, then play', async ({ page }, testI
   await page.locator('[data-act="begin"]').tap();
   await settle(page, 300);
   await page.evaluate(() => window.__calibrate?.autoplay(0.03, 0.01));
-  await expect.poll(() => page.evaluate(() => window.__calibrate?.phase ?? 'left'), { timeout: 30000, message: 'tuning finishes' }).toMatch(/done|saved|again|left/);
+  await expect.poll(() => page.evaluate(() => window.__calibrate?.phase ?? 'left'), { timeout: 30000, message: 'tuning finishes' }).toMatch(/tuned|again|left/);
   await settle(page, 1200);
   await sw.look('tune the beat, finished');
   const phase = await page.evaluate(() => window.__calibrate?.phase ?? 'left');
