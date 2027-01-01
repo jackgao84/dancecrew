@@ -552,3 +552,74 @@ test('tap every control once on the main screens', async ({ page }, testInfo) =>
   sw.note(`tapped ${tapped} controls`);
   await sw.finish();
 });
+
+test('flows a child finishes: a new Training Track, a Story Studio story, a new look', async ({ page }, testInfo) => {
+  test.setTimeout(360_000);
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  // 1. Jayden starts a Training Track with the wizard.
+  await go(page, `train/${ids.sib}/new`);
+  for (let step = 0; step < 12 && !/#\/track\//.test(page.url()); step++) {
+    await sw.look(`new track step ${step + 1}`);
+    const boxes = page.locator('#app input.field:visible, #app textarea.field:visible');
+    for (let i = 0, n = await boxes.count(); i < n; i++) if (!(await boxes.nth(i).inputValue())) await boxes.nth(i).fill(i ? 'Five goes after school' : 'Handstand');
+    const kind = page.locator('#app [data-act="kind"]:visible');
+    if ((await kind.count()) && !(await page.locator('#app [data-act="kind"].on').count())) await kind.first().tap();
+    const next = page.locator('#app [data-act="next"]:visible, #app [data-act="done"]:visible, #app [data-act="go"]:visible, #app [data-act="start"]:visible').last();
+    if (!(await next.count())) break;
+    await next.tap();
+    await settle(page, 900);
+    await unlockParent(page);
+  }
+  await settle(page, 800);
+  const made = await page.evaluate(id => (window.__crew.State.get().tracks || []).filter(t => t.pid === id).map(t => t.goal), ids.sib);
+  expect.soft(made, 'Jayden has the new track').toContain('Handstand');
+  await sw.look('new track page');
+  sw.note(`new track ends on ${await page.evaluate(() => location.hash.replace(/[a-z0-9]{8,}/g, 'id'))}`);
+  // 2. Aria writes a story in the Story Studio, tries it, saves it.
+  await go(page, 'studio/edit/new');
+  await page.locator('#app [data-act="author"]').first().tap();
+  await page.locator('#app input.field[data-k="title"]').fill('The Big Show');
+  await page.locator('#app textarea.st-scene').fill('Aria forgets the last step of the dance. What does she do?');
+  await sw.look('studio editor filled');
+  await page.locator('#app [data-act="try"]').tap();
+  await settle(page, 1200);
+  await sw.look('studio try-out');
+  const endBtn = page.locator('[data-act="end"]:visible, [data-act="pick"]:visible').first();
+  if (await endBtn.count()) { await endBtn.tap(); await settle(page, 900); await sw.look('studio try-out end'); }
+  await page.keyboard.press('Escape').catch(() => {});
+  await go(page, 'studio');
+  let stories = await page.evaluate(() => (window.__crew.State.get().studio?.stories || []).map(s => s.title));
+  if (!stories.includes('The Big Show')) {
+    // Try-out may not save: save the draft from the editor.
+    await go(page, 'studio/edit/new');
+    await page.locator('#app [data-act="author"]').first().tap();
+    await page.locator('#app input.field[data-k="title"]').fill('The Big Show');
+    await page.locator('#app textarea.st-scene').fill('Aria forgets the last step of the dance. What does she do?');
+    await page.locator('#app [data-act="save"]').tap();
+    await settle(page, 1200);
+    await unlockParent(page);
+  }
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
+  stories = await page.evaluate(() => (window.__crew.State.get().studio?.stories || []).map(s => s.title));
+  expect.soft(stories, 'the story is still there after a reload').toContain('The Big Show');
+  await go(page, 'studio');
+  await sw.look('studio list with the new story');
+  // 3. Aria changes her look in the Closet; it stays after a reload.
+  const before = await page.evaluate(id => JSON.stringify(window.__crew.State.player(id).avatar), ids.hero);
+  await go(page, `closet/${ids.hero}`);
+  const sw2 = page.locator('#app .swatch:not(.on):visible');
+  if (await sw2.count()) await sw2.nth(Math.min(2, (await sw2.count()) - 1)).tap();
+  const tabs = page.locator('#app [data-act="tab"]:visible');
+  if ((await tabs.count()) > 1) { await tabs.nth(1).tap(); await settle(page, 500); const it = page.locator('#app .editor-host button:not(.on):not([data-act="tab"]):visible'); if (await it.count()) await it.nth(1).tap().catch(() => {}); }
+  await settle(page, 500);
+  await sw.look('closet after changes');
+  await page.locator('#app [data-act="done"]').tap();
+  await settle(page, 800);
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
+  const after = await page.evaluate(id => JSON.stringify(window.__crew.State.player(id).avatar), ids.hero);
+  expect.soft(after, 'the new look is kept after a reload').not.toBe(before);
+  await sw.finish();
+});
