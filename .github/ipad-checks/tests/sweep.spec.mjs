@@ -566,7 +566,7 @@ test('flows a child finishes: a new Training Track, a Story Studio story, a new 
     for (let i = 0, n = await boxes.count(); i < n; i++) if (!(await boxes.nth(i).inputValue())) await boxes.nth(i).fill(i ? 'Five goes after school' : 'Handstand');
     const kind = page.locator('#app [data-act="kind"]:visible');
     if ((await kind.count()) && !(await page.locator('#app [data-act="kind"].on').count())) await kind.first().tap();
-    const next = page.locator('#app [data-act="next"]:visible, #app [data-act="done"]:visible, #app [data-act="go"]:visible, #app [data-act="start"]:visible').last();
+    const next = page.locator('#app [data-act="next"]:visible, #app [data-act="done"]:visible, #app [data-act="go"]:visible, #app [data-act="start"]:visible, #app [data-a="next"]:visible').last();
     if (!(await next.count())) break;
     await next.tap();
     await settle(page, 900);
@@ -622,5 +622,38 @@ test('flows a child finishes: a new Training Track, a Story Studio story, a new 
   await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
   const after = await page.evaluate(id => JSON.stringify(window.__crew.State.player(id).avatar), ids.hero);
   expect.soft(after, 'the new look is kept after a reload').not.toBe(before);
+  await sw.finish();
+});
+
+test('first time on this iPad: tune the beat, then play', async ({ page }, testInfo) => {
+  const sw = new Sweep(page, testInfo);
+  const ids = await seed(page);
+  await page.evaluate(() => localStorage.removeItem('dancecrew:calibration'));
+  await page.reload();
+  await page.waitForFunction(() => window.__crew?.State.hasGame(), null, { timeout: 15000 });
+  await go(page, `play/beat/${ids.hero}`, 1300);
+  const tune = page.locator('[data-act="calibrate"]:visible');
+  await expect(tune, 'a new iPad is asked to tune the beat').toBeVisible();
+  await sw.look('beat start card, not tuned');
+  await tune.tap();
+  await settle(page, 900);
+  await expect(page).toHaveURL(/#\/calibrate\//);
+  await sw.look('tune the beat');
+  await page.locator('[data-act="begin"]').tap();
+  await settle(page, 300);
+  await page.evaluate(() => window.__calibrate?.autoplay(0.03, 0.01));
+  await expect.poll(() => page.evaluate(() => window.__calibrate?.phase ?? 'left'), { timeout: 30000, message: 'tuning finishes' }).toMatch(/done|saved|again|left/);
+  await settle(page, 1200);
+  await sw.look('tune the beat, finished');
+  const phase = await page.evaluate(() => window.__calibrate?.phase ?? 'left');
+  const saved = await page.evaluate(() => localStorage.getItem('dancecrew:calibration'));
+  sw.note(`tuning ended in phase ${phase}, saved ${saved}`);
+  expect.soft(saved, 'the tuning is saved on this iPad').toBeTruthy();
+  // Back at the game (by itself or with the back button), the tune step is gone and Let's go works.
+  if (!/#\/play\//.test(page.url())) { const b = page.locator('#app [data-act="back"]:visible').first(); if (await b.count()) await b.tap(); await settle(page, 1200); }
+  await expect(page, 'tuning goes back to the game').toHaveURL(/#\/play\/beat\//);
+  await expect(page.locator('[data-act="calibrate"]:visible')).toHaveCount(0);
+  await page.locator('[data-act="start"]').first().tap();
+  await page.waitForFunction(() => window.__game?.phase === 'playing', null, { timeout: 15000 });
   await sw.finish();
 });
