@@ -1,0 +1,64 @@
+name: iPad checks
+# Plays Dance Crew at iPad size (820x1180 and 1180x820, touch) in WebKit and Chromium.
+# Test-only: it never deploys. GitHub Pages publishes main by itself.
+on:
+  push:
+    branches: [ipad-checks, 'ipad-checks-*']
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      grep: { description: 'Only run tests whose title matches', required: false, default: '' }
+permissions:
+  contents: read
+concurrency:
+  group: ipad-checks-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        project: [webkit-portrait, webkit-landscape, chromium-portrait, chromium-landscape]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install Playwright 1.63.0
+        working-directory: .github/ipad-checks
+        run: |
+          npm install --no-audit --no-fund
+          npx playwright install --with-deps webkit chromium
+      - name: Serve the game at /dancecrew/ (like GitHub Pages)
+        run: |
+          mkdir -p "$RUNNER_TEMP/site/dancecrew"
+          rsync -a --exclude .git --exclude .github ./ "$RUNNER_TEMP/site/dancecrew/"
+          (cd "$RUNNER_TEMP/site" && python3 -m http.server 4181 --bind 127.0.0.1 > "$RUNNER_TEMP/http.log" 2>&1 &)
+          for i in $(seq 1 20); do curl -sf http://127.0.0.1:4181/dancecrew/index.html > /dev/null && break; sleep 0.5; done
+      - name: Play through
+        working-directory: .github/ipad-checks
+        env: { SITE_DIR: "${{ runner.temp }}/site", GREP: "${{ github.event.inputs.grep }}" }
+        run: npx playwright test --project=${{ matrix.project }} ${GREP:+--grep "$GREP"}
+      - name: Summary (issues fail the test; notes are for a person to judge)
+        if: always()
+        working-directory: .github/ipad-checks
+        run: |
+          node -e '
+            const fs = require("fs"), dir = "results/sweep";
+            const files = fs.existsSync(dir) ? fs.readdirSync(dir) : [];
+            for (const f of files) {
+              const r = JSON.parse(fs.readFileSync(dir + "/" + f, "utf8"));
+              console.log("TEST " + r.project + " | " + r.test + " | hard " + r.hard.length + " | errors " + r.errors.length + " | notes " + r.soft.length);
+              for (const l of r.log) console.log("LOG " + r.project + " | " + l);
+              for (const l of r.errors) console.log("ERROR " + l);
+              for (const l of r.hard) console.log("ISSUE " + l);
+              for (const l of r.soft) console.log("NOTE " + l);
+            }
+          '
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ipad-checks-${{ matrix.project }}
+          path: .github/ipad-checks/results
+          retention-days: 7
