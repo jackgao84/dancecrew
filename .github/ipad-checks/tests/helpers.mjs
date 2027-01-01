@@ -158,9 +158,14 @@ export const settle = (page, ms = 900) => page.waitForTimeout(ms);
 /** Waits for pop-in animations, toasts and celebrations to finish, so only what stays on screen is checked. */
 export async function calm(page) {
   await page.evaluate(async () => {
-    const until = Date.now() + 6000;
+    // Celebrations either close by themselves or wait for "Tap to keep going": tap them like a child would.
+    const until = Date.now() + 12000;
+    let since = Date.now();
     const busy = () => document.querySelector('.celebrate');
-    while (busy() && Date.now() < until) await new Promise(r => setTimeout(r, 200));
+    while (busy() && Date.now() < until) {
+      await new Promise(r => setTimeout(r, 200));
+      if (busy() && Date.now() - since > 3500) { busy().dispatchEvent(new MouseEvent('click', { bubbles: true })); busy().dispatchEvent(new PointerEvent('pointerup', { bubbles: true })); since = Date.now(); }
+    }
     const anims = document.getAnimations().filter(a => { const t = a.effect?.getComputedTiming?.(); return t && Number.isFinite(t.endTime) && a.playState === 'running'; });
     await Promise.race([Promise.all(anims.map(a => a.finished.catch(() => {}))), new Promise(r => setTimeout(r, 2000))]);
   }).catch(() => {});

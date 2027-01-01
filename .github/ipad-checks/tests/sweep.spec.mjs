@@ -481,6 +481,7 @@ test('long names (as long as the boxes allow) still fit', async ({ page }, testI
 });
 
 test('turning the iPad round mid-game, mid-mission and mid-chapter', async ({ page }, testInfo) => {
+  test.setTimeout(480_000);
   const sw = new Sweep(page, testInfo);
   const ids = await seed(page);
   const vp = page.viewportSize();
@@ -490,6 +491,9 @@ test('turning the iPad round mid-game, mid-mission and mid-chapter', async ({ pa
     await go(page, `play/${gid}/${ids.hero}`, 1300);
     await turn(turned, `${gid} start card, turned`);
     await turn(vp, `${gid} start card, back`);
+    const card = await page.evaluate(() => { const o = document.querySelector('.game-overlay'); return { phase: window.__game?.phase, reason: o?.querySelector('.reason-card')?.dataset.reason || '', text: (o?.innerText || '').replace(/\s+/g, ' ').slice(0, 160), hash: location.hash }; });
+    sw.note(`${gid} after turning on the start card: ${JSON.stringify(card)}`);
+    expect(await page.locator('[data-act="start"]').count(), `${gid} still has its Let's go button after turning (${JSON.stringify(card)})`).toBeGreaterThan(0);
     await page.locator('[data-act="start"]').first().tap();
     await page.waitForFunction(() => window.__game?.phase === 'playing', null, { timeout: 15000 });
     await settle(page, 1200);
